@@ -233,7 +233,7 @@
       "dollarVolume": 12182328728,
       "marketCap": 81438138715,
       "sector": "電子零組件業",
-      "theme": "玻纖布",
+      "theme": "PCB",
       "isNew": false,
       "rankChange": 7,
       "streak": 7
@@ -415,7 +415,7 @@
       "dollarVolume": 6318411050,
       "marketCap": 574081751700,
       "sector": "其他電子業",
-      "theme": "半導體設備",
+      "theme": "設備廠",
       "isNew": false,
       "rankChange": 1,
       "streak": 2
@@ -471,7 +471,7 @@
       "dollarVolume": 6118210048,
       "marketCap": 86890272000,
       "sector": "電子零組件業",
-      "theme": "PCB 銅箔基板",
+      "theme": "PCB",
       "isNew": false,
       "rankChange": 4,
       "streak": 2
@@ -541,7 +541,7 @@
       "dollarVolume": 5624022480,
       "marketCap": 268331404462,
       "sector": "半導體業",
-      "theme": "半導體測試",
+      "theme": "封測",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -555,7 +555,7 @@
       "dollarVolume": 5446165090,
       "marketCap": 495785423540,
       "sector": "半導體業",
-      "theme": "半導體設備",
+      "theme": "設備廠",
       "isNew": false,
       "rankChange": -4,
       "streak": 2
@@ -580,7 +580,7 @@
       "name": "環球晶",
       "price": 602,
       "changePercent": 6.548672566371681,
-      "dollarVolume": 4974250494,
+      "dollarVolume": 4997415494,
       "marketCap": 317924462450,
       "sector": "半導體業",
       "theme": "矽晶圓",
@@ -702,41 +702,30 @@
     }
   ],
   "asOf": "2026-12-03T13:30:00+08:00",
-  "generatedAt": "2026-12-03T09:48:09.677Z",
+  "generatedAt": "2026-12-03T10:03:06.279Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "PCB",
-      "reason": "受惠於終端電子需求回溫及 AI 相關高階板材拉貨潮，相關供應鏈全面走強。",
+      "reason": "受惠於高階伺服器與載板需求強勁，相關供應鏈股價全面大漲。",
       "symbols": [
         "2313",
+        "1815",
         "2368",
         "4958",
         "3715",
         "2355",
+        "8358",
         "2367",
         "6672"
       ],
-      "count": 7,
-      "avgChange": 5.264728155802906
-    },
-    {
-      "theme": "PCB 銅箔基板",
-      "reason": "高階高速運算與伺服器升級帶動 CCL 需求強勁，族群漲幅顯著。",
-      "symbols": [
-        "2383",
-        "6274",
-        "6213",
-        "1815",
-        "8358"
-      ],
-      "count": 5,
-      "avgChange": 9.924717953168008
+      "count": 9,
+      "avgChange": 6.30175074103548
     },
     {
       "theme": "AI 伺服器",
-      "reason": "全球各大雲端服務商持續擴大 AI 資本支出，激勵伺服器代工與相關概念股大漲。",
+      "reason": "全球 AI 晶片需求持續爆發，帶動伺服器代工與電源機殼廠強勢表態。",
       "symbols": [
         "2308",
         "2301",
@@ -747,8 +736,40 @@
       "avgChange": 6.703733217394016
     },
     {
+      "theme": "PCB 銅箔基板",
+      "reason": "高速傳輸與 AI 需求推升高階 CCL 材料規格與報價上揚。",
+      "symbols": [
+        "2383",
+        "6274",
+        "6213"
+      ],
+      "count": 3,
+      "avgChange": 9.920310062380354
+    },
+    {
+      "theme": "散熱",
+      "reason": "AI 晶片功耗大增，水冷與高效散熱解決方案成為市場資金追逐焦點。",
+      "symbols": [
+        "3017",
+        "3324"
+      ],
+      "count": 2,
+      "avgChange": 8.776215207784919
+    },
+    {
+      "theme": "ABF 載板",
+      "reason": "載板產業庫存調整告段落，高階 ABF 載板需求回溫激勵股價上攻。",
+      "symbols": [
+        "3037",
+        "3189",
+        "8046"
+      ],
+      "count": 3,
+      "avgChange": 7.696980398965014
+    },
+    {
       "theme": "CoWoS 先進封裝",
-      "reason": "台積電擴產效應延燒，先進封裝與測試供應鏈訂單能見度極高。",
+      "reason": "AI 晶片產能供不應求，台積電先進封裝供應鏈出貨動能強勁。",
       "symbols": [
         "2330",
         "3711",
@@ -756,27 +777,6 @@
       ],
       "count": 3,
       "avgChange": 3.240129383305591
-    },
-    {
-      "theme": "記憶體",
-      "reason": "產業景氣落底反彈，報價上揚帶動記憶體與模組廠營運轉機預期。",
-      "symbols": [
-        "2408",
-        "2344",
-        "8299"
-      ],
-      "count": 3,
-      "avgChange": 4.05075249856695
-    },
-    {
-      "theme": "散熱",
-      "reason": "AI 晶片功耗大增，水冷及高階散熱解決方案成為市場資金追逐焦點。",
-      "symbols": [
-        "3017",
-        "3324"
-      ],
-      "count": 2,
-      "avgChange": 8.776215207784919
     }
   ],
   "newEntrants": [
@@ -811,7 +811,7 @@
     {
       "symbol": "2449",
       "name": "京元電子",
-      "theme": "半導體測試",
+      "theme": "封測",
       "changePercent": 7.455012853470437,
       "reason": ""
     },
