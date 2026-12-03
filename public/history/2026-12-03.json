@@ -23,7 +23,7 @@
       "dollarVolume": 35456847525,
       "marketCap": 6411671008465,
       "sector": "半導體業",
-      "theme": "IC 設計",
+      "theme": "AI 晶片",
       "isNew": false,
       "rankChange": 0,
       "streak": 178
@@ -51,7 +51,7 @@
       "dollarVolume": 32187307211,
       "marketCap": 259451515008,
       "sector": "半導體業",
-      "theme": "光通訊與矽光子",
+      "theme": "砷化鎵光通訊",
       "isNew": false,
       "rankChange": 2,
       "streak": 7
@@ -65,7 +65,7 @@
       "dollarVolume": 26212080750,
       "marketCap": 1646485518830,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "PCB 銅箔基板",
       "isNew": false,
       "rankChange": 0,
       "streak": 7
@@ -149,7 +149,7 @@
       "dollarVolume": 17248844919,
       "marketCap": 258134600166,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "PCB 銅箔基板",
       "isNew": false,
       "rankChange": 6,
       "streak": 7
@@ -163,7 +163,7 @@
       "dollarVolume": 17129428844,
       "marketCap": 199783776960,
       "sector": "玻璃陶瓷",
-      "theme": "玻璃陶瓷",
+      "theme": "傳產玻璃",
       "isNew": false,
       "rankChange": 3,
       "streak": 7
@@ -191,7 +191,7 @@
       "dollarVolume": 13342027289,
       "marketCap": 206170962606,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "PCB 銅箔基板",
       "isNew": false,
       "rankChange": -7,
       "streak": 7
@@ -233,7 +233,7 @@
       "dollarVolume": 12182328728,
       "marketCap": 81438138715,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "玻纖布",
       "isNew": false,
       "rankChange": 7,
       "streak": 7
@@ -331,7 +331,7 @@
       "dollarVolume": 8016450515,
       "marketCap": 186420277320,
       "sector": "通信網路業",
-      "theme": "光通訊與矽光子",
+      "theme": "矽光子 CPO",
       "isNew": false,
       "rankChange": 5,
       "streak": 2
@@ -415,7 +415,7 @@
       "dollarVolume": 6318411050,
       "marketCap": 574081751700,
       "sector": "其他電子業",
-      "theme": "設備廠",
+      "theme": "半導體設備",
       "isNew": false,
       "rankChange": 1,
       "streak": 2
@@ -429,7 +429,7 @@
       "dollarVolume": 6270947798,
       "marketCap": 1190333589456,
       "sector": "半導體業",
-      "theme": "成熟期半導體",
+      "theme": "記憶體",
       "isNew": false,
       "rankChange": -12,
       "streak": 159
@@ -541,7 +541,7 @@
       "dollarVolume": 5624022480,
       "marketCap": 268331404462,
       "sector": "半導體業",
-      "theme": "封測",
+      "theme": "CoWoS 先進封裝",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -555,7 +555,7 @@
       "dollarVolume": 5446165090,
       "marketCap": 495785423540,
       "sector": "半導體業",
-      "theme": "設備廠",
+      "theme": "半導體測試",
       "isNew": false,
       "rankChange": -4,
       "streak": 2
@@ -695,26 +695,23 @@
       "dollarVolume": 4027516895,
       "marketCap": 479243533325,
       "sector": "半導體業",
-      "theme": "IP 矽智財",
+      "theme": "高速傳輸晶片",
       "isNew": false,
       "rankChange": -11,
       "streak": 3
     }
   ],
   "asOf": "2026-12-03T13:30:00+08:00",
-  "generatedAt": "2026-12-03T10:58:29.966Z",
+  "generatedAt": "2026-12-03T11:50:56.006Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "PCB",
-      "reason": "受惠於伺服器高階板與高速傳輸需求暢旺，相關供應鏈股價強勢噴出。",
+      "reason": "受惠於AI伺服器與高速運算需求帶動，高階印刷電路板及相關零組件供應鏈獲資金強烈追捧。",
       "symbols": [
-        "2383",
+        "3037",
         "2313",
-        "6274",
-        "6213",
-        "1815",
         "2368",
         "4958",
         "3715",
@@ -723,12 +720,47 @@
         "2367",
         "6672"
       ],
-      "count": 12,
-      "avgChange": 7.206390571371698
+      "count": 9,
+      "avgChange": 6.176072769425704
+    },
+    {
+      "theme": "PCB 銅箔基板",
+      "reason": "AI資料中心升級推升高速低延遲材料需求，CCL廠營運展望強勁並帶動股價飆漲。",
+      "symbols": [
+        "2383",
+        "6274",
+        "6213"
+      ],
+      "count": 3,
+      "avgChange": 9.920310062380354
+    },
+    {
+      "theme": "AI 伺服器",
+      "reason": "全球各大雲端服務商持續擴大AI基礎設施資本支出，相關硬體組裝與電源供應大廠備受青睞。",
+      "symbols": [
+        "2308",
+        "2301",
+        "2317",
+        "6669"
+      ],
+      "count": 4,
+      "avgChange": 6.703733217394016
+    },
+    {
+      "theme": "CoWoS 先進封裝",
+      "reason": "台積電擴產帶動半導體先進封裝設備與封測廠訂單滿手，成為盤面主流焦點之一。",
+      "symbols": [
+        "2330",
+        "3711",
+        "2449",
+        "3374"
+      ],
+      "count": 4,
+      "avgChange": 4.293850250846803
     },
     {
       "theme": "散熱",
-      "reason": "AI 晶片功耗大增推升水冷與高階散熱需求，買盤積極湧入散熱雙雄。",
+      "reason": "高功耗AI晶片帶動液冷與散熱模組需求急遽增長，相關概念股成為市場資金追逐熱點。",
       "symbols": [
         "3017",
         "3324"
@@ -737,48 +769,17 @@
       "avgChange": 8.776215207784919
     },
     {
-      "theme": "ABF 載板",
-      "reason": "AI 伺服器與高階運算晶片拉動載板需求，市況回溫帶動族群大漲。",
-      "symbols": [
-        "3037",
-        "3189",
-        "8046"
-      ],
-      "count": 3,
-      "avgChange": 7.696980398965014
-    },
-    {
-      "theme": "IP 矽智財",
-      "reason": "自研晶片(ASIC)商機爆發，矽智財廠備受法人與資金青睞。",
-      "symbols": [
-        "3443",
-        "3661",
-        "5274"
-      ],
-      "count": 3,
-      "avgChange": 4.618782112859502
-    },
-    {
-      "theme": "光通訊與矽光子",
-      "reason": "資料中心升級 800G 與矽光子 CPO 技術題材持續發酵，激勵股價攻高。",
-      "symbols": [
-        "3105",
-        "3081"
-      ],
-      "count": 2,
-      "avgChange": 9.210274103891125
-    },
-    {
       "theme": "記憶體",
-      "reason": "記憶體報價落底回升，加上 AI 帶動 HBM 及高頻寬需求吸引買盤。",
+      "reason": "產業庫存去化告一段落且報價回升，DRAM與記憶體模組廠營運轉機受到市場資金卡位。",
       "symbols": [
         "2408",
+        "2303",
         "2344",
         "6488",
         "8299"
       ],
-      "count": 4,
-      "avgChange": 4.675232515518133
+      "count": 5,
+      "avgChange": 4.127699467742817
     }
   ],
   "newEntrants": [
@@ -813,7 +814,7 @@
     {
       "symbol": "2449",
       "name": "京元電子",
-      "theme": "封測",
+      "theme": "CoWoS 先進封裝",
       "changePercent": 7.455012853470437,
       "reason": ""
     },
