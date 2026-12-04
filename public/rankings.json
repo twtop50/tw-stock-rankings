@@ -23,7 +23,7 @@
       "dollarVolume": 35456847525,
       "marketCap": 6411671008465,
       "sector": "半導體業",
-      "theme": "AI 晶片",
+      "theme": "IC 設計",
       "isNew": false,
       "rankChange": 0,
       "streak": 178
@@ -51,7 +51,7 @@
       "dollarVolume": 32187307211,
       "marketCap": 259451515008,
       "sector": "半導體業",
-      "theme": "砷化鎵光通訊",
+      "theme": "第三代半導體",
       "isNew": false,
       "rankChange": 2,
       "streak": 7
@@ -121,7 +121,7 @@
       "dollarVolume": 19554375642,
       "marketCap": 290564748709.5,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "PCB 族群",
       "isNew": false,
       "rankChange": -1,
       "streak": 6
@@ -163,7 +163,7 @@
       "dollarVolume": 17129428844,
       "marketCap": 199783776960,
       "sector": "玻璃陶瓷",
-      "theme": "傳產玻璃",
+      "theme": "玻璃陶瓷",
       "isNew": false,
       "rankChange": 3,
       "streak": 7
@@ -233,7 +233,7 @@
       "dollarVolume": 12182328728,
       "marketCap": 81438138715,
       "sector": "電子零組件業",
-      "theme": "玻纖布",
+      "theme": "玻璃纖維布",
       "isNew": false,
       "rankChange": 7,
       "streak": 7
@@ -247,7 +247,7 @@
       "dollarVolume": 12097131809,
       "marketCap": 508309983176,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "PCB 族群",
       "isNew": false,
       "rankChange": 0,
       "streak": 7
@@ -303,7 +303,7 @@
       "dollarVolume": 10095837643,
       "marketCap": 482591778475,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "PCB 族群",
       "isNew": false,
       "rankChange": 0,
       "streak": 7
@@ -429,7 +429,7 @@
       "dollarVolume": 6270947798,
       "marketCap": 1190333589456,
       "sector": "半導體業",
-      "theme": "記憶體",
+      "theme": "晶圓代工",
       "isNew": false,
       "rankChange": -12,
       "streak": 159
@@ -443,7 +443,7 @@
       "dollarVolume": 6204364518,
       "marketCap": 48774951944,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "PCB 族群",
       "isNew": false,
       "rankChange": 5,
       "streak": 3
@@ -457,7 +457,7 @@
       "dollarVolume": 6195665266,
       "marketCap": 30487898714,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "PCB 族群",
       "isNew": false,
       "rankChange": -13,
       "streak": 2
@@ -471,7 +471,7 @@
       "dollarVolume": 6118210048,
       "marketCap": 86890272000,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "PCB 銅箔基板",
       "isNew": false,
       "rankChange": 4,
       "streak": 2
@@ -541,7 +541,7 @@
       "dollarVolume": 5624022480,
       "marketCap": 268331404462,
       "sector": "半導體業",
-      "theme": "CoWoS 先進封裝",
+      "theme": "半導體測試",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -569,7 +569,7 @@
       "dollarVolume": 5010179335,
       "marketCap": 32487646050,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "PCB 族群",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -583,7 +583,7 @@
       "dollarVolume": 4997415494,
       "marketCap": 317924462450,
       "sector": "半導體業",
-      "theme": "記憶體",
+      "theme": "矽晶圓",
       "isNew": false,
       "rankChange": -12,
       "streak": 3
@@ -597,7 +597,7 @@
       "dollarVolume": 4965631655,
       "marketCap": 37246013932.5,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "PCB 族群",
       "isNew": false,
       "rankChange": 3,
       "streak": 3
@@ -695,48 +695,64 @@
       "dollarVolume": 4027516895,
       "marketCap": 479243533325,
       "sector": "半導體業",
-      "theme": "高速傳輸晶片",
+      "theme": "IP 矽智財",
       "isNew": false,
       "rankChange": -11,
       "streak": 3
     }
   ],
   "asOf": "2026-12-03T13:30:00+08:00",
-  "generatedAt": "2026-12-03T11:50:56.006Z",
+  "generatedAt": "2026-12-04T07:33:23.805Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
-      "theme": "PCB",
-      "reason": "受惠於AI伺服器與高速運算需求帶動，高階印刷電路板及相關零組件供應鏈獲資金強烈追捧。",
-      "symbols": [
-        "3037",
-        "2313",
-        "2368",
-        "4958",
-        "3715",
-        "2355",
-        "8358",
-        "2367",
-        "6672"
-      ],
-      "count": 9,
-      "avgChange": 6.176072769425704
-    },
-    {
       "theme": "PCB 銅箔基板",
-      "reason": "AI資料中心升級推升高速低延遲材料需求，CCL廠營運展望強勁並帶動股價飆漲。",
+      "reason": "受惠於高階 AI 伺服器與高速運算對於高頻高速材料需求強勁，相關供應鏈營收亮眼並獲資金高度青睞。",
       "symbols": [
         "2383",
         "6274",
-        "6213"
+        "6213",
+        "8358"
+      ],
+      "count": 4,
+      "avgChange": 9.916270885443414
+    },
+    {
+      "theme": "散熱",
+      "reason": "AI 晶片功耗大幅提升推動水冷與高階散熱解決方案需求急迫，成為市場資金追逐的強勢焦點。",
+      "symbols": [
+        "3017",
+        "3324"
+      ],
+      "count": 2,
+      "avgChange": 8.776215207784919
+    },
+    {
+      "theme": "ABF 載板",
+      "reason": "受惠於高效能運算 (HPC) 與 AI 晶片需求復甦，高階載板出貨放量带动股價強勢上攻。",
+      "symbols": [
+        "3037",
+        "3189",
+        "8046"
       ],
       "count": 3,
-      "avgChange": 9.920310062380354
+      "avgChange": 7.696980398965014
+    },
+    {
+      "theme": "CoWoS 先進封裝",
+      "reason": "台積電擴大先進封裝產能以滿足強大 AI 需求，相關設備與封測供應鏈全面受惠。",
+      "symbols": [
+        "2330",
+        "3711",
+        "3374"
+      ],
+      "count": 3,
+      "avgChange": 3.240129383305591
     },
     {
       "theme": "AI 伺服器",
-      "reason": "全球各大雲端服務商持續擴大AI基礎設施資本支出，相關硬體組裝與電源供應大廠備受青睞。",
+      "reason": "全球雲端大廠持續擴大資本支出佈局 AI 基礎設施，帶動伺服器代工與相關零組件廠營運爆發。",
       "symbols": [
         "2308",
         "2301",
@@ -747,39 +763,15 @@
       "avgChange": 6.703733217394016
     },
     {
-      "theme": "CoWoS 先進封裝",
-      "reason": "台積電擴產帶動半導體先進封裝設備與封測廠訂單滿手，成為盤面主流焦點之一。",
-      "symbols": [
-        "2330",
-        "3711",
-        "2449",
-        "3374"
-      ],
-      "count": 4,
-      "avgChange": 4.293850250846803
-    },
-    {
-      "theme": "散熱",
-      "reason": "高功耗AI晶片帶動液冷與散熱模組需求急遽增長，相關概念股成為市場資金追逐熱點。",
-      "symbols": [
-        "3017",
-        "3324"
-      ],
-      "count": 2,
-      "avgChange": 8.776215207784919
-    },
-    {
       "theme": "記憶體",
-      "reason": "產業庫存去化告一段落且報價回升，DRAM與記憶體模組廠營運轉機受到市場資金卡位。",
+      "reason": "受惠於 AI 帶動 HBM 及傳統記憶體庫存去化完成且報價回穩，整體產業迎來景氣復甦契機。",
       "symbols": [
         "2408",
-        "2303",
         "2344",
-        "6488",
         "8299"
       ],
-      "count": 5,
-      "avgChange": 4.127699467742817
+      "count": 3,
+      "avgChange": 4.05075249856695
     }
   ],
   "newEntrants": [
@@ -814,14 +806,14 @@
     {
       "symbol": "2449",
       "name": "京元電子",
-      "theme": "CoWoS 先進封裝",
+      "theme": "半導體測試",
       "changePercent": 7.455012853470437,
       "reason": ""
     },
     {
       "symbol": "2367",
       "name": "燿華",
-      "theme": "PCB",
+      "theme": "PCB 族群",
       "changePercent": 1.4332965821389196,
       "reason": ""
     },
