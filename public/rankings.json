@@ -9,7 +9,7 @@
       "dollarVolume": 75105141640,
       "marketCap": 55495261035800,
       "sector": "半導體業",
-      "theme": "權值股",
+      "theme": "CoWoS先進封裝",
       "isNew": false,
       "rankChange": 0,
       "streak": 180
@@ -23,7 +23,7 @@
       "dollarVolume": 36308988735,
       "marketCap": 5978341553575,
       "sector": "半導體業",
-      "theme": "IC設計",
+      "theme": "AI晶片",
       "isNew": false,
       "rankChange": 0,
       "streak": 180
@@ -135,7 +135,7 @@
       "dollarVolume": 12515438530,
       "marketCap": 222992641984,
       "sector": "半導體業",
-      "theme": "半導體",
+      "theme": "化合物半導體",
       "isNew": false,
       "rankChange": 0,
       "streak": 9
@@ -149,7 +149,7 @@
       "dollarVolume": 11939933887,
       "marketCap": 1879604716593,
       "sector": "塑膠工業",
-      "theme": "塑膠化工",
+      "theme": "塑膠化學",
       "isNew": false,
       "rankChange": -2,
       "streak": 86
@@ -191,7 +191,7 @@
       "dollarVolume": 9026229305,
       "marketCap": 15641844500,
       "sector": "數位雲端",
-      "theme": "數位雲端",
+      "theme": "資安",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -233,7 +233,7 @@
       "dollarVolume": 7640747736,
       "marketCap": 2432544369706,
       "sector": "半導體業",
-      "theme": "CoWoS先進封裝",
+      "theme": "先進封測",
       "isNew": false,
       "rankChange": -2,
       "streak": 40
@@ -275,7 +275,7 @@
       "dollarVolume": 6830124265,
       "marketCap": 3012209750358,
       "sector": "其他電子業",
-      "theme": "權值股",
+      "theme": "權值代工",
       "isNew": false,
       "rankChange": 24,
       "streak": 50
@@ -303,7 +303,7 @@
       "dollarVolume": 6362456683,
       "marketCap": 69452903206,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "玻纖布",
       "isNew": false,
       "rankChange": 0,
       "streak": 9
@@ -429,7 +429,7 @@
       "dollarVolume": 4474708200,
       "marketCap": 493285060720,
       "sector": "其他電子業",
-      "theme": "半導體設備",
+      "theme": "設備檢測",
       "isNew": false,
       "rankChange": 9,
       "streak": 4
@@ -457,7 +457,7 @@
       "dollarVolume": 4288206955,
       "marketCap": 455541250115,
       "sector": "半導體業",
-      "theme": "IP矽智財",
+      "theme": "高速傳輸",
       "isNew": false,
       "rankChange": -17,
       "streak": 5
@@ -499,7 +499,7 @@
       "dollarVolume": 3872358345,
       "marketCap": 101246433750,
       "sector": "通信網路業",
-      "theme": "網通",
+      "theme": "低軌衛星",
       "isNew": false,
       "rankChange": 7,
       "streak": 6
@@ -667,7 +667,7 @@
       "dollarVolume": 2870955978,
       "marketCap": 70164042936.5,
       "sector": "光電業",
-      "theme": "光電",
+      "theme": "光電業",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -695,20 +695,20 @@
       "dollarVolume": 2781861233,
       "marketCap": 95711425722,
       "sector": "通信網路業",
-      "theme": "低軌衛星",
+      "theme": "網通",
       "isNew": true,
       "rankChange": null,
       "streak": 1
     }
   ],
   "asOf": "2026-12-07T13:30:00+08:00",
-  "generatedAt": "2026-12-07T08:03:28.740Z",
+  "generatedAt": "2026-12-07T09:03:04.475Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "IP矽智財",
-      "reason": "受惠於AI晶片設計需求暢旺及特殊應用晶片(ASIC)趨勢，部分個股逆勢走揚展現強勁防禦與成長力道。",
+      "reason": "受惠AI晶片設計需求持續擴增，相關IP矽智財廠具備高本益比與技術優勢吸引資金點火。",
       "symbols": [
         "3529"
       ],
@@ -716,29 +716,29 @@
       "avgChange": 9.826589595375722
     },
     {
-      "theme": "資訊服務",
-      "reason": "資安及企業數位轉型需求穩健，搭配零組件修正資金轉進防禦型軟體與資訊服務族群。",
-      "symbols": [
-        "3029"
-      ],
-      "count": 1,
-      "avgChange": 0.33003300330033003
-    },
-    {
-      "theme": "光電",
-      "reason": "傳統光電零組件受特定利基訂單點火，在盤勢震盪中吸引短線資金進駐。",
+      "theme": "光電業",
+      "reason": "特定面板與零組件族群在盤勢震盪中展現抗跌力道，獲得短線買盤逆勢進駐。",
       "symbols": [
         "2466"
       ],
       "count": 1,
       "avgChange": 2.01765447667087
+    },
+    {
+      "theme": "資訊服務",
+      "reason": "數位轉型與資安需求穩健，部分軟體資服商營收表現佳獲資金青睞。",
+      "symbols": [
+        "3029"
+      ],
+      "count": 1,
+      "avgChange": 0.33003300330033003
     }
   ],
   "newEntrants": [
     {
       "symbol": "7765",
       "name": "中華資安",
-      "theme": "數位雲端",
+      "theme": "資安",
       "changePercent": -5.178791615289765,
       "reason": ""
     },
@@ -815,14 +815,14 @@
     {
       "symbol": "2466",
       "name": "冠西電",
-      "theme": "光電",
+      "theme": "光電業",
       "changePercent": 2.01765447667087,
       "reason": ""
     },
     {
       "symbol": "6285",
       "name": "啟碁",
-      "theme": "低軌衛星",
+      "theme": "網通",
       "changePercent": -4.3478260869565215,
       "reason": ""
     }
