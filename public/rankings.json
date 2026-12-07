@@ -9,7 +9,7 @@
       "dollarVolume": 75308842550,
       "marketCap": 55495261035800,
       "sector": "半導體業",
-      "theme": "權王與晶圓代工",
+      "theme": "權值半導體",
       "isNew": false,
       "rankChange": 0,
       "streak": 180
@@ -135,7 +135,7 @@
       "dollarVolume": 12515438530,
       "marketCap": 222992641984,
       "sector": "半導體業",
-      "theme": "化合物半導體",
+      "theme": "砷化鎵",
       "isNew": false,
       "rankChange": 0,
       "streak": 9
@@ -191,7 +191,7 @@
       "dollarVolume": 9026229305,
       "marketCap": 15641844500,
       "sector": "數位雲端",
-      "theme": "資訊服務",
+      "theme": "數位雲端",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -233,7 +233,7 @@
       "dollarVolume": 7640747736,
       "marketCap": 2432544369706,
       "sector": "半導體業",
-      "theme": "CoWoS先進封裝",
+      "theme": "封測",
       "isNew": false,
       "rankChange": -2,
       "streak": 40
@@ -247,7 +247,7 @@
       "dollarVolume": 7444703035,
       "marketCap": 1094805233807.9999,
       "sector": "半導體業",
-      "theme": "晶圓代工",
+      "theme": "權值半導體",
       "isNew": false,
       "rankChange": 6,
       "streak": 161
@@ -429,7 +429,7 @@
       "dollarVolume": 4474708200,
       "marketCap": 493285060720,
       "sector": "其他電子業",
-      "theme": "半導體設備",
+      "theme": "設備廠",
       "isNew": false,
       "rankChange": 9,
       "streak": 4
@@ -457,10 +457,24 @@
       "dollarVolume": 4288206955,
       "marketCap": 455541250115,
       "sector": "半導體業",
-      "theme": "IC設計",
+      "theme": "高速傳輸",
       "isNew": false,
       "rankChange": -17,
       "streak": 5
+    },
+    {
+      "symbol": "3529",
+      "market": "tpex",
+      "name": "力旺",
+      "price": 2850,
+      "changePercent": 9.826589595375722,
+      "dollarVolume": 4220106150,
+      "marketCap": 212856502200,
+      "sector": "半導體業",
+      "theme": "IP矽智財",
+      "isNew": true,
+      "rankChange": null,
+      "streak": 1
     },
     {
       "symbol": "3189",
@@ -473,7 +487,7 @@
       "sector": "半導體業",
       "theme": "ABF載板",
       "isNew": false,
-      "rankChange": -21,
+      "rankChange": -22,
       "streak": 9
     },
     {
@@ -487,7 +501,7 @@
       "sector": "電子零組件業",
       "theme": "PCB",
       "isNew": false,
-      "rankChange": 11,
+      "rankChange": 10,
       "streak": 5
     },
     {
@@ -501,7 +515,7 @@
       "sector": "通信網路業",
       "theme": "低軌衛星",
       "isNew": false,
-      "rankChange": 7,
+      "rankChange": 6,
       "streak": 6
     },
     {
@@ -515,7 +529,7 @@
       "sector": "半導體業",
       "theme": "矽晶圓",
       "isNew": false,
-      "rankChange": 13,
+      "rankChange": 12,
       "streak": 5
     },
     {
@@ -571,7 +585,7 @@
       "sector": "通信網路業",
       "theme": "矽光子CPO",
       "isNew": false,
-      "rankChange": -22,
+      "rankChange": -23,
       "streak": 4
     },
     {
@@ -599,7 +613,7 @@
       "sector": "電子零組件業",
       "theme": "被動元件",
       "isNew": false,
-      "rankChange": -18,
+      "rankChange": -19,
       "streak": 2
     },
     {
@@ -627,22 +641,8 @@
       "sector": "其他電子業",
       "theme": "線束",
       "isNew": false,
-      "rankChange": -9,
+      "rankChange": -10,
       "streak": 2
-    },
-    {
-      "symbol": "3529",
-      "market": "tpex",
-      "name": "力旺",
-      "price": 2850,
-      "changePercent": 9.826589595375722,
-      "dollarVolume": 3231156150,
-      "marketCap": 212856502200,
-      "sector": "半導體業",
-      "theme": "IP矽智財",
-      "isNew": true,
-      "rankChange": null,
-      "streak": 1
     },
     {
       "symbol": "6274",
@@ -667,7 +667,7 @@
       "dollarVolume": 2870955978,
       "marketCap": 70164042936.5,
       "sector": "光電業",
-      "theme": "光電業",
+      "theme": "光電零組件",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -681,7 +681,7 @@
       "dollarVolume": 2782179439,
       "marketCap": 38515996848,
       "sector": "其他電子業",
-      "theme": "智慧自動化",
+      "theme": "自動化設備",
       "isNew": false,
       "rankChange": -10,
       "streak": 2
@@ -702,13 +702,13 @@
     }
   ],
   "asOf": "2026-12-07T13:30:00+08:00",
-  "generatedAt": "2026-12-07T09:32:49.171Z",
+  "generatedAt": "2026-12-07T10:03:53.796Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "IP矽智財",
-      "reason": "受惠於AI晶片設計需求暢旺及高階製程導入，IP矽智財族群展現抗跌力道甚至逆勢走強。",
+      "reason": "受惠於人工智慧晶片設計需求暢旺，資金點火高價IP與IC設計族群抗跌走高。",
       "symbols": [
         "3529"
       ],
@@ -717,7 +717,7 @@
     },
     {
       "theme": "資訊服務",
-      "reason": "企業數位轉型與資安需求持续上升，帶動資訊服務商接單動能穩健。",
+      "reason": "企業與政府數位轉型需求持穩，資安與軟體服務商在盤勢震盪中受到資金青睞。",
       "symbols": [
         "3029"
       ],
@@ -725,8 +725,8 @@
       "avgChange": 0.33003300330033003
     },
     {
-      "theme": "光電業",
-      "reason": "特定光電零組件受惠於利基型應用需求與轉機題材，吸引短線資金點火。",
+      "theme": "光電零組件",
+      "reason": "特定光電轉型零組件受市場題材支撐，表現相對大盤抗跌強勢。",
       "symbols": [
         "2466"
       ],
@@ -738,7 +738,7 @@
     {
       "symbol": "7765",
       "name": "中華資安",
-      "theme": "資訊服務",
+      "theme": "數位雲端",
       "changePercent": -5.178791615289765,
       "reason": ""
     },
@@ -768,6 +768,13 @@
       "name": "零壹",
       "theme": "資訊服務",
       "changePercent": 0.33003300330033003,
+      "reason": ""
+    },
+    {
+      "symbol": "3529",
+      "name": "力旺",
+      "theme": "IP矽智財",
+      "changePercent": 9.826589595375722,
       "reason": ""
     },
     {
@@ -806,16 +813,9 @@
       "reason": ""
     },
     {
-      "symbol": "3529",
-      "name": "力旺",
-      "theme": "IP矽智財",
-      "changePercent": 9.826589595375722,
-      "reason": ""
-    },
-    {
       "symbol": "2466",
       "name": "冠西電",
-      "theme": "光電業",
+      "theme": "光電零組件",
       "changePercent": 2.01765447667087,
       "reason": ""
     },
