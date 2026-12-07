@@ -9,7 +9,7 @@
       "dollarVolume": 75308842550,
       "marketCap": 55495261035800,
       "sector": "半導體業",
-      "theme": "權值半導體",
+      "theme": "晶圓代工",
       "isNew": false,
       "rankChange": 0,
       "streak": 180
@@ -135,7 +135,7 @@
       "dollarVolume": 12515438530,
       "marketCap": 222992641984,
       "sector": "半導體業",
-      "theme": "半導體",
+      "theme": "砷化鎵",
       "isNew": false,
       "rankChange": 0,
       "streak": 9
@@ -149,7 +149,7 @@
       "dollarVolume": 11939933887,
       "marketCap": 1879604716593,
       "sector": "塑膠工業",
-      "theme": "塑膠化工",
+      "theme": "塑膠",
       "isNew": false,
       "rankChange": -2,
       "streak": 86
@@ -233,7 +233,7 @@
       "dollarVolume": 7640747736,
       "marketCap": 2432544369706,
       "sector": "半導體業",
-      "theme": "CoWoS先進封裝",
+      "theme": "封測",
       "isNew": false,
       "rankChange": -2,
       "streak": 40
@@ -247,7 +247,7 @@
       "dollarVolume": 7444703035,
       "marketCap": 1094805233807.9999,
       "sector": "半導體業",
-      "theme": "權值半導體",
+      "theme": "晶圓代工",
       "isNew": false,
       "rankChange": 6,
       "streak": 161
@@ -303,7 +303,7 @@
       "dollarVolume": 6362456683,
       "marketCap": 69452903206,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "玻纖布",
       "isNew": false,
       "rankChange": 0,
       "streak": 9
@@ -359,7 +359,7 @@
       "dollarVolume": 5733174530,
       "marketCap": 173320423680,
       "sector": "玻璃陶瓷",
-      "theme": "傳統建材",
+      "theme": "玻璃陶瓷",
       "isNew": false,
       "rankChange": -8,
       "streak": 9
@@ -429,7 +429,7 @@
       "dollarVolume": 4474708200,
       "marketCap": 493285060720,
       "sector": "其他電子業",
-      "theme": "半導體設備",
+      "theme": "設備廠",
       "isNew": false,
       "rankChange": 9,
       "streak": 4
@@ -513,7 +513,7 @@
       "dollarVolume": 3872358345,
       "marketCap": 101246433750,
       "sector": "通信網路業",
-      "theme": "低軌衛星",
+      "theme": "網通",
       "isNew": false,
       "rankChange": 6,
       "streak": 6
@@ -597,7 +597,7 @@
       "dollarVolume": 3693631895,
       "marketCap": 624672306960,
       "sector": "電子零組件業",
-      "theme": "伺服器滑軌",
+      "theme": "機殼",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -667,7 +667,7 @@
       "dollarVolume": 2870955978,
       "marketCap": 70164042936.5,
       "sector": "光電業",
-      "theme": "光電零組件",
+      "theme": "光電業",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -702,13 +702,13 @@
     }
   ],
   "asOf": "2026-12-07T13:30:00+08:00",
-  "generatedAt": "2026-12-07T22:28:04.384Z",
+  "generatedAt": "2026-12-07T23:07:06.863Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "IP矽智財",
-      "reason": "部分高價IP矽智財個股受市場資金青睞逆勢走揚，展現強勁抗跌與攻擊力道。",
+      "reason": "受惠AI特殊應用晶片(ASIC)設計需求強勁，相關智財權廠營運成長潛力備受資金青睞。",
       "symbols": [
         "3529"
       ],
@@ -717,7 +717,7 @@
     },
     {
       "theme": "資訊服務",
-      "reason": "數位轉型與資安需求延續，資訊服務族群中出現零星資金點火上漲。",
+      "reason": "企業數位轉型與資安需求延續，資訊服務類股展現抗跌力道與資金避風港特質。",
       "symbols": [
         "3029"
       ],
@@ -725,8 +725,8 @@
       "avgChange": 0.33003300330033003
     },
     {
-      "theme": "光電零組件",
-      "reason": "特定光電零組件個股因利基型題材發酵，獲買盤支撐逆勢收紅。",
+      "theme": "光電業",
+      "reason": "特定光電零組件受惠利基型應用訂單增溫，短線吸引零星買盤進駐點火。",
       "symbols": [
         "2466"
       ],
@@ -801,7 +801,7 @@
     {
       "symbol": "2059",
       "name": "川湖",
-      "theme": "伺服器滑軌",
+      "theme": "機殼",
       "changePercent": -9.084604715672677,
       "reason": ""
     },
@@ -815,7 +815,7 @@
     {
       "symbol": "2466",
       "name": "冠西電",
-      "theme": "光電零組件",
+      "theme": "光電業",
       "changePercent": 2.01765447667087,
       "reason": ""
     },
