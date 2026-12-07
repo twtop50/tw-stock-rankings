@@ -9,7 +9,7 @@
       "dollarVolume": 75308842550,
       "marketCap": 55495261035800,
       "sector": "半導體業",
-      "theme": "權值股",
+      "theme": "權值半導體",
       "isNew": false,
       "rankChange": 0,
       "streak": 180
@@ -135,7 +135,7 @@
       "dollarVolume": 12515438530,
       "marketCap": 222992641984,
       "sector": "半導體業",
-      "theme": "砷化鎵",
+      "theme": "半導體",
       "isNew": false,
       "rankChange": 0,
       "streak": 9
@@ -149,7 +149,7 @@
       "dollarVolume": 11939933887,
       "marketCap": 1879604716593,
       "sector": "塑膠工業",
-      "theme": "塑膠化學",
+      "theme": "塑膠化工",
       "isNew": false,
       "rankChange": -2,
       "streak": 86
@@ -191,7 +191,7 @@
       "dollarVolume": 9026229305,
       "marketCap": 15641844500,
       "sector": "數位雲端",
-      "theme": "資訊服務",
+      "theme": "數位雲端",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -247,7 +247,7 @@
       "dollarVolume": 7444703035,
       "marketCap": 1094805233807.9999,
       "sector": "半導體業",
-      "theme": "晶圓代工",
+      "theme": "權值半導體",
       "isNew": false,
       "rankChange": 6,
       "streak": 161
@@ -303,7 +303,7 @@
       "dollarVolume": 6362456683,
       "marketCap": 69452903206,
       "sector": "電子零組件業",
-      "theme": "玻纖布",
+      "theme": "PCB",
       "isNew": false,
       "rankChange": 0,
       "streak": 9
@@ -359,7 +359,7 @@
       "dollarVolume": 5733174530,
       "marketCap": 173320423680,
       "sector": "玻璃陶瓷",
-      "theme": "傳統產業",
+      "theme": "傳統建材",
       "isNew": false,
       "rankChange": -8,
       "streak": 9
@@ -597,7 +597,7 @@
       "dollarVolume": 3693631895,
       "marketCap": 624672306960,
       "sector": "電子零組件業",
-      "theme": "機殼",
+      "theme": "伺服器滑軌",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -702,13 +702,13 @@
     }
   ],
   "asOf": "2026-12-07T13:30:00+08:00",
-  "generatedAt": "2026-12-07T22:03:28.106Z",
+  "generatedAt": "2026-12-07T22:28:04.384Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "IP矽智財",
-      "reason": "受惠於AI晶片設計需求持續強勁，特定IP指標股逆勢展現強勢買盤吸引資金駐足。",
+      "reason": "部分高價IP矽智財個股受市場資金青睞逆勢走揚，展現強勁抗跌與攻擊力道。",
       "symbols": [
         "3529"
       ],
@@ -717,7 +717,7 @@
     },
     {
       "theme": "資訊服務",
-      "reason": "企業數位轉型與資安需求穩健，帶動資訊服務類股在盤勢震盪中維持相對抗跌與零星漲勢。",
+      "reason": "數位轉型與資安需求延續，資訊服務族群中出現零星資金點火上漲。",
       "symbols": [
         "3029"
       ],
@@ -726,7 +726,7 @@
     },
     {
       "theme": "光電零組件",
-      "reason": "利基型光電元件個股獲短線資金點火，逆勢突圍表現亮眼。",
+      "reason": "特定光電零組件個股因利基型題材發酵，獲買盤支撐逆勢收紅。",
       "symbols": [
         "2466"
       ],
@@ -738,7 +738,7 @@
     {
       "symbol": "7765",
       "name": "中華資安",
-      "theme": "資訊服務",
+      "theme": "數位雲端",
       "changePercent": -5.178791615289765,
       "reason": ""
     },
@@ -801,7 +801,7 @@
     {
       "symbol": "2059",
       "name": "川湖",
-      "theme": "機殼",
+      "theme": "伺服器滑軌",
       "changePercent": -9.084604715672677,
       "reason": ""
     },
