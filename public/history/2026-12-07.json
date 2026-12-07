@@ -9,7 +9,7 @@
       "dollarVolume": 75308842550,
       "marketCap": 55495261035800,
       "sector": "半導體業",
-      "theme": "權值半導體",
+      "theme": "權值股",
       "isNew": false,
       "rankChange": 0,
       "streak": 180
@@ -135,7 +135,7 @@
       "dollarVolume": 12515438530,
       "marketCap": 222992641984,
       "sector": "半導體業",
-      "theme": "網通",
+      "theme": "砷化鎵",
       "isNew": false,
       "rankChange": 0,
       "streak": 9
@@ -191,7 +191,7 @@
       "dollarVolume": 9026229305,
       "marketCap": 15641844500,
       "sector": "數位雲端",
-      "theme": "資安",
+      "theme": "資訊服務",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -217,7 +217,7 @@
       "price": 2570,
       "changePercent": -9.98248686514886,
       "dollarVolume": 7824587070,
-      "marketCap": 1009162174990,
+      "marketCap": 1013810019990,
       "sector": "電腦及週邊設備業",
       "theme": "散熱",
       "isNew": false,
@@ -247,7 +247,7 @@
       "dollarVolume": 7444703035,
       "marketCap": 1094805233807.9999,
       "sector": "半導體業",
-      "theme": "權值半導體",
+      "theme": "晶圓代工",
       "isNew": false,
       "rankChange": 6,
       "streak": 161
@@ -275,7 +275,7 @@
       "dollarVolume": 6955896265,
       "marketCap": 3012209750358,
       "sector": "其他電子業",
-      "theme": "權值半導體",
+      "theme": "鴻海集團",
       "isNew": false,
       "rankChange": 24,
       "streak": 50
@@ -303,7 +303,7 @@
       "dollarVolume": 6362456683,
       "marketCap": 69452903206,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "玻纖布",
       "isNew": false,
       "rankChange": 0,
       "streak": 9
@@ -359,7 +359,7 @@
       "dollarVolume": 5733174530,
       "marketCap": 173320423680,
       "sector": "玻璃陶瓷",
-      "theme": "玻璃陶瓷",
+      "theme": "傳統產業",
       "isNew": false,
       "rankChange": -8,
       "streak": 9
@@ -429,7 +429,7 @@
       "dollarVolume": 4474708200,
       "marketCap": 493285060720,
       "sector": "其他電子業",
-      "theme": "設備廠",
+      "theme": "半導體設備",
       "isNew": false,
       "rankChange": 9,
       "streak": 4
@@ -457,7 +457,7 @@
       "dollarVolume": 4288206955,
       "marketCap": 455541250115,
       "sector": "半導體業",
-      "theme": "IP矽智財",
+      "theme": "高速傳輸",
       "isNew": false,
       "rankChange": -17,
       "streak": 5
@@ -527,7 +527,7 @@
       "dollarVolume": 3806378300,
       "marketCap": 281484615425,
       "sector": "半導體業",
-      "theme": "半導體材料",
+      "theme": "矽晶圓",
       "isNew": false,
       "rankChange": 12,
       "streak": 5
@@ -597,7 +597,7 @@
       "dollarVolume": 3693631895,
       "marketCap": 624672306960,
       "sector": "電子零組件業",
-      "theme": "伺服器滑軌",
+      "theme": "機殼",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -667,7 +667,7 @@
       "dollarVolume": 2870955978,
       "marketCap": 70164042936.5,
       "sector": "光電業",
-      "theme": "光電業",
+      "theme": "光電零組件",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -681,7 +681,7 @@
       "dollarVolume": 2782179439,
       "marketCap": 38515996848,
       "sector": "其他電子業",
-      "theme": "設備廠",
+      "theme": "機器人",
       "isNew": false,
       "rankChange": -10,
       "streak": 2
@@ -702,13 +702,13 @@
     }
   ],
   "asOf": "2026-12-07T13:30:00+08:00",
-  "generatedAt": "2026-12-07T21:22:48.908Z",
+  "generatedAt": "2026-12-07T22:03:28.106Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "IP矽智財",
-      "reason": "受惠於AI晶片設計需求強勁及高本益比族群資金點火，部分個股逆勢走高展現強勢抗跌能力。",
+      "reason": "受惠於AI晶片設計需求持續強勁，特定IP指標股逆勢展現強勢買盤吸引資金駐足。",
       "symbols": [
         "3529"
       ],
@@ -717,7 +717,7 @@
     },
     {
       "theme": "資訊服務",
-      "reason": "企業數位轉型與資安需求穩健，帶動相關軟體與系統整合商受到資金青睞。",
+      "reason": "企業數位轉型與資安需求穩健，帶動資訊服務類股在盤勢震盪中維持相對抗跌與零星漲勢。",
       "symbols": [
         "3029"
       ],
@@ -725,8 +725,8 @@
       "avgChange": 0.33003300330033003
     },
     {
-      "theme": "光電業",
-      "reason": "利基型光電零組件廠具備轉機題材，吸引短線資金進駐推升股價。",
+      "theme": "光電零組件",
+      "reason": "利基型光電元件個股獲短線資金點火，逆勢突圍表現亮眼。",
       "symbols": [
         "2466"
       ],
@@ -738,7 +738,7 @@
     {
       "symbol": "7765",
       "name": "中華資安",
-      "theme": "資安",
+      "theme": "資訊服務",
       "changePercent": -5.178791615289765,
       "reason": ""
     },
@@ -801,7 +801,7 @@
     {
       "symbol": "2059",
       "name": "川湖",
-      "theme": "伺服器滑軌",
+      "theme": "機殼",
       "changePercent": -9.084604715672677,
       "reason": ""
     },
@@ -815,7 +815,7 @@
     {
       "symbol": "2466",
       "name": "冠西電",
-      "theme": "光電業",
+      "theme": "光電零組件",
       "changePercent": 2.01765447667087,
       "reason": ""
     },
