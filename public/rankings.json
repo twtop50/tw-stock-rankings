@@ -9,7 +9,7 @@
       "dollarVolume": 75308842550,
       "marketCap": 55495261035800,
       "sector": "半導體業",
-      "theme": "權值半導體",
+      "theme": "權值股",
       "isNew": false,
       "rankChange": 0,
       "streak": 180
@@ -233,7 +233,7 @@
       "dollarVolume": 7640747736,
       "marketCap": 2432544369706,
       "sector": "半導體業",
-      "theme": "半導體",
+      "theme": "CoWoS先進封裝",
       "isNew": false,
       "rankChange": -2,
       "streak": 40
@@ -275,7 +275,7 @@
       "dollarVolume": 6955896265,
       "marketCap": 3012209750358,
       "sector": "其他電子業",
-      "theme": "代工廠",
+      "theme": "權值股",
       "isNew": false,
       "rankChange": 24,
       "streak": 50
@@ -429,7 +429,7 @@
       "dollarVolume": 4474708200,
       "marketCap": 493285060720,
       "sector": "其他電子業",
-      "theme": "自動化設備",
+      "theme": "半導體設備",
       "isNew": false,
       "rankChange": 9,
       "streak": 4
@@ -597,7 +597,7 @@
       "dollarVolume": 3693631895,
       "marketCap": 624672306960,
       "sector": "電子零組件業",
-      "theme": "機殼",
+      "theme": "AI伺服器",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -639,7 +639,7 @@
       "dollarVolume": 3302043005,
       "marketCap": 299367607500,
       "sector": "其他電子業",
-      "theme": "線束",
+      "theme": "AI伺服器",
       "isNew": false,
       "rankChange": -10,
       "streak": 2
@@ -681,7 +681,7 @@
       "dollarVolume": 2782179439,
       "marketCap": 38515996848,
       "sector": "其他電子業",
-      "theme": "自動化設備",
+      "theme": "機器人",
       "isNew": false,
       "rankChange": -10,
       "streak": 2
@@ -702,13 +702,13 @@
     }
   ],
   "asOf": "2026-12-07T13:30:00+08:00",
-  "generatedAt": "2026-12-07T10:33:13.276Z",
+  "generatedAt": "2026-12-07T20:58:15.368Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "IP矽智財",
-      "reason": "受惠於人工智慧 ASIC 與先進製程委外設計需求持續強勁，吸引特定買盤逆勢點火。",
+      "reason": "受惠AI晶片設計需求暢旺，矽智財個股逆勢獲得買盤青睞表現強勢。",
       "symbols": [
         "3529"
       ],
@@ -717,7 +717,7 @@
     },
     {
       "theme": "資訊服務",
-      "reason": "數位轉型與資安需求穩健，搭配防禦性買盤進駐，表現相對大盤抗跌。",
+      "reason": "企業數位轉型與資安需求持續成長，帶動相關軟體服務廠商維持穩健表現。",
       "symbols": [
         "3029"
       ],
@@ -726,7 +726,7 @@
     },
     {
       "theme": "光電",
-      "reason": "受特定利基型買盤點火，個股表現脫離大盤修正格局。",
+      "reason": "部分特定光電零組件受惠利基型需求，逆勢抗跌並微幅上揚。",
       "symbols": [
         "2466"
       ],
@@ -801,7 +801,7 @@
     {
       "symbol": "2059",
       "name": "川湖",
-      "theme": "機殼",
+      "theme": "AI伺服器",
       "changePercent": -9.084604715672677,
       "reason": ""
     },
