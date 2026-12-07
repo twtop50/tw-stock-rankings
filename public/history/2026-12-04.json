@@ -9,7 +9,7 @@
       "dollarVolume": 66440832805,
       "marketCap": 58607144832200,
       "sector": "半導體業",
-      "theme": "CoWoS 先進封裝",
+      "theme": "台積電供應鏈",
       "isNew": false,
       "rankChange": 0,
       "streak": 179
@@ -23,7 +23,7 @@
       "dollarVolume": 47432717790,
       "marketCap": 6178957041950,
       "sector": "半導體業",
-      "theme": "IP 矽智財",
+      "theme": "IC設計",
       "isNew": false,
       "rankChange": 0,
       "streak": 179
@@ -91,7 +91,7 @@
       "price": 4220,
       "changePercent": 0.4761904761904762,
       "dollarVolume": 26870969565,
-      "marketCap": 364538429080,
+      "marketCap": 364648782080,
       "sector": "半導體業",
       "theme": "IP 矽智財",
       "isNew": false,
@@ -121,7 +121,7 @@
       "dollarVolume": 21192445166,
       "marketCap": 2085806077907,
       "sector": "塑膠工業",
-      "theme": "塑膠化工",
+      "theme": "塑膠化學",
       "isNew": false,
       "rankChange": -2,
       "streak": 85
@@ -135,7 +135,7 @@
       "dollarVolume": 21023103096,
       "marketCap": 247581184256,
       "sector": "半導體業",
-      "theme": "網通",
+      "theme": "IC設計",
       "isNew": false,
       "rankChange": -6,
       "streak": 8
@@ -219,7 +219,7 @@
       "dollarVolume": 13898737205,
       "marketCap": 504609134655,
       "sector": "半導體業",
-      "theme": "IP 矽智財",
+      "theme": "IC設計",
       "isNew": false,
       "rankChange": 34,
       "streak": 4
@@ -247,7 +247,7 @@
       "dollarVolume": 11379017996,
       "marketCap": 192513624960,
       "sector": "玻璃陶瓷",
-      "theme": "玻璃陶瓷",
+      "theme": "傳統產業",
       "isNew": false,
       "rankChange": -6,
       "streak": 8
@@ -331,7 +331,7 @@
       "dollarVolume": 8696032584,
       "marketCap": 1150111123920,
       "sector": "半導體業",
-      "theme": "半導體代工",
+      "theme": "記憶體",
       "isNew": false,
       "rankChange": 7,
       "streak": 160
@@ -359,7 +359,7 @@
       "dollarVolume": 8528876065,
       "marketCap": 878149508805,
       "sector": "通信網路業",
-      "theme": "AI 伺服器",
+      "theme": "低軌衛星",
       "isNew": false,
       "rankChange": 2,
       "streak": 8
@@ -555,7 +555,7 @@
       "dollarVolume": 6133011990,
       "marketCap": 546440778470,
       "sector": "其他電子業",
-      "theme": "半導體設備",
+      "theme": "設備廠",
       "isNew": false,
       "rankChange": -10,
       "streak": 3
@@ -583,7 +583,7 @@
       "dollarVolume": 5669470401,
       "marketCap": 63644092101,
       "sector": "電機機械",
-      "theme": "半導體設備",
+      "theme": "設備廠",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -597,7 +597,7 @@
       "dollarVolume": 5338573020,
       "marketCap": 111577702500,
       "sector": "通信網路業",
-      "theme": "低軌衛星",
+      "theme": "矽光子 CPO",
       "isNew": false,
       "rankChange": -16,
       "streak": 5
@@ -702,25 +702,24 @@
     }
   ],
   "asOf": "2026-12-04T13:30:00+08:00",
-  "generatedAt": "2026-12-04T18:13:27.345Z",
+  "generatedAt": "2026-12-07T07:03:05.843Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "IP 矽智財",
-      "reason": "受惠於人工智慧 ASIC 與先進製程開案需求增溫，部分個股逆勢獲得買盤青睞。",
+      "reason": "受惠於AI晶片設計需求持續成長，IP業者在先進製程的授權與委託設計動能備受市場期待。",
       "symbols": [
         "3661",
         "3443",
-        "5274",
         "3035"
       ],
-      "count": 4,
-      "avgChange": 2.3358079626827513
+      "count": 3,
+      "avgChange": 1.3501300673803274
     },
     {
       "theme": "PCB",
-      "reason": "高階伺服器與車用需求調整，特定族群個股受轉單與利基題材帶動逆勢走強。",
+      "reason": "高階伺服器與網通設備對高頻高速印刷電路板需求殷切，部分利基型個股逆勢走揚。",
       "symbols": [
         "6213",
         "6672"
@@ -730,7 +729,7 @@
     },
     {
       "theme": "被動元件",
-      "reason": "庫存調整近尾聲，下游需求緩步回溫，部分個股呈現跌深反彈。",
+      "reason": "庫存調整告一段落，終端需求回溫帶動被動元件族群部分個股獲得買盤點火。",
       "symbols": [
         "3026"
       ],
@@ -739,21 +738,12 @@
     },
     {
       "theme": "矽光子 CPO",
-      "reason": "次世代資料中心高速傳輸需求強勁，相關光通訊題材長期受市場高度關注。",
+      "reason": "次世代資料中心對高速傳輸的需求推升矽光子與共同封裝 optics 技術的關注度。",
       "symbols": [
         "4979"
       ],
       "count": 1,
       "avgChange": 1.347305389221557
-    },
-    {
-      "theme": "AI 伺服器",
-      "reason": "全球CSP大廠持續擴大AI資本支出，供應鏈長線基本面維持正向。",
-      "symbols": [
-        "2345"
-      ],
-      "count": 1,
-      "avgChange": 0
     }
   ],
   "newEntrants": [
@@ -795,7 +785,7 @@
     {
       "symbol": "3167",
       "name": "大量",
-      "theme": "半導體設備",
+      "theme": "設備廠",
       "changePercent": -3.6585365853658534,
       "reason": ""
     },
