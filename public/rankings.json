@@ -37,7 +37,7 @@
       "dollarVolume": 22778907401,
       "marketCap": 191989891104,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "PCB與CCL",
       "isNew": false,
       "rankChange": 2,
       "streak": 9
@@ -51,7 +51,7 @@
       "dollarVolume": 21370844015,
       "marketCap": 1442242483850,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "PCB與CCL",
       "isNew": false,
       "rankChange": 2,
       "streak": 9
@@ -205,7 +205,7 @@
       "dollarVolume": 8061010083,
       "marketCap": 414925268104,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "PCB與CCL",
       "isNew": false,
       "rankChange": 2,
       "streak": 9
@@ -247,7 +247,7 @@
       "dollarVolume": 7444703035,
       "marketCap": 1094805233807.9999,
       "sector": "半導體業",
-      "theme": "晶圓代工",
+      "theme": "權值代工",
       "isNew": false,
       "rankChange": 6,
       "streak": 161
@@ -275,7 +275,7 @@
       "dollarVolume": 6955896265,
       "marketCap": 3012209750358,
       "sector": "其他電子業",
-      "theme": "代工",
+      "theme": "AI伺服器",
       "isNew": false,
       "rankChange": 24,
       "streak": 50
@@ -359,7 +359,7 @@
       "dollarVolume": 5733174530,
       "marketCap": 173320423680,
       "sector": "玻璃陶瓷",
-      "theme": "玻陶",
+      "theme": "玻璃陶瓷",
       "isNew": false,
       "rankChange": -8,
       "streak": 9
@@ -415,7 +415,7 @@
       "dollarVolume": 4583731056,
       "marketCap": 26632193140,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "PCB與CCL",
       "isNew": false,
       "rankChange": -3,
       "streak": 4
@@ -429,7 +429,7 @@
       "dollarVolume": 4474708200,
       "marketCap": 493285060720,
       "sector": "其他電子業",
-      "theme": "半導體設備",
+      "theme": "自動化設備",
       "isNew": false,
       "rankChange": 9,
       "streak": 4
@@ -443,7 +443,7 @@
       "dollarVolume": 4294771070,
       "marketCap": 415596684522,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "PCB與CCL",
       "isNew": false,
       "rankChange": 3,
       "streak": 9
@@ -499,7 +499,7 @@
       "dollarVolume": 3951984641,
       "marketCap": 41260206441,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "PCB與CCL",
       "isNew": false,
       "rankChange": 10,
       "streak": 5
@@ -597,7 +597,7 @@
       "dollarVolume": 3693631895,
       "marketCap": 624672306960,
       "sector": "電子零組件業",
-      "theme": "機殼",
+      "theme": "伺服器滑軌",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -653,7 +653,7 @@
       "dollarVolume": 3040809093,
       "marketCap": 223397229378,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "PCB與CCL",
       "isNew": false,
       "rankChange": -36,
       "streak": 9
@@ -681,7 +681,7 @@
       "dollarVolume": 2782179439,
       "marketCap": 38515996848,
       "sector": "其他電子業",
-      "theme": "自動化",
+      "theme": "自動化設備",
       "isNew": false,
       "rankChange": -10,
       "streak": 2
@@ -702,13 +702,13 @@
     }
   ],
   "asOf": "2026-12-07T13:30:00+08:00",
-  "generatedAt": "2026-12-08T07:03:19.814Z",
+  "generatedAt": "2026-12-08T07:33:03.397Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "IP矽智財",
-      "reason": "受惠於人工智慧晶片設計需求持續成長，部分矽智財個股逆勢受到資金青睞而走揚。",
+      "reason": "受惠於IC設計服務及AI客製化晶片需求強勁，相關族群展現抗跌與逆勢走強特性。",
       "symbols": [
         "3529"
       ],
@@ -717,7 +717,7 @@
     },
     {
       "theme": "資訊服務",
-      "reason": "企業數位轉型與資安需求穩健，帶動相關資訊服務軟體個股表現相對抗跌。",
+      "reason": "資安與軟體整合需求穩定，數位轉型題材獲得資金點火逆勢上揚。",
       "symbols": [
         "3029"
       ],
@@ -726,7 +726,7 @@
     },
     {
       "theme": "光電",
-      "reason": "特定光電零組件族群受惠於利基型訂單與轉機題材，維持短線資金點火。",
+      "reason": "特定光電零組件受惠於利基型訂單，短線獲得買盤青睞逆勢走高。",
       "symbols": [
         "2466"
       ],
@@ -801,7 +801,7 @@
     {
       "symbol": "2059",
       "name": "川湖",
-      "theme": "機殼",
+      "theme": "伺服器滑軌",
       "changePercent": -9.084604715672677,
       "reason": ""
     },
