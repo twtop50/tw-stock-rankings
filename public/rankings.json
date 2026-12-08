@@ -79,7 +79,7 @@
       "dollarVolume": 16405155245,
       "marketCap": 2792359078675,
       "sector": "電子零組件業",
-      "theme": "散熱與電源",
+      "theme": "AI伺服器",
       "isNew": false,
       "rankChange": 0,
       "streak": 181
@@ -107,7 +107,7 @@
       "dollarVolume": 15417392185,
       "marketCap": 358600105600,
       "sector": "半導體業",
-      "theme": "ASIC設計",
+      "theme": "IP矽智財",
       "isNew": false,
       "rankChange": -3,
       "streak": 10
@@ -121,7 +121,7 @@
       "dollarVolume": 14799957382,
       "marketCap": 1851846841031.5,
       "sector": "塑膠工業",
-      "theme": "塑膠化工",
+      "theme": "塑膠化學",
       "isNew": false,
       "rankChange": 2,
       "streak": 87
@@ -219,7 +219,7 @@
       "dollarVolume": 8875051330,
       "marketCap": 2414592012734,
       "sector": "半導體業",
-      "theme": "日月光投控",
+      "theme": "封測",
       "isNew": false,
       "rankChange": 1,
       "streak": 41
@@ -233,7 +233,7 @@
       "dollarVolume": 8800007085,
       "marketCap": 1031561557305,
       "sector": "電腦及週邊設備業",
-      "theme": "散熱與伺服器",
+      "theme": "散熱",
       "isNew": false,
       "rankChange": -1,
       "streak": 10
@@ -289,7 +289,7 @@
       "dollarVolume": 7403958720,
       "marketCap": 287392903200,
       "sector": "其他電子業",
-      "theme": "車用與線束",
+      "theme": "線束",
       "isNew": false,
       "rankChange": 25,
       "streak": 3
@@ -331,7 +331,7 @@
       "dollarVolume": 6743116769,
       "marketCap": 3054436989849,
       "sector": "其他電子業",
-      "theme": "鴻海集團",
+      "theme": "AI伺服器",
       "isNew": false,
       "rankChange": -4,
       "streak": 51
@@ -359,7 +359,7 @@
       "dollarVolume": 6651673742,
       "marketCap": 169830750720,
       "sector": "玻璃陶瓷",
-      "theme": "玻璃陶瓷",
+      "theme": "傳統水泥玻璃",
       "isNew": false,
       "rankChange": 0,
       "streak": 10
@@ -415,7 +415,7 @@
       "dollarVolume": 5435671220,
       "marketCap": 111233326875,
       "sector": "通信網路業",
-      "theme": "網通",
+      "theme": "低軌衛星",
       "isNew": false,
       "rankChange": 7,
       "streak": 7
@@ -485,7 +485,7 @@
       "dollarVolume": 5168132055,
       "marketCap": 413971030525,
       "sector": "半導體業",
-      "theme": "半導體測試",
+      "theme": "半導體設備",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -583,7 +583,7 @@
       "dollarVolume": 3824418602,
       "marketCap": 80455145177,
       "sector": "其他電子業",
-      "theme": "散熱與伺服器",
+      "theme": "散熱",
       "isNew": false,
       "rankChange": -3,
       "streak": 2
@@ -625,7 +625,7 @@
       "dollarVolume": 3348640445,
       "marketCap": 111057311520,
       "sector": "電子零組件業",
-      "theme": "散熱與伺服器",
+      "theme": "散熱",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -639,7 +639,7 @@
       "dollarVolume": 3334421167,
       "marketCap": 62171994797.5,
       "sector": "通信網路業",
-      "theme": "矽光子CPO",
+      "theme": "砷化鎵PA",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -653,7 +653,7 @@
       "dollarVolume": 3255231295,
       "marketCap": 718353363040,
       "sector": "電子零組件業",
-      "theme": "散熱與伺服器",
+      "theme": "散熱",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -702,72 +702,67 @@
     }
   ],
   "asOf": "2026-12-08T13:30:00+08:00",
-  "generatedAt": "2026-12-08T19:42:36.374Z",
+  "generatedAt": "2026-12-08T20:01:14.565Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
-      "theme": "網通",
-      "reason": "受惠於全球基礎建設與資料中心升級需求，網通族群多檔個股強勢上攻。",
-      "symbols": [
-        "2345",
-        "3491",
-        "6245",
-        "6285"
-      ],
-      "count": 4,
-      "avgChange": 5.317923240617417
-    },
-    {
       "theme": "矽光子CPO",
-      "reason": "AI資料中心對於高速傳輸頻寬需求暴增，帶動矽光子及光通訊族群備受資金追捧。",
+      "reason": "受惠於資料中心對高速傳輸與光通訊模組的強烈需求，相關概念股強勢上攻。",
       "symbols": [
         "3081",
-        "2455",
         "4979"
       ],
-      "count": 3,
-      "avgChange": 5.501950789588489
+      "count": 2,
+      "avgChange": 5.222623154079702
     },
     {
-      "theme": "散熱與伺服器",
-      "reason": "AI伺服器功耗提升推升水冷散熱與高階機構件需求，相關供應鏈股價表現活躍。",
+      "theme": "低軌衛星",
+      "reason": "全球衛星通訊基礎建設擴大佈局，帶動相關網通零組件供應商營運想像空間。",
       "symbols": [
-        "3017",
-        "6669",
+        "3491"
+      ],
+      "count": 1,
+      "avgChange": 9.863945578231291
+    },
+    {
+      "theme": "砷化鎵PA",
+      "reason": "智慧型手機需求回溫及RF元件庫存調整告一段落，吸引買盤積極卡位。",
+      "symbols": [
+        "3105",
+        "2455"
+      ],
+      "count": 2,
+      "avgChange": 7.973268809770711
+    },
+    {
+      "theme": "散熱",
+      "reason": "AI晶片功耗持續攀升，水冷與高階散熱解決方案成為市場資金追逐焦點。",
+      "symbols": [
         "3653"
       ],
-      "count": 3,
-      "avgChange": 4.194314813401943
+      "count": 1,
+      "avgChange": 6.318082788671024
     },
     {
-      "theme": "IC設計",
-      "reason": "消費性電子庫存去化告一段落，龍頭廠與相關IC設計族群獲得買盤回補。",
+      "theme": "AI伺服器",
+      "reason": "大型雲端服務商持續擴大資本支出採購AI算力硬體，帶動組裝與代工廠表現。",
       "symbols": [
-        "2454",
+        "2317",
+        "6669"
+      ],
+      "count": 2,
+      "avgChange": 2.9578790238836965
+    },
+    {
+      "theme": "IP矽智財",
+      "reason": "先進製程與客製化晶片(ASIC)設計需求強勁，推升中小型智財廠股價活絡。",
+      "symbols": [
         "3529",
         "3661"
       ],
-      "count": 3,
-      "avgChange": 2.147413693173676
-    },
-    {
-      "theme": "生技新藥",
-      "reason": "新藥研發成果與國際藥證進展受到市場關注，生技指標股強勢表態。",
-      "symbols": [
-        "6446"
-      ],
-      "count": 1,
-      "avgChange": 6.048387096774194
-    },
-    {
-      "theme": "光學鏡頭",
-      "reason": "高階智慧型手機鏡頭規格升級與拉貨潮啟動，帶動光學大廠股價走揚。",
-      "symbols": [
-        "3008"
-      ],
-      "count": 1,
-      "avgChange": 3.0450669914738127
+      "count": 2,
+      "avgChange": 2.5499796001631987
     }
   ],
   "newEntrants": [
@@ -781,7 +776,7 @@
     {
       "symbol": "6223",
       "name": "旺矽",
-      "theme": "半導體測試",
+      "theme": "半導體設備",
       "changePercent": -5.2690582959641254,
       "reason": ""
     },
@@ -809,21 +804,21 @@
     {
       "symbol": "6805",
       "name": "富世達",
-      "theme": "散熱與伺服器",
+      "theme": "散熱",
       "changePercent": -5.263157894736842,
       "reason": ""
     },
     {
       "symbol": "2455",
       "name": "全新",
-      "theme": "矽光子CPO",
+      "theme": "砷化鎵PA",
       "changePercent": 6.0606060606060606,
       "reason": ""
     },
     {
       "symbol": "3653",
       "name": "健策",
-      "theme": "散熱與伺服器",
+      "theme": "散熱",
       "changePercent": 6.318082788671024,
       "reason": ""
     },
