@@ -9,7 +9,7 @@
       "dollarVolume": 75308842550,
       "marketCap": 55495261035800,
       "sector": "半導體業",
-      "theme": "晶圓代工",
+      "theme": "權值代工",
       "isNew": false,
       "rankChange": 0,
       "streak": 180
@@ -135,7 +135,7 @@
       "dollarVolume": 12515438530,
       "marketCap": 222992641984,
       "sector": "半導體業",
-      "theme": "砷化鎵",
+      "theme": "半導體",
       "isNew": false,
       "rankChange": 0,
       "streak": 9
@@ -233,7 +233,7 @@
       "dollarVolume": 7640747736,
       "marketCap": 2432544369706,
       "sector": "半導體業",
-      "theme": "封測",
+      "theme": "CoWoS先進封裝",
       "isNew": false,
       "rankChange": -2,
       "streak": 40
@@ -275,7 +275,7 @@
       "dollarVolume": 6955896265,
       "marketCap": 3012209750358,
       "sector": "其他電子業",
-      "theme": "鴻海集團",
+      "theme": "代工",
       "isNew": false,
       "rankChange": 24,
       "streak": 50
@@ -359,7 +359,7 @@
       "dollarVolume": 5733174530,
       "marketCap": 173320423680,
       "sector": "玻璃陶瓷",
-      "theme": "玻璃陶瓷",
+      "theme": "玻陶",
       "isNew": false,
       "rankChange": -8,
       "streak": 9
@@ -429,7 +429,7 @@
       "dollarVolume": 4474708200,
       "marketCap": 493285060720,
       "sector": "其他電子業",
-      "theme": "設備廠",
+      "theme": "半導體設備",
       "isNew": false,
       "rankChange": 9,
       "streak": 4
@@ -667,7 +667,7 @@
       "dollarVolume": 2870955978,
       "marketCap": 70164042936.5,
       "sector": "光電業",
-      "theme": "光電業",
+      "theme": "光電",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -681,7 +681,7 @@
       "dollarVolume": 2782179439,
       "marketCap": 38515996848,
       "sector": "其他電子業",
-      "theme": "機器人",
+      "theme": "自動化",
       "isNew": false,
       "rankChange": -10,
       "streak": 2
@@ -702,13 +702,13 @@
     }
   ],
   "asOf": "2026-12-07T13:30:00+08:00",
-  "generatedAt": "2026-12-07T23:07:06.863Z",
+  "generatedAt": "2026-12-08T07:03:19.814Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "IP矽智財",
-      "reason": "受惠AI特殊應用晶片(ASIC)設計需求強勁，相關智財權廠營運成長潛力備受資金青睞。",
+      "reason": "受惠於人工智慧晶片設計需求持續成長，部分矽智財個股逆勢受到資金青睞而走揚。",
       "symbols": [
         "3529"
       ],
@@ -717,7 +717,7 @@
     },
     {
       "theme": "資訊服務",
-      "reason": "企業數位轉型與資安需求延續，資訊服務類股展現抗跌力道與資金避風港特質。",
+      "reason": "企業數位轉型與資安需求穩健，帶動相關資訊服務軟體個股表現相對抗跌。",
       "symbols": [
         "3029"
       ],
@@ -725,8 +725,8 @@
       "avgChange": 0.33003300330033003
     },
     {
-      "theme": "光電業",
-      "reason": "特定光電零組件受惠利基型應用訂單增溫，短線吸引零星買盤進駐點火。",
+      "theme": "光電",
+      "reason": "特定光電零組件族群受惠於利基型訂單與轉機題材，維持短線資金點火。",
       "symbols": [
         "2466"
       ],
@@ -815,7 +815,7 @@
     {
       "symbol": "2466",
       "name": "冠西電",
-      "theme": "光電業",
+      "theme": "光電",
       "changePercent": 2.01765447667087,
       "reason": ""
     },
