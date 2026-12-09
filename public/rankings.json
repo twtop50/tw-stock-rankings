@@ -9,7 +9,7 @@
       "dollarVolume": 63993469736,
       "marketCap": 54976613736400,
       "sector": "半導體業",
-      "theme": "權值股",
+      "theme": "晶圓代工",
       "isNew": false,
       "rankChange": 0,
       "streak": 182
@@ -23,7 +23,7 @@
       "dollarVolume": 31205959508,
       "marketCap": 237830555424,
       "sector": "半導體業",
-      "theme": "半導體",
+      "theme": "IC設計",
       "isNew": false,
       "rankChange": 2,
       "streak": 11
@@ -317,7 +317,7 @@
       "dollarVolume": 5242277464,
       "marketCap": 1087263521520,
       "sector": "半導體業",
-      "theme": "半導體",
+      "theme": "晶圓代工",
       "isNew": false,
       "rankChange": 2,
       "streak": 163
@@ -345,7 +345,7 @@
       "dollarVolume": 4995599871,
       "marketCap": 3033323370103.5,
       "sector": "其他電子業",
-      "theme": "代工大廠",
+      "theme": "AI伺服器",
       "isNew": false,
       "rankChange": -1,
       "streak": 52
@@ -583,7 +583,7 @@
       "dollarVolume": 3427214765,
       "marketCap": 15967292500,
       "sector": "數位雲端",
-      "theme": "資訊服務",
+      "theme": "資安雲端",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -702,34 +702,47 @@
     }
   ],
   "asOf": "2026-12-09T13:30:00+08:00",
-  "generatedAt": "2026-12-09T23:37:46.458Z",
+  "generatedAt": "2026-12-09T23:53:33.606Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
-      "theme": "矽光子CPO",
-      "reason": "受惠於資料中心高速傳輸與光通訊題材強勁，帶動相關概念股資金積極湧入。",
+      "theme": "網通設備",
+      "reason": "受惠於全球網路基礎設施升級與AI資料中心頻寬需求增長，相關族群展現強勁的買盤力道。",
       "symbols": [
+        "2345",
         "3081",
         "4979",
+        "6245",
         "3163"
       ],
-      "count": 3,
-      "avgChange": 5.053418252415003
+      "count": 5,
+      "avgChange": 5.372788219221375
     },
     {
       "theme": "IP矽智財",
-      "reason": "AI晶片設計需求持續暢旺，市場資金點火高價IP與IC設計族群。",
+      "reason": "人工智慧與高效能運算(HPC)晶片設計複雜度提升，帶動矽智財授權與委託設計需求維持高檔。",
       "symbols": [
         "3443",
-        "3529"
+        "3529",
+        "5274"
+      ],
+      "count": 3,
+      "avgChange": 4.1093205913898965
+    },
+    {
+      "theme": "PCB",
+      "reason": "伺服器與網通板高階規格轉換，雖多數個股震盪，特定績優廠仍獲買盤點火走強。",
+      "symbols": [
+        "3044",
+        "3715"
       ],
       "count": 2,
-      "avgChange": 5.183151640540039
+      "avgChange": 6.205923333772837
     },
     {
       "theme": "散熱",
-      "reason": "高階AI伺服器功耗增加，液冷與散熱技術規格升級題材持續吸引買盤。",
+      "reason": "AI晶片功耗大增使液冷與高階散熱解決方案成為市場關注焦點。",
       "symbols": [
         "3324"
       ],
@@ -737,34 +750,22 @@
       "avgChange": 3.026775320139697
     },
     {
-      "theme": "資訊服務",
-      "reason": "數位轉型與資安需求穩定增長，相關軟體與系統整合商獲資金點火。",
+      "theme": "資安雲端",
+      "reason": "數位轉型與資安防護需求持續擴大，數位雲端族群獲得資金青睞。",
       "symbols": [
-        "7765",
-        "2468"
+        "7765"
       ],
-      "count": 2,
-      "avgChange": 5.235490238559495
+      "count": 1,
+      "avgChange": 7.240437158469945
     },
     {
-      "theme": "網通設備",
-      "reason": "全球基礎建設升級與企業網路設備更新需求，帶動網通族群表現。",
+      "theme": "塑膠化工",
+      "reason": "受原物料報價回穩及傳產族群輪動影響，傳統塑化指標股表現相對抗跌有撐。",
       "symbols": [
-        "2345",
-        "6245"
+        "1303"
       ],
-      "count": 2,
-      "avgChange": 5.851843169430932
-    },
-    {
-      "theme": "PCB",
-      "reason": "AI伺服器與高階載板需求推動下，少數績優印刷電路板個股獲得資金青睞逆勢走揚。",
-      "symbols": [
-        "3044",
-        "3715"
-      ],
-      "count": 2,
-      "avgChange": 6.205923333772837
+      "count": 1,
+      "avgChange": 2.355460385438972
     }
   ],
   "newEntrants": [
@@ -799,7 +800,7 @@
     {
       "symbol": "7765",
       "name": "中華資安",
-      "theme": "資訊服務",
+      "theme": "資安雲端",
       "changePercent": 7.240437158469945,
       "reason": ""
     },
