@@ -9,7 +9,7 @@
       "dollarVolume": 63993469736,
       "marketCap": 54976613736400,
       "sector": "半導體業",
-      "theme": "台積電供應鏈",
+      "theme": "晶圓代工",
       "isNew": false,
       "rankChange": 0,
       "streak": 182
@@ -79,7 +79,7 @@
       "dollarVolume": 18223009017,
       "marketCap": 1895466359771,
       "sector": "塑膠工業",
-      "theme": "塑膠",
+      "theme": "塑膠化工",
       "isNew": false,
       "rankChange": 3,
       "streak": 88
@@ -289,7 +289,7 @@
       "dollarVolume": 5790067508,
       "marketCap": 2365223031061,
       "sector": "半導體業",
-      "theme": "CoWoS先進封裝",
+      "theme": "封測",
       "isNew": false,
       "rankChange": -5,
       "streak": 42
@@ -317,7 +317,7 @@
       "dollarVolume": 5242277464,
       "marketCap": 1087263521520,
       "sector": "半導體業",
-      "theme": "成熟製程",
+      "theme": "晶圓代工",
       "isNew": false,
       "rankChange": 2,
       "streak": 163
@@ -345,7 +345,7 @@
       "dollarVolume": 4995599871,
       "marketCap": 3033323370103.5,
       "sector": "其他電子業",
-      "theme": "AI伺服器",
+      "theme": "代工大廠",
       "isNew": false,
       "rankChange": -1,
       "streak": 52
@@ -583,7 +583,7 @@
       "dollarVolume": 3427214765,
       "marketCap": 15967292500,
       "sector": "數位雲端",
-      "theme": "資訊服務",
+      "theme": "數位雲端",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -611,7 +611,7 @@
       "dollarVolume": 3415548200,
       "marketCap": 106756443750,
       "sector": "通信網路業",
-      "theme": "低軌衛星",
+      "theme": "網通",
       "isNew": false,
       "rankChange": -14,
       "streak": 8
@@ -625,7 +625,7 @@
       "dollarVolume": 3154190185,
       "marketCap": 288390795225,
       "sector": "其他電子業",
-      "theme": "AI伺服器",
+      "theme": "線束",
       "isNew": false,
       "rankChange": -24,
       "streak": 4
@@ -639,7 +639,7 @@
       "dollarVolume": 2912228370,
       "marketCap": 475501067555,
       "sector": "半導體業",
-      "theme": "IC設計",
+      "theme": "IP矽智財",
       "isNew": false,
       "rankChange": -9,
       "streak": 7
@@ -681,7 +681,7 @@
       "dollarVolume": 2849828288,
       "marketCap": 226605229127,
       "sector": "半導體業",
-      "theme": "CoWoS先進封裝",
+      "theme": "封測",
       "isNew": false,
       "rankChange": -13,
       "streak": 2
@@ -702,54 +702,37 @@
     }
   ],
   "asOf": "2026-12-09T13:30:00+08:00",
-  "generatedAt": "2026-12-10T07:03:25.559Z",
+  "generatedAt": "2026-12-10T07:33:01.219Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
-      "theme": "矽光子CPO",
-      "reason": "受惠於矽光子與高速傳輸題材發酵，相關網通與光通訊概念股買盤強勁。",
+      "theme": "網通",
+      "reason": "受惠於網通基礎建設升級與特定個股強勁買盤拉抬，族群內出現亮燈漲停與顯著漲幅。",
       "symbols": [
+        "2345",
         "3081",
         "4979",
+        "6245",
         "3163"
       ],
-      "count": 3,
-      "avgChange": 5.053418252415003
+      "count": 5,
+      "avgChange": 5.372788219221375
     },
     {
       "theme": "IP矽智財",
-      "reason": "高價IC設計與IP族群受資金青睞，先進製程需求推動個股反彈上升。",
+      "reason": "高價IC設計與IP族群受惠於AI晶片開案需求成長，資金積極點火推升反彈。",
       "symbols": [
         "3443",
-        "3529"
+        "3529",
+        "5274"
       ],
-      "count": 2,
-      "avgChange": 5.183151640540039
-    },
-    {
-      "theme": "PCB",
-      "reason": "部分印刷電路板個股展現強勢抗跌與補漲動能，帶動族群局部亮燈。",
-      "symbols": [
-        "3044",
-        "3715"
-      ],
-      "count": 2,
-      "avgChange": 6.205923333772837
-    },
-    {
-      "theme": "資訊服務",
-      "reason": "受數位轉型與資安需求提升影響，軟體及資訊服務類股逆勢走揚。",
-      "symbols": [
-        "7765",
-        "2468"
-      ],
-      "count": 2,
-      "avgChange": 5.235490238559495
+      "count": 3,
+      "avgChange": 4.1093205913898965
     },
     {
       "theme": "散熱",
-      "reason": "隨著AI伺服器高功率散熱需求延續，散熱模組廠維持買氣。",
+      "reason": "因應AI伺服器高功耗帶來的解熱需求，水冷與散熱技術概念股獲得買盤青睞。",
       "symbols": [
         "3324"
       ],
@@ -757,13 +740,31 @@
       "avgChange": 3.026775320139697
     },
     {
-      "theme": "IC設計",
-      "reason": "利基型IC設計指標股獲得資金青睞，展現短線反彈力道。",
+      "theme": "光學鏡頭",
+      "reason": "高階智慧型手機鏡頭拉貨動能增溫，帶動光學龍頭廠股價表現穩健。",
       "symbols": [
-        "5274"
+        "3008"
       ],
       "count": 1,
-      "avgChange": 1.961658493089612
+      "avgChange": 1.4184397163120568
+    },
+    {
+      "theme": "數位雲端",
+      "reason": "數位轉型與資安防護需求持續擴大，相關概念股逆勢走強吸引資金目光。",
+      "symbols": [
+        "7765"
+      ],
+      "count": 1,
+      "avgChange": 7.240437158469945
+    },
+    {
+      "theme": "工業電腦",
+      "reason": "邊緣AI與自動化設備需求回溫，帶動指標工業電腦廠股價表現上揚。",
+      "symbols": [
+        "2395"
+      ],
+      "count": 1,
+      "avgChange": 2.90519877675841
     }
   ],
   "newEntrants": [
@@ -798,7 +799,7 @@
     {
       "symbol": "7765",
       "name": "中華資安",
-      "theme": "資訊服務",
+      "theme": "數位雲端",
       "changePercent": 7.240437158469945,
       "reason": ""
     },
