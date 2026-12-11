@@ -37,7 +37,7 @@
       "dollarVolume": 22604285283,
       "marketCap": 239526316960,
       "sector": "半導體業",
-      "theme": "砷化鎵及網通",
+      "theme": "IC 設計",
       "isNew": false,
       "rankChange": -1,
       "streak": 12
@@ -51,7 +51,7 @@
       "dollarVolume": 19169510574,
       "marketCap": 1958912932483,
       "sector": "塑膠工業",
-      "theme": "塑膠化工",
+      "theme": "塑化",
       "isNew": false,
       "rankChange": 2,
       "streak": 89
@@ -93,7 +93,7 @@
       "dollarVolume": 17365570695,
       "marketCap": 945483656445,
       "sector": "通信網路業",
-      "theme": "網通及設備",
+      "theme": "網通",
       "isNew": false,
       "rankChange": 0,
       "streak": 12
@@ -121,7 +121,7 @@
       "dollarVolume": 15185499909,
       "marketCap": 187860727679.99997,
       "sector": "玻璃陶瓷",
-      "theme": "玻陶及原物料",
+      "theme": "玻璃陶瓷",
       "isNew": false,
       "rankChange": 10,
       "streak": 12
@@ -191,7 +191,7 @@
       "dollarVolume": 11693983570,
       "marketCap": 2714432778805,
       "sector": "電子零組件業",
-      "theme": "AI 伺服器電源",
+      "theme": "散熱與電源",
       "isNew": false,
       "rankChange": -3,
       "streak": 183
@@ -247,7 +247,7 @@
       "dollarVolume": 8946572152,
       "marketCap": 69452903206,
       "sector": "電子零組件業",
-      "theme": "玻纖布",
+      "theme": "PCB",
       "isNew": false,
       "rankChange": 4,
       "streak": 12
@@ -289,7 +289,7 @@
       "dollarVolume": 7335808104,
       "marketCap": 42298817967,
       "sector": "其他電子業",
-      "theme": "機器人及自動化",
+      "theme": "機器人",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -317,7 +317,7 @@
       "dollarVolume": 7173538270,
       "marketCap": 750738145800,
       "sector": "電子零組件業",
-      "theme": "散熱",
+      "theme": "散熱與電源",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -345,7 +345,7 @@
       "dollarVolume": 7037730780,
       "marketCap": 1000003268745,
       "sector": "電腦及週邊設備業",
-      "theme": "散熱",
+      "theme": "散熱與電源",
       "isNew": false,
       "rankChange": -7,
       "streak": 12
@@ -471,7 +471,7 @@
       "dollarVolume": 5011876153,
       "marketCap": 84857231118,
       "sector": "其他電子業",
-      "theme": "散熱",
+      "theme": "散熱與電源",
       "isNew": false,
       "rankChange": 7,
       "streak": 4
@@ -485,7 +485,7 @@
       "dollarVolume": 4533024115,
       "marketCap": 433077385780,
       "sector": "半導體業",
-      "theme": "半導體測試",
+      "theme": "CoWoS 先進封裝",
       "isNew": false,
       "rankChange": -1,
       "streak": 3
@@ -499,7 +499,7 @@
       "dollarVolume": 4520388955,
       "marketCap": 476275231040,
       "sector": "其他電子業",
-      "theme": "半導體測試",
+      "theme": "半導體設備",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -681,7 +681,7 @@
       "dollarVolume": 3171975600,
       "marketCap": 112859724560,
       "sector": "電機機械",
-      "theme": "機器人及自動化",
+      "theme": "電機機械",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -695,40 +695,42 @@
       "dollarVolume": 3169887225,
       "marketCap": 286395011175,
       "sector": "其他電子業",
-      "theme": "線束及連接器",
+      "theme": "AI 伺服器",
       "isNew": false,
       "rankChange": -5,
       "streak": 5
     }
   ],
   "asOf": "2026-12-10T13:30:00+08:00",
-  "generatedAt": "2026-12-11T02:18:04.870Z",
+  "generatedAt": "2026-12-11T02:48:09.259Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
-      "theme": "散熱",
-      "reason": "AI 伺服器功耗持續攀升带动高階水冷與散熱模組需求強勁。",
+      "theme": "CoWoS 先進封裝",
+      "reason": "受惠於 AI 晶片強勁需求，CoWoS 產能持續吃緊，相關封測與設備廠表現亮眼。",
       "symbols": [
+        "3711",
+        "6223",
+        "2449"
+      ],
+      "count": 3,
+      "avgChange": 4.547010491742701
+    },
+    {
+      "theme": "散熱與電源",
+      "reason": "AI 伺服器功耗大增帶動水冷與高階散熱需求，相關供應鏈獲資金點火。",
+      "symbols": [
+        "2308",
         "3653",
         "3324"
       ],
-      "count": 2,
-      "avgChange": 6.143337229690239
-    },
-    {
-      "theme": "機器人及自動化",
-      "reason": "受惠全球智慧製造與人形機器人題材發酵，資金積極點火自動化概念股。",
-      "symbols": [
-        "2464",
-        "2049"
-      ],
-      "count": 2,
-      "avgChange": 5.660006162743843
+      "count": 3,
+      "avgChange": 4.255814563383236
     },
     {
       "theme": "被動元件",
-      "reason": "庫存調整告一段落，市場預期產業景氣回溫帶動拉貨動能。",
+      "reason": "產業庫存調整告一段落，終端需求回溫帶動被動元件族群走揚。",
       "symbols": [
         "2327",
         "2492",
@@ -738,55 +740,59 @@
       "avgChange": 2.93825483462958
     },
     {
-      "theme": "CoWoS 先進封裝",
-      "reason": "AI 晶片需求持續爆發，先進封裝產能供不應求帶動相關供應鏈營運成長。",
-      "symbols": [
-        "3711",
-        "2449"
-      ],
-      "count": 2,
-      "avgChange": 1.8453913595045988
-    },
-    {
       "theme": "IC 設計",
-      "reason": "終端消費性電子需求復甦與高階晶片設計開案增加推升營運表現。",
+      "reason": "高階運算晶片與新品推出進度順利，吸引買盤進駐 IC 設計族群。",
       "symbols": [
         "2454",
+        "3105",
         "5274"
       ],
-      "count": 2,
-      "avgChange": 4.734048262900662
+      "count": 3,
+      "avgChange": 3.3937030011732277
     },
     {
       "theme": "記憶體",
-      "reason": "記憶體報價止跌回升，加上 AI 應用帶動 HBM 及高頻寬記憶體需求外溢。",
+      "reason": "記憶體報價止跌回升且 HBM 需求帶動，產業基本面轉佳吸引資金青睞。",
       "symbols": [
         "2408",
         "8299"
       ],
       "count": 2,
       "avgChange": 2.2772191107610382
+    },
+    {
+      "theme": "PCB",
+      "reason": "高階伺服器與網通板需求增溫，帶動部分優質 PCB 供應鏈股價逆勢上漲。",
+      "symbols": [
+        "2383",
+        "6274",
+        "1815",
+        "2355",
+        "8358"
+      ],
+      "count": 5,
+      "avgChange": 2.0822207177402516
     }
   ],
   "newEntrants": [
     {
       "symbol": "2464",
       "name": "盟立",
-      "theme": "機器人及自動化",
+      "theme": "機器人",
       "changePercent": 7.580174927113703,
       "reason": ""
     },
     {
       "symbol": "3653",
       "name": "健策",
-      "theme": "散熱",
+      "theme": "散熱與電源",
       "changePercent": 9.913793103448276,
       "reason": ""
     },
     {
       "symbol": "2360",
       "name": "致茂",
-      "theme": "半導體測試",
+      "theme": "半導體設備",
       "changePercent": -0.4444444444444444,
       "reason": ""
     },
@@ -807,7 +813,7 @@
     {
       "symbol": "2049",
       "name": "上銀",
-      "theme": "機器人及自動化",
+      "theme": "電機機械",
       "changePercent": 3.7398373983739837,
       "reason": ""
     }
