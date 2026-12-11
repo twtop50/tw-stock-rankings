@@ -51,7 +51,7 @@
       "dollarVolume": 19169510574,
       "marketCap": 1958912932483,
       "sector": "塑膠工業",
-      "theme": "塑膠化工",
+      "theme": "塑膠化學",
       "isNew": false,
       "rankChange": 2,
       "streak": 89
@@ -161,7 +161,7 @@
       "price": 663,
       "changePercent": 1.8433179723502304,
       "dollarVolume": 12415937078,
-      "marketCap": 198542041659,
+      "marketCap": 191457584331,
       "sector": "電子零組件業",
       "theme": "PCB",
       "isNew": false,
@@ -191,7 +191,7 @@
       "dollarVolume": 11693983570,
       "marketCap": 2714432778805,
       "sector": "電子零組件業",
-      "theme": "AI 伺服器",
+      "theme": "電源供應器",
       "isNew": false,
       "rankChange": -3,
       "streak": 183
@@ -245,9 +245,9 @@
       "price": 113,
       "changePercent": 2.727272727272727,
       "dollarVolume": 8946572152,
-      "marketCap": 69452903206,
+      "marketCap": 66159182031,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "玻纖布",
       "isNew": false,
       "rankChange": 4,
       "streak": 12
@@ -273,7 +273,7 @@
       "price": 1690,
       "changePercent": -0.2949852507374631,
       "dollarVolume": 7434844465,
-      "marketCap": 172158616760,
+      "marketCap": 156354198130,
       "sector": "通信網路業",
       "theme": "矽光子 CPO",
       "isNew": false,
@@ -385,7 +385,7 @@
       "price": 11915,
       "changePercent": 4.19763882815916,
       "dollarVolume": 6172115845,
-      "marketCap": 495460884995,
+      "marketCap": 450418991775,
       "sector": "半導體業",
       "theme": "IC 設計",
       "isNew": false,
@@ -399,7 +399,7 @@
       "price": 329.5,
       "changePercent": -2.658788774002954,
       "dollarVolume": 6136368711,
-      "marketCap": 47099275322.5,
+      "marketCap": 46478058099,
       "sector": "通信網路業",
       "theme": "矽光子 CPO",
       "isNew": false,
@@ -457,7 +457,7 @@
       "dollarVolume": 5070616600,
       "marketCap": 1107374754288,
       "sector": "半導體業",
-      "theme": "晶圓代工",
+      "theme": "成熟晶圓代工",
       "isNew": false,
       "rankChange": -10,
       "streak": 164
@@ -469,7 +469,7 @@
       "price": 906,
       "changePercent": 2.3728813559322033,
       "dollarVolume": 5011876153,
-      "marketCap": 84857231118,
+      "marketCap": 84327614322,
       "sector": "其他電子業",
       "theme": "散熱",
       "isNew": false,
@@ -485,7 +485,7 @@
       "dollarVolume": 4533024115,
       "marketCap": 433077385780,
       "sector": "半導體業",
-      "theme": "半導體設備",
+      "theme": "CoWoS 先進封裝",
       "isNew": false,
       "rankChange": -1,
       "streak": 3
@@ -581,7 +581,7 @@
       "price": 421.5,
       "changePercent": 0.7168458781362007,
       "dollarVolume": 3444029149,
-      "marketCap": 39888808455,
+      "marketCap": 33947922331.5,
       "sector": "通信網路業",
       "theme": "矽光子 CPO",
       "isNew": false,
@@ -623,7 +623,7 @@
       "price": 1555,
       "changePercent": 0.3225806451612903,
       "dollarVolume": 3319306770,
-      "marketCap": 107100819375,
+      "marketCap": 106991969375,
       "sector": "通信網路業",
       "theme": "低軌衛星",
       "isNew": false,
@@ -639,7 +639,7 @@
       "dollarVolume": 3299394732,
       "marketCap": 231098817240,
       "sector": "半導體業",
-      "theme": "封測",
+      "theme": "CoWoS 先進封裝",
       "isNew": false,
       "rankChange": 3,
       "streak": 3
@@ -665,7 +665,7 @@
       "price": 1665,
       "changePercent": 1.21580547112462,
       "dollarVolume": 3272328810,
-      "marketCap": 368696346255,
+      "marketCap": 368107768755,
       "sector": "半導體業",
       "theme": "記憶體",
       "isNew": false,
@@ -695,29 +695,31 @@
       "dollarVolume": 3169887225,
       "marketCap": 286395011175,
       "sector": "其他電子業",
-      "theme": "AI 伺服器",
+      "theme": "線束",
       "isNew": false,
       "rankChange": -5,
       "streak": 5
     }
   ],
   "asOf": "2026-12-10T13:30:00+08:00",
-  "generatedAt": "2026-12-10T10:33:00.232Z",
+  "generatedAt": "2026-12-11T00:32:24.564Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
-      "theme": "半導體設備",
-      "reason": "受惠全球先進製程與擴產需求強勁，半導體設備與測試介面廠營運看俏。由於旺矽亮燈漲停，帶動整體族群表現強勢。",
+      "theme": "CoWoS 先進封裝",
+      "reason": "受惠於 AI 晶片需求持續強勁，封測與相關設備供應鏈獲得買盤青睞表現強勢。",
       "symbols": [
-        "6223"
+        "3711",
+        "6223",
+        "2449"
       ],
-      "count": 1,
-      "avgChange": 9.950248756218906
+      "count": 3,
+      "avgChange": 4.547010491742701
     },
     {
       "theme": "散熱",
-      "reason": "AI 伺服器功耗大幅提升，水冷與高階散熱需求持續點火。健策強勢攻高，引領散熱族群獲得資金青睞。",
+      "reason": "AI 伺服器功耗增加帶動水冷與高階散熱規格升級，相關概念股強勢上攻。",
       "symbols": [
         "3653",
         "3324"
@@ -727,7 +729,7 @@
     },
     {
       "theme": "被動元件",
-      "reason": "庫存調整告一段落，車用與 AI 應用帶動高階被動元件需求增溫。國巨及華新科等指標股相繼走揚。",
+      "reason": "庫存調整告一段落後市場需求回溫，帶動被動元件族群股價走揚。",
       "symbols": [
         "2327",
         "2492",
@@ -737,34 +739,34 @@
       "avgChange": 2.93825483462958
     },
     {
-      "theme": "機器人",
-      "reason": "智慧製造與人形機器人題材持續受到市場高度關注，相關概念股展現強勁爆發力。盟立與上銀等指標個股強勢表態。",
-      "symbols": [
-        "2464",
-        "2049"
-      ],
-      "count": 2,
-      "avgChange": 5.660006162743843
-    },
-    {
-      "theme": "IC 設計",
-      "reason": "高效能運算 (HPC) 與邊緣 AI 晶片需求帶動下，IC 設計大廠營收動能無虞。聯發科與信驊等高價股帶頭走高。",
-      "symbols": [
-        "2454",
-        "5274"
-      ],
-      "count": 2,
-      "avgChange": 4.734048262900662
-    },
-    {
       "theme": "記憶體",
-      "reason": "記憶體報價止跌回升且 HBM 需求熱絡，產業景氣築底復甦。南亞科及群聯等個股獲得資金買盤推升。",
+      "reason": "受記憶體報價止跌回升及產業供需改善預期影響，買盤進駐相關個股。",
       "symbols": [
         "2408",
         "8299"
       ],
       "count": 2,
       "avgChange": 2.2772191107610382
+    },
+    {
+      "theme": "IP 矽智財",
+      "reason": "客製化晶片 (ASIC) 設計需求暢旺，帶動高價 IC 設計與矽智財族群吸引資金目光。",
+      "symbols": [
+        "3661",
+        "3529"
+      ],
+      "count": 2,
+      "avgChange": 3.043417949784991
+    },
+    {
+      "theme": "機器人",
+      "reason": "全球自動化與人形機器人題材持續發酵，激勵相關概念股獲得資金點火。",
+      "symbols": [
+        "2464",
+        "2049"
+      ],
+      "count": 2,
+      "avgChange": 5.660006162743843
     }
   ],
   "newEntrants": [
