@@ -9,7 +9,7 @@
       "dollarVolume": 75997925040,
       "marketCap": 52124053589700,
       "sector": "半導體業",
-      "theme": "先進封裝",
+      "theme": "權王晶圓代工",
       "isNew": false,
       "rankChange": 0,
       "streak": 184
@@ -37,7 +37,7 @@
       "dollarVolume": 16738432760,
       "marketCap": 2480653879195,
       "sector": "電子零組件業",
-      "theme": "散熱",
+      "theme": "電子零組件",
       "isNew": false,
       "rankChange": 11,
       "streak": 184
@@ -149,7 +149,7 @@
       "dollarVolume": 8997119885,
       "marketCap": 1764607803552.5,
       "sector": "塑膠工業",
-      "theme": "塑膠化工",
+      "theme": "塑膠工業",
       "isNew": false,
       "rankChange": -7,
       "streak": 90
@@ -205,7 +205,7 @@
       "dollarVolume": 6984040488,
       "marketCap": 2899603778382,
       "sector": "其他電子業",
-      "theme": "AI伺服器",
+      "theme": "鴻海集團",
       "isNew": false,
       "rankChange": 17,
       "streak": 54
@@ -485,7 +485,7 @@
       "dollarVolume": 3121205173,
       "marketCap": 557070210000,
       "sector": "電腦及週邊設備業",
-      "theme": "AI伺服器",
+      "theme": "PC品牌",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -499,7 +499,7 @@
       "dollarVolume": 3114662016,
       "marketCap": 63921256048,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "玻纖布",
       "isNew": false,
       "rankChange": -18,
       "streak": 13
@@ -555,7 +555,7 @@
       "dollarVolume": 2844364799,
       "marketCap": 20912394296.5,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "玻纖布",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -702,13 +702,13 @@
     }
   ],
   "asOf": "2026-12-11T13:30:00+08:00",
-  "generatedAt": "2026-12-11T08:32:59.547Z",
+  "generatedAt": "2026-12-11T09:33:39.713Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "機器人",
-      "reason": "受惠於AI與自動化趨勢帶動，相關概念股逆勢獲得市場資金點火。",
+      "reason": "搭上智慧製造與自動化趨勢，個別標的在盤勢震盪中逆勢吸金走揚。",
       "symbols": [
         "2359"
       ],
@@ -716,8 +716,8 @@
       "avgChange": 2
     },
     {
-      "theme": "PCB",
-      "reason": "受特定低價轉機股與高頻高速需求帶動，部分個股在盤勢震盪中展現抗跌及上攻力道。",
+      "theme": "玻纖布",
+      "reason": "受惠高階電子材料需求與轉單效應，部分個股展現抗跌與逆勢上攻力道。",
       "symbols": [
         "5475"
       ],
@@ -785,7 +785,7 @@
     {
       "symbol": "2357",
       "name": "華碩",
-      "theme": "AI伺服器",
+      "theme": "PC品牌",
       "changePercent": -2.34375,
       "reason": ""
     },
@@ -806,7 +806,7 @@
     {
       "symbol": "5475",
       "name": "德宏",
-      "theme": "PCB",
+      "theme": "玻纖布",
       "changePercent": 7.868852459016394,
       "reason": ""
     },
