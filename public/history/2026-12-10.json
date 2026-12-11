@@ -37,7 +37,7 @@
       "dollarVolume": 22604285283,
       "marketCap": 239526316960,
       "sector": "半導體業",
-      "theme": "網通晶片",
+      "theme": "砷化鎵及網通",
       "isNew": false,
       "rankChange": -1,
       "streak": 12
@@ -93,7 +93,7 @@
       "dollarVolume": 17365570695,
       "marketCap": 945483656445,
       "sector": "通信網路業",
-      "theme": "網通設備",
+      "theme": "網通及設備",
       "isNew": false,
       "rankChange": 0,
       "streak": 12
@@ -107,7 +107,7 @@
       "dollarVolume": 16888716840,
       "marketCap": 1422534822580,
       "sector": "電子零組件業",
-      "theme": "高速傳輸材料",
+      "theme": "PCB",
       "isNew": false,
       "rankChange": 2,
       "streak": 12
@@ -121,7 +121,7 @@
       "dollarVolume": 15185499909,
       "marketCap": 187860727679.99997,
       "sector": "玻璃陶瓷",
-      "theme": "玻璃陶瓷",
+      "theme": "玻陶及原物料",
       "isNew": false,
       "rankChange": 10,
       "streak": 12
@@ -163,7 +163,7 @@
       "dollarVolume": 12415937078,
       "marketCap": 198542041659,
       "sector": "電子零組件業",
-      "theme": "高速傳輸材料",
+      "theme": "PCB",
       "isNew": false,
       "rankChange": 1,
       "streak": 12
@@ -191,7 +191,7 @@
       "dollarVolume": 11693983570,
       "marketCap": 2714432778805,
       "sector": "電子零組件業",
-      "theme": "電源供應器",
+      "theme": "AI 伺服器電源",
       "isNew": false,
       "rankChange": -3,
       "streak": 183
@@ -247,7 +247,7 @@
       "dollarVolume": 8946572152,
       "marketCap": 69452903206,
       "sector": "電子零組件業",
-      "theme": "高速傳輸材料",
+      "theme": "玻纖布",
       "isNew": false,
       "rankChange": 4,
       "streak": 12
@@ -289,7 +289,7 @@
       "dollarVolume": 7335808104,
       "marketCap": 42298817967,
       "sector": "其他電子業",
-      "theme": "機器人",
+      "theme": "機器人及自動化",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -499,7 +499,7 @@
       "dollarVolume": 4520388955,
       "marketCap": 476275231040,
       "sector": "其他電子業",
-      "theme": "半導體設備",
+      "theme": "半導體測試",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -611,7 +611,7 @@
       "dollarVolume": 3326648258,
       "marketCap": 72997932000,
       "sector": "電子零組件業",
-      "theme": "ABF 載板",
+      "theme": "PCB",
       "isNew": false,
       "rankChange": 4,
       "streak": 3
@@ -639,7 +639,7 @@
       "dollarVolume": 3299394732,
       "marketCap": 231098817240,
       "sector": "半導體業",
-      "theme": "半導體測試",
+      "theme": "CoWoS 先進封裝",
       "isNew": false,
       "rankChange": 3,
       "streak": 3
@@ -681,7 +681,7 @@
       "dollarVolume": 3171975600,
       "marketCap": 112859724560,
       "sector": "電機機械",
-      "theme": "電機機械",
+      "theme": "機器人及自動化",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -695,20 +695,20 @@
       "dollarVolume": 3169887225,
       "marketCap": 286395011175,
       "sector": "其他電子業",
-      "theme": "AI 伺服器",
+      "theme": "線束及連接器",
       "isNew": false,
       "rankChange": -5,
       "streak": 5
     }
   ],
   "asOf": "2026-12-10T13:30:00+08:00",
-  "generatedAt": "2026-12-11T01:48:47.513Z",
+  "generatedAt": "2026-12-11T02:18:04.870Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "散熱",
-      "reason": "受惠於 AI 伺服器高功耗帶動水冷與散熱需求強勁，相關供應鏈資金點火。",
+      "reason": "AI 伺服器功耗持續攀升带动高階水冷與散熱模組需求強勁。",
       "symbols": [
         "3653",
         "3324"
@@ -717,8 +717,18 @@
       "avgChange": 6.143337229690239
     },
     {
+      "theme": "機器人及自動化",
+      "reason": "受惠全球智慧製造與人形機器人題材發酵，資金積極點火自動化概念股。",
+      "symbols": [
+        "2464",
+        "2049"
+      ],
+      "count": 2,
+      "avgChange": 5.660006162743843
+    },
+    {
       "theme": "被動元件",
-      "reason": "庫存調整告一段落，市場預期產業景氣回溫，買盤積極進駐被動元件大廠。",
+      "reason": "庫存調整告一段落，市場預期產業景氣回溫帶動拉貨動能。",
       "symbols": [
         "2327",
         "2492",
@@ -728,52 +738,41 @@
       "avgChange": 2.93825483462958
     },
     {
+      "theme": "CoWoS 先進封裝",
+      "reason": "AI 晶片需求持續爆發，先進封裝產能供不應求帶動相關供應鏈營運成長。",
+      "symbols": [
+        "3711",
+        "2449"
+      ],
+      "count": 2,
+      "avgChange": 1.8453913595045988
+    },
+    {
+      "theme": "IC 設計",
+      "reason": "終端消費性電子需求復甦與高階晶片設計開案增加推升營運表現。",
+      "symbols": [
+        "2454",
+        "5274"
+      ],
+      "count": 2,
+      "avgChange": 4.734048262900662
+    },
+    {
       "theme": "記憶體",
-      "reason": "記憶體報價止跌回升，加上 AI 帶動高頻寬記憶體需求，吸引資金轉進卡位。",
+      "reason": "記憶體報價止跌回升，加上 AI 應用帶動 HBM 及高頻寬記憶體需求外溢。",
       "symbols": [
         "2408",
         "8299"
       ],
       "count": 2,
       "avgChange": 2.2772191107610382
-    },
-    {
-      "theme": "IP 矽智財",
-      "reason": "人工智慧與客製化晶片 (ASIC) 趨勢延續，IC 設計服務與矽智財廠長線展望看好。",
-      "symbols": [
-        "3661",
-        "3529"
-      ],
-      "count": 2,
-      "avgChange": 3.043417949784991
-    },
-    {
-      "theme": "半導體測試",
-      "reason": "先進封裝產能吃緊，帶動晶圓測試與高階檢測設備需求維持高檔。",
-      "symbols": [
-        "6223",
-        "2449"
-      ],
-      "count": 2,
-      "avgChange": 5.9666257945400485
-    },
-    {
-      "theme": "高速傳輸材料",
-      "reason": "高頻高速傳輸需求大增，低誘電率玻纖布與銅箔基板廠營運同步升溫。",
-      "symbols": [
-        "2383",
-        "1815",
-        "6274"
-      ],
-      "count": 3,
-      "avgChange": 1.9918146095380058
     }
   ],
   "newEntrants": [
     {
       "symbol": "2464",
       "name": "盟立",
-      "theme": "機器人",
+      "theme": "機器人及自動化",
       "changePercent": 7.580174927113703,
       "reason": ""
     },
@@ -787,7 +786,7 @@
     {
       "symbol": "2360",
       "name": "致茂",
-      "theme": "半導體設備",
+      "theme": "半導體測試",
       "changePercent": -0.4444444444444444,
       "reason": ""
     },
@@ -808,7 +807,7 @@
     {
       "symbol": "2049",
       "name": "上銀",
-      "theme": "電機機械",
+      "theme": "機器人及自動化",
       "changePercent": 3.7398373983739837,
       "reason": ""
     }
