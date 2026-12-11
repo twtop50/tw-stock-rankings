@@ -37,7 +37,7 @@
       "dollarVolume": 22604285283,
       "marketCap": 239526316960,
       "sector": "半導體業",
-      "theme": "GaAs 砷化鎵",
+      "theme": "網通晶片",
       "isNew": false,
       "rankChange": -1,
       "streak": 12
@@ -107,7 +107,7 @@
       "dollarVolume": 16888716840,
       "marketCap": 1422534822580,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "高速傳輸材料",
       "isNew": false,
       "rankChange": 2,
       "streak": 12
@@ -163,7 +163,7 @@
       "dollarVolume": 12415937078,
       "marketCap": 198542041659,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "高速傳輸材料",
       "isNew": false,
       "rankChange": 1,
       "streak": 12
@@ -191,7 +191,7 @@
       "dollarVolume": 11693983570,
       "marketCap": 2714432778805,
       "sector": "電子零組件業",
-      "theme": "散熱",
+      "theme": "電源供應器",
       "isNew": false,
       "rankChange": -3,
       "streak": 183
@@ -247,7 +247,7 @@
       "dollarVolume": 8946572152,
       "marketCap": 69452903206,
       "sector": "電子零組件業",
-      "theme": "玻纖布",
+      "theme": "高速傳輸材料",
       "isNew": false,
       "rankChange": 4,
       "streak": 12
@@ -611,7 +611,7 @@
       "dollarVolume": 3326648258,
       "marketCap": 72997932000,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "ABF 載板",
       "isNew": false,
       "rankChange": 4,
       "streak": 3
@@ -639,7 +639,7 @@
       "dollarVolume": 3299394732,
       "marketCap": 231098817240,
       "sector": "半導體業",
-      "theme": "CoWoS 先進封裝",
+      "theme": "半導體測試",
       "isNew": false,
       "rankChange": 3,
       "streak": 3
@@ -702,36 +702,23 @@
     }
   ],
   "asOf": "2026-12-10T13:30:00+08:00",
-  "generatedAt": "2026-12-11T01:03:25.244Z",
+  "generatedAt": "2026-12-11T01:48:47.513Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "散熱",
-      "reason": "AI 伺服器功耗持續攀升，帶動水冷及散熱模組需求強勁，族群指標股表現亮眼。",
+      "reason": "受惠於 AI 伺服器高功耗帶動水冷與散熱需求強勁，相關供應鏈資金點火。",
       "symbols": [
-        "2308",
         "3653",
         "3324"
       ],
-      "count": 3,
-      "avgChange": 4.255814563383236
-    },
-    {
-      "theme": "CoWoS 先進封裝",
-      "reason": "受惠於 AI 晶片產能供不應求，先進封裝與測試設備供應鏈持續吸引資金買盤進駐。",
-      "symbols": [
-        "2330",
-        "3711",
-        "6223",
-        "2449"
-      ],
-      "count": 4,
-      "avgChange": 3.410257868807026
+      "count": 2,
+      "avgChange": 6.143337229690239
     },
     {
       "theme": "被動元件",
-      "reason": "庫存調整告一段落，市場預期高階車用及 AI 應用拉貨動能增溫，帶動相關個股上漲。",
+      "reason": "庫存調整告一段落，市場預期產業景氣回溫，買盤積極進駐被動元件大廠。",
       "symbols": [
         "2327",
         "2492",
@@ -741,37 +728,45 @@
       "avgChange": 2.93825483462958
     },
     {
-      "theme": "PCB",
-      "reason": "高階伺服器與交換器用板需求暢旺，部分零組件廠營運展望正向而獲資金點火。",
-      "symbols": [
-        "2383",
-        "6274",
-        "2355",
-        "8358"
-      ],
-      "count": 4,
-      "avgChange": 1.9209577153571327
-    },
-    {
       "theme": "記憶體",
-      "reason": "報價跌深反彈加上 HBM 與高頻寬需求外溢效應，帶動記憶體族群整體買氣升溫。",
+      "reason": "記憶體報價止跌回升，加上 AI 帶動高頻寬記憶體需求，吸引資金轉進卡位。",
       "symbols": [
         "2408",
-        "2344",
         "8299"
       ],
-      "count": 3,
-      "avgChange": 1.5181460738406922
+      "count": 2,
+      "avgChange": 2.2772191107610382
     },
     {
       "theme": "IP 矽智財",
-      "reason": "客製化晶片 (ASIC) 設計趨勢加速，矽智財與設計服務廠中長線成長動能備受期待。",
+      "reason": "人工智慧與客製化晶片 (ASIC) 趨勢延續，IC 設計服務與矽智財廠長線展望看好。",
       "symbols": [
         "3661",
         "3529"
       ],
       "count": 2,
       "avgChange": 3.043417949784991
+    },
+    {
+      "theme": "半導體測試",
+      "reason": "先進封裝產能吃緊，帶動晶圓測試與高階檢測設備需求維持高檔。",
+      "symbols": [
+        "6223",
+        "2449"
+      ],
+      "count": 2,
+      "avgChange": 5.9666257945400485
+    },
+    {
+      "theme": "高速傳輸材料",
+      "reason": "高頻高速傳輸需求大增，低誘電率玻纖布與銅箔基板廠營運同步升溫。",
+      "symbols": [
+        "2383",
+        "1815",
+        "6274"
+      ],
+      "count": 3,
+      "avgChange": 1.9918146095380058
     }
   ],
   "newEntrants": [
