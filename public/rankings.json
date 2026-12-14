@@ -9,7 +9,7 @@
       "dollarVolume": 80230835936,
       "marketCap": 52124053589700,
       "sector": "半導體業",
-      "theme": "台積電供應鏈",
+      "theme": "權王與台積電供應鏈",
       "isNew": false,
       "rankChange": 0,
       "streak": 184
@@ -79,7 +79,7 @@
       "dollarVolume": 11163212538,
       "marketCap": 174192841920,
       "sector": "玻璃陶瓷",
-      "theme": "玻璃陶瓷",
+      "theme": "傳產股",
       "isNew": false,
       "rankChange": 3,
       "streak": 13
@@ -93,7 +93,7 @@
       "dollarVolume": 10986908795,
       "marketCap": 16923296000,
       "sector": "數位雲端",
-      "theme": "資訊服務",
+      "theme": "數位雲端與資安",
       "isNew": false,
       "rankChange": 24,
       "streak": 3
@@ -233,7 +233,7 @@
       "dollarVolume": 5719944086,
       "marketCap": 1048298008032.0001,
       "sector": "半導體業",
-      "theme": "記憶體",
+      "theme": "晶圓代工",
       "isNew": false,
       "rankChange": 16,
       "streak": 165
@@ -401,7 +401,7 @@
       "dollarVolume": 3790508751,
       "marketCap": 13028666595,
       "sector": "電腦及週邊設備業",
-      "theme": "AI伺服器",
+      "theme": "工業電腦",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -653,7 +653,7 @@
       "dollarVolume": 2480546615,
       "marketCap": 266697431125,
       "sector": "半導體業",
-      "theme": "記憶體",
+      "theme": "半導體材料",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -702,13 +702,13 @@
     }
   ],
   "asOf": "2026-12-11T13:30:00+08:00",
-  "generatedAt": "2026-12-12T02:41:09.122Z",
+  "generatedAt": "2026-12-14T07:03:37.806Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "機器人",
-      "reason": "受惠於AI與自動化趨勢，所羅門等機器人概念股近期常獲得市場短線資金的追捧。",
+      "reason": "受惠於AI與自動化產業趨勢，機器人概念股持續獲得市場資金點火。",
       "symbols": [
         "2359"
       ],
@@ -717,7 +717,7 @@
     },
     {
       "theme": "PCB",
-      "reason": "低價高殖利率或特定玻纖布與載板下游個股在盤勢震盪時展現抗跌與逆勢突圍力道。",
+      "reason": "受低軌衛星及高階HDI板需求帶動，部分相關個股展現抗跌與逆勢突圍力道。",
       "symbols": [
         "5475"
       ],
@@ -764,7 +764,7 @@
     {
       "symbol": "4916",
       "name": "事欣科",
-      "theme": "AI伺服器",
+      "theme": "工業電腦",
       "changePercent": -9.482758620689655,
       "reason": ""
     },
@@ -834,7 +834,7 @@
     {
       "symbol": "6488",
       "name": "環球晶",
-      "theme": "記憶體",
+      "theme": "半導體材料",
       "changePercent": -8.014571948998178,
       "reason": ""
     },
