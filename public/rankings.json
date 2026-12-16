@@ -9,7 +9,7 @@
       "dollarVolume": 72369486903,
       "marketCap": 51864729940000,
       "sector": "半導體業",
-      "theme": "權值台積電",
+      "theme": "權值及先進製程",
       "isNew": false,
       "rankChange": 0,
       "streak": 186
@@ -37,7 +37,7 @@
       "dollarVolume": 19348974919,
       "marketCap": 212394132384,
       "sector": "半導體業",
-      "theme": "PA功率放大器",
+      "theme": "砷化鎵及網通",
       "isNew": false,
       "rankChange": 1,
       "streak": 15
@@ -65,7 +65,7 @@
       "dollarVolume": 15847876599,
       "marketCap": 1479098226348.5,
       "sector": "塑膠工業",
-      "theme": "塑膠化學",
+      "theme": "傳統塑化",
       "isNew": false,
       "rankChange": 0,
       "streak": 92
@@ -121,7 +121,7 @@
       "dollarVolume": 13744542811,
       "marketCap": 2387142319351,
       "sector": "電子零組件業",
-      "theme": "電子權值",
+      "theme": "電源供應器",
       "isNew": false,
       "rankChange": 0,
       "streak": 186
@@ -135,7 +135,7 @@
       "dollarVolume": 11131284680,
       "marketCap": 18875984000,
       "sector": "數位雲端",
-      "theme": "資安服務",
+      "theme": "數位雲端",
       "isNew": false,
       "rankChange": 17,
       "streak": 5
@@ -163,7 +163,7 @@
       "dollarVolume": 10684680592,
       "marketCap": 157326089280,
       "sector": "玻璃陶瓷",
-      "theme": "傳統產業",
+      "theme": "傳統玻璃",
       "isNew": false,
       "rankChange": -2,
       "streak": 15
@@ -261,7 +261,7 @@
       "dollarVolume": 7499027323,
       "marketCap": 2165503059747.5,
       "sector": "半導體業",
-      "theme": "先進封裝",
+      "theme": "封測",
       "isNew": false,
       "rankChange": 0,
       "streak": 46
@@ -359,7 +359,7 @@
       "dollarVolume": 5355923177,
       "marketCap": 2899603778382,
       "sector": "其他電子業",
-      "theme": "AI伺服器",
+      "theme": "代工服務",
       "isNew": false,
       "rankChange": 2,
       "streak": 56
@@ -401,7 +401,7 @@
       "dollarVolume": 4873125323,
       "marketCap": 102237204748.5,
       "sector": "通信網路業",
-      "theme": "網通",
+      "theme": "低軌衛星",
       "isNew": false,
       "rankChange": 9,
       "streak": 3
@@ -471,7 +471,7 @@
       "dollarVolume": 4050574380,
       "marketCap": 527945778880,
       "sector": "電子零組件業",
-      "theme": "散熱",
+      "theme": "伺服器滑軌",
       "isNew": false,
       "rankChange": -3,
       "streak": 2
@@ -485,7 +485,7 @@
       "dollarVolume": 4007709293,
       "marketCap": 400156243222,
       "sector": "其他電子業",
-      "theme": "設備廠",
+      "theme": "量測設備",
       "isNew": false,
       "rankChange": 1,
       "streak": 2
@@ -527,7 +527,7 @@
       "dollarVolume": 3735191175,
       "marketCap": 362530843300,
       "sector": "半導體業",
-      "theme": "設備廠",
+      "theme": "半導體測試",
       "isNew": false,
       "rankChange": -6,
       "streak": 2
@@ -569,7 +569,7 @@
       "dollarVolume": 3527372500,
       "marketCap": 465119050000,
       "sector": "半導體業",
-      "theme": "先進封裝",
+      "theme": "CoWoS先進封裝",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -702,32 +702,23 @@
     }
   ],
   "asOf": "2026-12-15T13:30:00+08:00",
-  "generatedAt": "2026-12-16T04:30:02.993Z",
+  "generatedAt": "2026-12-16T07:33:18.637Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
-      "theme": "IP矽智財",
-      "reason": "人工智慧與高效能運算需求持續推動矽智財晶片設計服務廠的市場評價與成長潛力。",
-      "symbols": [
-        "3661",
-        "3443"
-      ],
-      "count": 2,
-      "avgChange": 0.7858962587988122
-    },
-    {
       "theme": "低軌衛星",
-      "reason": "全球衛星通訊基礎建設擴張，帶動相關網通零組件供應商訂單能見度高。",
+      "reason": "受惠於全球衛星通訊基礎建設持續擴張，相關網通供應鏈獲得買盤青睞。",
       "symbols": [
+        "6285",
         "3491"
       ],
-      "count": 1,
-      "avgChange": 3.6231884057971016
+      "count": 2,
+      "avgChange": 3.5230856454413377
     },
     {
       "theme": "被動元件",
-      "reason": "庫存調整告一段落後，終端需求回溫帶動被動元件族群受到資金青睞與點火。",
+      "reason": "庫存調整告一段落後，產業回補庫存需求推動族群逆勢走強。",
       "symbols": [
         "2327",
         "2492"
@@ -736,23 +727,32 @@
       "avgChange": 2.1307452030343597
     },
     {
-      "theme": "網通",
-      "reason": "網通基礎設施升級與5G/Wi-Fi 7換機潮持續吸引買盤進駐特定標的。",
+      "theme": "IP矽智財",
+      "reason": "AI晶片客製化（ASIC）趨勢延續，帶動高毛利IP設計服務廠維持韌性。",
       "symbols": [
-        "6285"
+        "3661",
+        "3443"
+      ],
+      "count": 2,
+      "avgChange": 0.7858962587988122
+    },
+    {
+      "theme": "數位雲端",
+      "reason": "企業數位轉型與資安防護需求持續成長，吸引資金進駐防禦型成長股。",
+      "symbols": [
+        "7765"
       ],
       "count": 1,
-      "avgChange": 3.4229828850855744
+      "avgChange": 1.4207650273224044
     },
     {
       "theme": "資訊服務",
-      "reason": "企業數位轉型與資安需求強勁，帶動資訊服務商營運穩定成長並獲資金關注。",
+      "reason": "受惠於政府與企業端對資訊軟體整合及系統升級的穩定訂單支持。",
       "symbols": [
-        "7765",
         "2468"
       ],
-      "count": 2,
-      "avgChange": 1.194476566219985
+      "count": 1,
+      "avgChange": 0.9681881051175657
     }
   ],
   "newEntrants": [
@@ -780,7 +780,7 @@
     {
       "symbol": "7769",
       "name": "鴻勁",
-      "theme": "先進封裝",
+      "theme": "CoWoS先進封裝",
       "changePercent": -3.7243947858473,
       "reason": ""
     },
