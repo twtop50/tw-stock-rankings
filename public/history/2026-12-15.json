@@ -9,7 +9,7 @@
       "dollarVolume": 72369486903,
       "marketCap": 51864729940000,
       "sector": "半導體業",
-      "theme": "權值台積電",
+      "theme": "晶圓代工",
       "isNew": false,
       "rankChange": 0,
       "streak": 186
@@ -37,7 +37,7 @@
       "dollarVolume": 19348974919,
       "marketCap": 212394132384,
       "sector": "半導體業",
-      "theme": "砷化鎵PA",
+      "theme": "PA功率放大器",
       "isNew": false,
       "rankChange": 1,
       "streak": 15
@@ -65,7 +65,7 @@
       "dollarVolume": 15847876599,
       "marketCap": 1479098226348.5,
       "sector": "塑膠工業",
-      "theme": "塑膠化學",
+      "theme": "塑化",
       "isNew": false,
       "rankChange": 0,
       "streak": 92
@@ -121,7 +121,7 @@
       "dollarVolume": 13744542811,
       "marketCap": 2387142319351,
       "sector": "電子零組件業",
-      "theme": "電子權值",
+      "theme": "電子零組件",
       "isNew": false,
       "rankChange": 0,
       "streak": 186
@@ -135,7 +135,7 @@
       "dollarVolume": 11131284680,
       "marketCap": 18875984000,
       "sector": "數位雲端",
-      "theme": "資安服務",
+      "theme": "資訊服務",
       "isNew": false,
       "rankChange": 17,
       "streak": 5
@@ -177,7 +177,7 @@
       "dollarVolume": 10358873385,
       "marketCap": 1272039954700,
       "sector": "電子零組件業",
-      "theme": "高速傳輸PCB",
+      "theme": "高頻高速CCL",
       "isNew": false,
       "rankChange": -5,
       "streak": 15
@@ -205,7 +205,7 @@
       "dollarVolume": 9410047797,
       "marketCap": 330560667556,
       "sector": "電子零組件業",
-      "theme": "高速傳輸PCB",
+      "theme": "PCB",
       "isNew": false,
       "rankChange": -4,
       "streak": 15
@@ -233,7 +233,7 @@
       "dollarVolume": 7714080589,
       "marketCap": 206048038363,
       "sector": "電子零組件業",
-      "theme": "高速傳輸PCB",
+      "theme": "PCB",
       "isNew": false,
       "rankChange": -1,
       "streak": 3
@@ -247,7 +247,7 @@
       "dollarVolume": 7530969390,
       "marketCap": 306019963056.5,
       "sector": "電子零組件業",
-      "theme": "高速傳輸PCB",
+      "theme": "PCB",
       "isNew": false,
       "rankChange": 0,
       "streak": 15
@@ -261,7 +261,7 @@
       "dollarVolume": 7499027323,
       "marketCap": 2165503059747.5,
       "sector": "半導體業",
-      "theme": "CoWoS先進封裝",
+      "theme": "封測",
       "isNew": false,
       "rankChange": 0,
       "streak": 46
@@ -275,7 +275,7 @@
       "dollarVolume": 7492813534,
       "marketCap": 165601431429,
       "sector": "電子零組件業",
-      "theme": "高速傳輸PCB",
+      "theme": "高頻高速CCL",
       "isNew": false,
       "rankChange": 0,
       "streak": 15
@@ -387,7 +387,7 @@
       "dollarVolume": 5001319705,
       "marketCap": 60540805007,
       "sector": "電子零組件業",
-      "theme": "玻纖布",
+      "theme": "玻璃纖維布",
       "isNew": false,
       "rankChange": 1,
       "streak": 15
@@ -401,7 +401,7 @@
       "dollarVolume": 4873125323,
       "marketCap": 102237204748.5,
       "sector": "通信網路業",
-      "theme": "網通",
+      "theme": "低軌衛星",
       "isNew": false,
       "rankChange": 9,
       "streak": 3
@@ -471,7 +471,7 @@
       "dollarVolume": 4050574380,
       "marketCap": 527945778880,
       "sector": "電子零組件業",
-      "theme": "伺服器滑軌",
+      "theme": "散熱",
       "isNew": false,
       "rankChange": -3,
       "streak": 2
@@ -527,7 +527,7 @@
       "dollarVolume": 3735191175,
       "marketCap": 362530843300,
       "sector": "半導體業",
-      "theme": "半導體測試",
+      "theme": "半導體設備",
       "isNew": false,
       "rankChange": -6,
       "streak": 2
@@ -653,7 +653,7 @@
       "dollarVolume": 3337416990,
       "marketCap": 440779301800,
       "sector": "半導體業",
-      "theme": "高速傳輸介面",
+      "theme": "IP矽智財",
       "isNew": false,
       "rankChange": -1,
       "streak": 11
@@ -702,31 +702,23 @@
     }
   ],
   "asOf": "2026-12-15T13:30:00+08:00",
-  "generatedAt": "2026-12-16T03:04:50.910Z",
+  "generatedAt": "2026-12-16T03:27:56.843Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "低軌衛星",
-      "reason": "受惠全球衛星通訊與地面接收設備商機擴大，相關網通零組件廠近期訂單能見度佳。",
+      "reason": "受惠全球衛星通訊基礎建設擴張及地面接收設備拉貨動能，相關網通概念股逆勢獲得資金青睞。",
       "symbols": [
+        "6285",
         "3491"
       ],
-      "count": 1,
-      "avgChange": 3.6231884057971016
-    },
-    {
-      "theme": "網通",
-      "reason": "網通基礎建設升級與企業級路由器需求回溫，帶動相關網通廠營運表現。",
-      "symbols": [
-        "6285"
-      ],
-      "count": 1,
-      "avgChange": 3.4229828850855744
+      "count": 2,
+      "avgChange": 3.5230856454413377
     },
     {
       "theme": "被動元件",
-      "reason": "庫存去化告一段落且車用與AI應用帶動高階被動元件需求，市場資金點火。",
+      "reason": "庫存調整告一段落且終端需求回溫，加上高殖利率與轉單效應題材帶動族群走揚。",
       "symbols": [
         "2327",
         "2492"
@@ -736,7 +728,7 @@
     },
     {
       "theme": "IP矽智財",
-      "reason": "AI晶片客製化（ASIC）趨勢強勁，帶動矽智財族群享有高本益比與題材關注。",
+      "reason": "AI晶片客製化（ASIC）需求持續強勁，帶動研發設計服務與IP授權廠長期成長前景受市場肯定。",
       "symbols": [
         "3661",
         "3443"
@@ -746,7 +738,7 @@
     },
     {
       "theme": "資訊服務",
-      "reason": "企業數位轉型及資安需求持續增長，資訊服務與軟體類股獲資金短線青睞。",
+      "reason": "企業數位轉型、雲端運算與資安需求穩健成長，推升相關軟體與系統整合商營運表現。",
       "symbols": [
         "7765",
         "2468"
