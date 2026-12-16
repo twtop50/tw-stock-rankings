@@ -9,7 +9,7 @@
       "dollarVolume": 72369486903,
       "marketCap": 51864729940000,
       "sector": "半導體業",
-      "theme": "權值代工",
+      "theme": "台積電供應鏈",
       "isNew": false,
       "rankChange": 0,
       "streak": 186
@@ -37,7 +37,7 @@
       "dollarVolume": 19348974919,
       "marketCap": 212394132384,
       "sector": "半導體業",
-      "theme": "砷化鎵",
+      "theme": "網通與光通訊",
       "isNew": false,
       "rankChange": 1,
       "streak": 15
@@ -65,7 +65,7 @@
       "dollarVolume": 15847876599,
       "marketCap": 1479098226348.5,
       "sector": "塑膠工業",
-      "theme": "塑膠化工",
+      "theme": "塑膠化學",
       "isNew": false,
       "rankChange": 0,
       "streak": 92
@@ -121,7 +121,7 @@
       "dollarVolume": 13744542811,
       "marketCap": 2387142319351,
       "sector": "電子零組件業",
-      "theme": "電子零組件",
+      "theme": "電子權值",
       "isNew": false,
       "rankChange": 0,
       "streak": 186
@@ -261,7 +261,7 @@
       "dollarVolume": 7499027323,
       "marketCap": 2165503059747.5,
       "sector": "半導體業",
-      "theme": "CoWoS先進封裝",
+      "theme": "半導體封測",
       "isNew": false,
       "rankChange": 0,
       "streak": 46
@@ -317,7 +317,7 @@
       "dollarVolume": 6526561465,
       "marketCap": 889371866745,
       "sector": "通信網路業",
-      "theme": "網通",
+      "theme": "網通與光通訊",
       "isNew": false,
       "rankChange": -10,
       "streak": 15
@@ -345,7 +345,7 @@
       "dollarVolume": 5752641550,
       "marketCap": 139051190460,
       "sector": "通信網路業",
-      "theme": "矽光子CPO",
+      "theme": "網通與光通訊",
       "isNew": false,
       "rankChange": 1,
       "streak": 2
@@ -373,7 +373,7 @@
       "dollarVolume": 5321205142,
       "marketCap": 1001790782256,
       "sector": "半導體業",
-      "theme": "晶圓代工",
+      "theme": "半導體代工",
       "isNew": false,
       "rankChange": -4,
       "streak": 167
@@ -387,7 +387,7 @@
       "dollarVolume": 5001319705,
       "marketCap": 60540805007,
       "sector": "電子零組件業",
-      "theme": "電子零組件",
+      "theme": "玻纖布",
       "isNew": false,
       "rankChange": 1,
       "streak": 15
@@ -401,7 +401,7 @@
       "dollarVolume": 4873125323,
       "marketCap": 102237204748.5,
       "sector": "通信網路業",
-      "theme": "低軌衛星",
+      "theme": "網通與光通訊",
       "isNew": false,
       "rankChange": 9,
       "streak": 3
@@ -415,7 +415,7 @@
       "dollarVolume": 4723618435,
       "marketCap": 41969144696,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "電子零組件",
       "isNew": false,
       "rankChange": -5,
       "streak": 3
@@ -429,7 +429,7 @@
       "dollarVolume": 4506482630,
       "marketCap": 98491428750,
       "sector": "通信網路業",
-      "theme": "低軌衛星",
+      "theme": "網通與光通訊",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -569,7 +569,7 @@
       "dollarVolume": 3527372500,
       "marketCap": 465119050000,
       "sector": "半導體業",
-      "theme": "CoWoS先進封裝",
+      "theme": "半導體設備",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -695,20 +695,20 @@
       "dollarVolume": 3036563743,
       "marketCap": 249797791925,
       "sector": "半導體業",
-      "theme": "矽晶圓",
+      "theme": "半導體矽晶圓",
       "isNew": false,
       "rankChange": -1,
       "streak": 3
     }
   ],
   "asOf": "2026-12-15T13:30:00+08:00",
-  "generatedAt": "2026-12-16T03:52:58.664Z",
+  "generatedAt": "2026-12-16T04:05:09.715Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
-      "theme": "低軌衛星",
-      "reason": "受惠全球衛星通訊需求擴增與基礎建設題材，相關供應鏈表現抗跌並有資金點火。",
+      "theme": "網通與光通訊",
+      "reason": "受惠於全球資料中心與低軌衛星需求帶動，部分網通個股逆勢獲得買盤青睞。",
       "symbols": [
         "6285",
         "3491"
@@ -718,7 +718,7 @@
     },
     {
       "theme": "IP矽智財",
-      "reason": "受AI晶片開發浪潮推動，IP廠持續獲得市場高度關注與資金青睞。",
+      "reason": "人工智慧與高效能運算晶片設計需求持續，IP相關個股展現抗跌及逆勢上揚動能。",
       "symbols": [
         "3661",
         "3443"
@@ -728,7 +728,7 @@
     },
     {
       "theme": "被動元件",
-      "reason": "庫存調整告一段落，市場期待終端需求回溫，帶動相關個股逆勢上揚。",
+      "reason": "庫存調整告一段落後資金點火，族群中部分個股表現相對大盤強勢。",
       "symbols": [
         "2327",
         "2492"
@@ -738,7 +738,7 @@
     },
     {
       "theme": "數位雲端",
-      "reason": "企業數位轉型及資安需求持續強勁，吸引特定買盤進駐。",
+      "reason": "企業數位轉型與雲端服務需求穩健成長，吸引特定資金進駐防禦型科技股。",
       "symbols": [
         "7765"
       ],
@@ -747,7 +747,7 @@
     },
     {
       "theme": "資訊服務",
-      "reason": "受惠政府與企業持續強化資訊系統與雲端應用布局，營運表現穩健。",
+      "reason": "受惠於資訊安全與軟體整合專案挹注，個股表現相對大盤抗跌。",
       "symbols": [
         "2468"
       ],
@@ -759,7 +759,7 @@
     {
       "symbol": "3491",
       "name": "昇達科",
-      "theme": "低軌衛星",
+      "theme": "網通與光通訊",
       "changePercent": 3.6231884057971016,
       "reason": ""
     },
@@ -780,7 +780,7 @@
     {
       "symbol": "7769",
       "name": "鴻勁",
-      "theme": "CoWoS先進封裝",
+      "theme": "半導體設備",
       "changePercent": -3.7243947858473,
       "reason": ""
     },
