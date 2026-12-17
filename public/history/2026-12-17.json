@@ -135,7 +135,7 @@
       "dollarVolume": 15382544946,
       "marketCap": 1709092052429.5,
       "sector": "塑膠工業",
-      "theme": "塑膠化工",
+      "theme": "塑膠化學",
       "isNew": false,
       "rankChange": -2,
       "streak": 94
@@ -163,7 +163,7 @@
       "dollarVolume": 13020340965,
       "marketCap": 2688457345515,
       "sector": "電子零組件業",
-      "theme": "電子權值",
+      "theme": "AI 伺服器",
       "isNew": false,
       "rankChange": -2,
       "streak": 188
@@ -191,7 +191,7 @@
       "dollarVolume": 12867260808,
       "marketCap": 248005124640,
       "sector": "半導體業",
-      "theme": "半導體",
+      "theme": "化合物半導體",
       "isNew": false,
       "rankChange": -9,
       "streak": 17
@@ -315,7 +315,7 @@
       "price": 1560,
       "changePercent": 0,
       "dollarVolume": 7921694860,
-      "marketCap": 344893765320,
+      "marketCap": 345445225320,
       "sector": "半導體業",
       "theme": "記憶體",
       "isNew": false,
@@ -331,7 +331,7 @@
       "dollarVolume": 7639293828,
       "marketCap": 20625267000,
       "sector": "數位雲端",
-      "theme": "資安",
+      "theme": "資安軟體",
       "isNew": false,
       "rankChange": -8,
       "streak": 7
@@ -413,7 +413,7 @@
       "price": 313,
       "changePercent": 7.74526678141136,
       "dollarVolume": 6270609620,
-      "marketCap": 101957887024,
+      "marketCap": 111573049834,
       "sector": "半導體業",
       "theme": "記憶體",
       "isNew": false,
@@ -429,7 +429,7 @@
       "dollarVolume": 6056828715,
       "marketCap": 407602245440,
       "sector": "半導體業",
-      "theme": "半導體",
+      "theme": "CoWoS 先進封裝",
       "isNew": false,
       "rankChange": 16,
       "streak": 4
@@ -511,9 +511,9 @@
       "price": 12825,
       "changePercent": 9.991423670668954,
       "dollarVolume": 5107107270,
-      "marketCap": 484819435125,
+      "marketCap": 533301372225,
       "sector": "半導體業",
-      "theme": "IP 矽智財",
+      "theme": "IC 設計",
       "isNew": false,
       "rankChange": -3,
       "streak": 13
@@ -539,7 +539,7 @@
       "price": 1560,
       "changePercent": 9.859154929577464,
       "dollarVolume": 4658615940,
-      "marketCap": 144326952120,
+      "marketCap": 158915646240,
       "sector": "通信網路業",
       "theme": "矽光子 CPO",
       "isNew": false,
@@ -553,7 +553,7 @@
       "price": 1555,
       "changePercent": 5.782312925170068,
       "dollarVolume": 4619587260,
-      "marketCap": 106991969375,
+      "marketCap": 107100819375,
       "sector": "通信網路業",
       "theme": "網通",
       "isNew": false,
@@ -581,9 +581,9 @@
       "price": 533,
       "changePercent": 4.1015625,
       "dollarVolume": 4393864163,
-      "marketCap": 254834615425,
+      "marketCap": 281484615425,
       "sector": "半導體業",
-      "theme": "半導體",
+      "theme": "矽晶圓",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -653,7 +653,7 @@
       "dollarVolume": 3937217700,
       "marketCap": 265439278650,
       "sector": "其他電子業",
-      "theme": "線束",
+      "theme": "線束連接",
       "isNew": false,
       "rankChange": -8,
       "streak": 3
@@ -665,7 +665,7 @@
       "price": 863,
       "changePercent": 9.936305732484078,
       "dollarVolume": 3917467732,
-      "marketCap": 80325310331,
+      "marketCap": 80829790789,
       "sector": "其他電子業",
       "theme": "散熱",
       "isNew": false,
@@ -702,28 +702,28 @@
     }
   ],
   "asOf": "2026-12-17T13:30:00+08:00",
-  "generatedAt": "2026-12-17T14:53:32.490Z",
+  "generatedAt": "2026-12-17T15:18:58.106Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "PCB",
-      "reason": "受惠於載板及高階多層板需求強勁，資金點火 PCB 族群大漲。",
+      "reason": "受惠於高階伺服器與載板需求強勁，帶動整體PCB供應鏈集體大漲。",
       "symbols": [
         "2313",
         "2383",
+        "2368",
         "4958",
         "3715",
         "6213",
-        "2355",
-        "2368"
+        "2355"
       ],
       "count": 7,
-      "avgChange": 8.049239462717791
+      "avgChange": 8.04923946271779
     },
     {
       "theme": "散熱",
-      "reason": "AI 伺服器功耗提升推動水冷與散熱模組需求，相關個股獲買盤強力追捧。",
+      "reason": "AI伺服器功耗持續提升，水冷與高效散熱需求引爆市場資金追捧。",
       "symbols": [
         "3653",
         "3017",
@@ -733,29 +733,42 @@
       "avgChange": 9.749449873599717
     },
     {
+      "theme": "CoWoS 先進封裝",
+      "reason": "AI晶片需求爆發，晶圓代工與封測廠擴產效應帶動相關設備與封裝概念股強勢上攻。",
+      "symbols": [
+        "2330",
+        "3711",
+        "6223"
+      ],
+      "count": 3,
+      "avgChange": 7.0627612021812896
+    },
+    {
       "theme": "記憶體",
-      "reason": "記憶體市況反彈與報價回升預期，激勵族群集體走強。",
+      "reason": "產業庫存去化告段落且報價回升，吸引買盤積極進駐記憶體族群。",
       "symbols": [
         "2408",
         "2344",
+        "8299",
         "3260"
       ],
-      "count": 3,
-      "avgChange": 7.778232558573435
+      "count": 4,
+      "avgChange": 5.833674418930076
     },
     {
-      "theme": "ABF 載板",
-      "reason": "載板庫存去化告段落，高階載板需求轉佳帶動股價強勢表態。",
+      "theme": "網通",
+      "reason": "全球基礎設施升級與5G/Wi-Fi 7換機潮，推動網通廠營運展望樂觀。",
       "symbols": [
-        "3037",
-        "3189"
+        "2345",
+        "6285",
+        "3491"
       ],
-      "count": 2,
-      "avgChange": 9.929058263402398
+      "count": 3,
+      "avgChange": 7.773948288993016
     },
     {
       "theme": "被動元件",
-      "reason": "車用與工業級被動元件需求回溫，帶動族群強勢上攻。",
+      "reason": "庫存調整結束，終端需求回溫帶動被動元件族群全面走高。",
       "symbols": [
         "2327",
         "2492",
@@ -763,15 +776,6 @@
       ],
       "count": 3,
       "avgChange": 8.042138497063286
-    },
-    {
-      "theme": "矽光子 CPO",
-      "reason": "矽光子技術為次世代高速傳輸核心，題材面持續吸引資金進駐。",
-      "symbols": [
-        "3081"
-      ],
-      "count": 1,
-      "avgChange": 9.859154929577464
     }
   ],
   "newEntrants": [
@@ -806,7 +810,7 @@
     {
       "symbol": "6488",
       "name": "環球晶",
-      "theme": "半導體",
+      "theme": "矽晶圓",
       "changePercent": 4.1015625,
       "reason": ""
     },
