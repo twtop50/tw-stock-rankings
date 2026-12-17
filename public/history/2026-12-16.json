@@ -9,7 +9,7 @@
       "dollarVolume": 82160257906,
       "marketCap": 52383377239400,
       "sector": "半導體業",
-      "theme": "權王台積電",
+      "theme": "權王與台積電供應鏈",
       "isNew": false,
       "rankChange": 0,
       "streak": 187
@@ -65,7 +65,7 @@
       "dollarVolume": 23299647737,
       "marketCap": 225536284288,
       "sector": "半導體業",
-      "theme": "PA功率放大器",
+      "theme": "第三代半導體",
       "isNew": false,
       "rankChange": -2,
       "streak": 16
@@ -135,7 +135,7 @@
       "dollarVolume": 19429909591,
       "marketCap": 2522214572459,
       "sector": "電子零組件業",
-      "theme": "電源供應器",
+      "theme": "伺服器與電源",
       "isNew": false,
       "rankChange": -1,
       "streak": 187
@@ -219,7 +219,7 @@
       "dollarVolume": 10787513194,
       "marketCap": 18753941000,
       "sector": "數位雲端",
-      "theme": "數位雲端",
+      "theme": "資安服務",
       "isNew": false,
       "rankChange": -6,
       "streak": 6
@@ -315,9 +315,9 @@
       "price": 1420,
       "changePercent": 4.029304029304029,
       "dollarVolume": 9708175645,
-      "marketCap": 144653985680,
+      "marketCap": 131374533340,
       "sector": "通信網路業",
-      "theme": "網通",
+      "theme": "矽光子CPO",
       "isNew": false,
       "rankChange": 2,
       "streak": 3
@@ -373,7 +373,7 @@
       "dollarVolume": 7812001667,
       "marketCap": 1038242391647.9999,
       "sector": "半導體業",
-      "theme": "成熟製程",
+      "theme": "成熟期晶圓代工",
       "isNew": false,
       "rankChange": 0,
       "streak": 168
@@ -399,7 +399,7 @@
       "price": 1560,
       "changePercent": 9.859154929577464,
       "dollarVolume": 7126520475,
-      "marketCap": 345445225320,
+      "marketCap": 344893765320,
       "sector": "半導體業",
       "theme": "記憶體",
       "isNew": false,
@@ -469,7 +469,7 @@
       "price": 11660,
       "changePercent": 10,
       "dollarVolume": 5928836585,
-      "marketCap": 484857231980,
+      "marketCap": 440779307100,
       "sector": "半導體業",
       "theme": "高速傳輸IC",
       "isNew": false,
@@ -483,7 +483,7 @@
       "price": 785,
       "changePercent": 2.6143790849673203,
       "dollarVolume": 5850625185,
-      "marketCap": 73524201355,
+      "marketCap": 73065317045,
       "sector": "其他電子業",
       "theme": "散熱",
       "isNew": true,
@@ -497,7 +497,7 @@
       "price": 290.5,
       "changePercent": 9.829867674858223,
       "dollarVolume": 5754935563,
-      "marketCap": 103552622929,
+      "marketCap": 94628645944,
       "sector": "半導體業",
       "theme": "記憶體",
       "isNew": true,
@@ -525,9 +525,9 @@
       "price": 97,
       "changePercent": -1.5228426395939088,
       "dollarVolume": 5491835391,
-      "marketCap": 59618863814,
+      "marketCap": 56791510239,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "玻璃纖維布",
       "isNew": false,
       "rankChange": -10,
       "streak": 16
@@ -569,7 +569,7 @@
       "dollarVolume": 4426577912,
       "marketCap": 106266954855,
       "sector": "電機機械",
-      "theme": "重電/電力",
+      "theme": "散熱",
       "isNew": false,
       "rankChange": 2,
       "streak": 3
@@ -623,9 +623,9 @@
       "price": 1470,
       "changePercent": 2.797202797202797,
       "dollarVolume": 4255700865,
-      "marketCap": 101246433750,
+      "marketCap": 101143533750,
       "sector": "通信網路業",
-      "theme": "低軌衛星",
+      "theme": "網通",
       "isNew": false,
       "rankChange": -14,
       "streak": 2
@@ -693,7 +693,7 @@
       "price": 31.6,
       "changePercent": 8.777969018932874,
       "dollarVolume": 3947501355,
-      "marketCap": 252458635849.2,
+      "marketCap": 253570197449.2,
       "sector": "光電業",
       "theme": "面板",
       "isNew": true,
@@ -702,23 +702,27 @@
     }
   ],
   "asOf": "2026-12-16T13:30:00+08:00",
-  "generatedAt": "2026-12-16T19:17:51.139Z",
+  "generatedAt": "2026-12-17T07:05:09.436Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
-      "theme": "IP矽智財",
-      "reason": "受AI晶片設計需求強勁帶動，高本益比的矽智財個股吸引強勢資金進駐。",
+      "theme": "PCB",
+      "reason": "受惠於AI伺服器與高階網通板需求強勁，多檔高價零組件股價同步走高展現強勢動能。",
       "symbols": [
-        "3661",
-        "3443"
+        "3037",
+        "2383",
+        "2368",
+        "2313",
+        "4958",
+        "3715"
       ],
-      "count": 2,
-      "avgChange": 9.946937047163223
+      "count": 6,
+      "avgChange": 5.755375175674973
     },
     {
       "theme": "記憶體",
-      "reason": "產業庫存去化告段落且報價回溫，加上報載轉機題材吸引短線資金點火。",
+      "reason": "產業庫存去化告一段落且報價反彈，加上轉型高頻寬記憶體題材發酵，資金點火低價記憶體族群。",
       "symbols": [
         "2408",
         "2344",
@@ -729,49 +733,48 @@
       "avgChange": 9.258654810087021
     },
     {
-      "theme": "PCB",
-      "reason": "受惠AI伺服器與高階網通需求爆發，相關高階電路板供應鏈獲法人高度關注。",
-      "symbols": [
-        "2383",
-        "2368",
-        "2313",
-        "4958",
-        "3715"
-      ],
-      "count": 5,
-      "avgChange": 5.736237444852521
-    },
-    {
       "theme": "散熱",
-      "reason": "AI伺服器功耗大增導致液冷與高階散熱規格升級，帶動族群強勢走高。",
+      "reason": "AI晶片功耗顯著提升推升水冷與高階散熱規格需求，帶動族群指標股大漲。",
       "symbols": [
         "3653",
         "3017",
-        "3324"
+        "3324",
+        "8996"
+      ],
+      "count": 4,
+      "avgChange": 4.27412726454218
+    },
+    {
+      "theme": "IP矽智財",
+      "reason": "受惠客製化晶片(ASIC)商機大開及權王法說釋出正向展望，吸引長線資金積極卡位。",
+      "symbols": [
+        "3661",
+        "3443",
+        "5274"
       ],
       "count": 3,
-      "avgChange": 4.638230292116846
+      "avgChange": 9.964624698108816
+    },
+    {
+      "theme": "AI伺服器",
+      "reason": "全球CSP大廠持續擴大資本支出採購AI基礎設施，帶動相關組裝代工廠營收與股價想像空間。",
+      "symbols": [
+        "2317",
+        "6669",
+        "3231"
+      ],
+      "count": 3,
+      "avgChange": 4.728358558025168
     },
     {
       "theme": "面板",
-      "reason": "面板報價觸底反彈且具備低價低基期優勢，吸引大量買盤湧入推升股價漲停。",
+      "reason": "面板廠減產奏效且電視面板報價止跌回穩，帶動低基期群創與友達爆量強彈。",
       "symbols": [
         "2409",
         "3481"
       ],
       "count": 2,
       "avgChange": 9.278960059588687
-    },
-    {
-      "theme": "網通",
-      "reason": "全球基礎建設升級與低軌衛星題材發酵，推升網通設備廠營運成長想像空間。",
-      "symbols": [
-        "2345",
-        "3081",
-        "6285"
-      ],
-      "count": 3,
-      "avgChange": 7.0713008494067635
     }
   ],
   "newEntrants": [
