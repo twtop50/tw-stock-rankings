@@ -9,7 +9,7 @@
       "dollarVolume": 115684916275,
       "marketCap": 55106275561250,
       "sector": "半導體業",
-      "theme": "權值股與半導體",
+      "theme": "權值晶圓代工",
       "isNew": false,
       "rankChange": 0,
       "streak": 189
@@ -163,7 +163,7 @@
       "dollarVolume": 18200081830,
       "marketCap": 1354453810920,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "銅箔基板",
       "isNew": false,
       "rankChange": -5,
       "streak": 18
@@ -373,7 +373,7 @@
       "dollarVolume": 11098762473,
       "marketCap": 1080978761280,
       "sector": "半導體業",
-      "theme": "權值股與半導體",
+      "theme": "權值晶圓代工",
       "isNew": false,
       "rankChange": -2,
       "streak": 170
@@ -399,7 +399,7 @@
       "price": 1495,
       "changePercent": -4.166666666666666,
       "dollarVolume": 10391409430,
-      "marketCap": 152294160980,
+      "marketCap": 138313329115,
       "sector": "通信網路業",
       "theme": "矽光子CPO",
       "isNew": false,
@@ -455,7 +455,7 @@
       "price": 12440,
       "changePercent": -3.0019493177387915,
       "dollarVolume": 8694962350,
-      "marketCap": 517291935320,
+      "marketCap": 470265401400,
       "sector": "半導體業",
       "theme": "IC設計",
       "isNew": false,
@@ -471,7 +471,7 @@
       "dollarVolume": 8581370405,
       "marketCap": 527116733910,
       "sector": "光電業",
-      "theme": "光電",
+      "theme": "光學鏡頭",
       "isNew": false,
       "rankChange": -1,
       "streak": 16
@@ -513,7 +513,7 @@
       "dollarVolume": 8028536315,
       "marketCap": 127333091280,
       "sector": "電機機械",
-      "theme": "重電與綠能",
+      "theme": "重電/電力",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -553,9 +553,9 @@
       "price": 100,
       "changePercent": -6.103286384976526,
       "dollarVolume": 7150941536,
-      "marketCap": 61462746200,
+      "marketCap": 58547948700,
       "sector": "電子零組件業",
-      "theme": "玻纖布",
+      "theme": "玻璃纖維布",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -623,7 +623,7 @@
       "price": 1505,
       "changePercent": -3.5256410256410255,
       "dollarVolume": 6242207700,
-      "marketCap": 333266066735,
+      "marketCap": 332734049235,
       "sector": "半導體業",
       "theme": "記憶體",
       "isNew": false,
@@ -679,7 +679,7 @@
       "price": 529,
       "changePercent": -0.7504690431519699,
       "dollarVolume": 5713557831,
-      "marketCap": 279372160525,
+      "marketCap": 252922160525,
       "sector": "半導體業",
       "theme": "矽晶圓",
       "isNew": false,
@@ -702,13 +702,13 @@
     }
   ],
   "asOf": "2026-12-18T13:30:00+08:00",
-  "generatedAt": "2026-12-18T14:14:47.067Z",
+  "generatedAt": "2026-12-18T14:41:29.236Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "AI伺服器",
-      "reason": "受惠於全球雲端大廠持續擴大資本支出佈建AI算力，AI伺服器代工廠近期維持強勁的營運動能與資金青睞。",
+      "reason": "受惠全球各大雲端服務商持續擴大資本支出佈署AI算力，帶動相關組裝代工廠營運增溫。",
       "symbols": [
         "6669",
         "2382",
@@ -720,7 +720,7 @@
     },
     {
       "theme": "機器人",
-      "reason": "受全球自動化與人形機器人產業快速發展影響，相關概念股與精密機械族群獲得市場高度關注。",
+      "reason": "受惠全球工業自動化轉型與人形機器人題材發酵，激勵相關機械與自動化零組件廠股價強勢攻高。",
       "symbols": [
         "2464",
         "2049",
@@ -731,7 +731,7 @@
     },
     {
       "theme": "IC設計",
-      "reason": "高階運算需求成長，帶動相關IC設計指標廠表現活絡。",
+      "reason": "在終端庫存逐步去化以及高階晶片需求帶動下，指標IC設計廠獲得買盤點火上攻。",
       "symbols": [
         "2454",
         "3105",
@@ -741,17 +741,8 @@
       "avgChange": 1.3691032442050854
     },
     {
-      "theme": "散熱與電源",
-      "reason": "AI晶片功耗大幅增加，帶動高階散熱與電源供應需求水漲船高。",
-      "symbols": [
-        "2308"
-      ],
-      "count": 1,
-      "avgChange": 1.4492753623188406
-    },
-    {
-      "theme": "權值股與半導體",
-      "reason": "台積電等權值龍頭穩健帶動大盤，半導體製造族群展現抗跌與領漲契機。",
+      "theme": "權值晶圓代工",
+      "reason": "受惠先進製程需求強勁及龍頭廠法說釋出正向展望，權值代工雙雄獲得資金青睞。",
       "symbols": [
         "2330"
       ],
@@ -759,13 +750,22 @@
       "avgChange": 1.674641148325359
     },
     {
-      "theme": "重電與綠能",
-      "reason": "受全球電網升級與綠能轉型需求推動，重電設備與電機機械維持穩健格局。",
+      "theme": "網通",
+      "reason": "全球基礎建設與企業網通設備需求回溫，帶動網通廠營運擺脫谷底並吸引資金進駐。",
       "symbols": [
-        "8996"
+        "2345"
       ],
       "count": 1,
-      "avgChange": 9.236947791164658
+      "avgChange": 0.546448087431694
+    },
+    {
+      "theme": "散熱與電源",
+      "reason": "高階AI伺服器功耗大增推升液冷與高功率電源需求，相關供應鏈營運動能備受期待。",
+      "symbols": [
+        "2308"
+      ],
+      "count": 1,
+      "avgChange": 1.4492753623188406
     }
   ],
   "newEntrants": [
@@ -800,7 +800,7 @@
     {
       "symbol": "8996",
       "name": "高力",
-      "theme": "重電與綠能",
+      "theme": "重電/電力",
       "changePercent": 9.236947791164658,
       "reason": ""
     },
@@ -814,7 +814,7 @@
     {
       "symbol": "1815",
       "name": "富喬",
-      "theme": "玻纖布",
+      "theme": "玻璃纖維布",
       "changePercent": -6.103286384976526,
       "reason": ""
     },
