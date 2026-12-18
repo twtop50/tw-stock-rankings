@@ -9,7 +9,7 @@
       "dollarVolume": 115684916275,
       "marketCap": 55106275561250,
       "sector": "半導體業",
-      "theme": "權值晶圓代工",
+      "theme": "權值護國神山",
       "isNew": false,
       "rankChange": 0,
       "streak": 189
@@ -163,7 +163,7 @@
       "dollarVolume": 18200081830,
       "marketCap": 1354453810920,
       "sector": "電子零組件業",
-      "theme": "銅箔基板",
+      "theme": "PCB",
       "isNew": false,
       "rankChange": -5,
       "streak": 18
@@ -331,7 +331,7 @@
       "dollarVolume": 11829311425,
       "marketCap": 798579302150,
       "sector": "電子零組件業",
-      "theme": "散熱",
+      "theme": "散熱與電源",
       "isNew": false,
       "rankChange": -7,
       "streak": 7
@@ -373,7 +373,7 @@
       "dollarVolume": 11098762473,
       "marketCap": 1080978761280,
       "sector": "半導體業",
-      "theme": "權值晶圓代工",
+      "theme": "晶圓代工",
       "isNew": false,
       "rankChange": -2,
       "streak": 170
@@ -387,7 +387,7 @@
       "dollarVolume": 10604921610,
       "marketCap": 988168910535,
       "sector": "電腦及週邊設備業",
-      "theme": "散熱",
+      "theme": "散熱與電源",
       "isNew": false,
       "rankChange": -7,
       "streak": 18
@@ -399,7 +399,7 @@
       "price": 1495,
       "changePercent": -4.166666666666666,
       "dollarVolume": 10391409430,
-      "marketCap": 138313329115,
+      "marketCap": 152294160980,
       "sector": "通信網路業",
       "theme": "矽光子CPO",
       "isNew": false,
@@ -455,9 +455,9 @@
       "price": 12440,
       "changePercent": -3.0019493177387915,
       "dollarVolume": 8694962350,
-      "marketCap": 470265401400,
+      "marketCap": 517291935320,
       "sector": "半導體業",
-      "theme": "IC設計",
+      "theme": "IP矽智財",
       "isNew": false,
       "rankChange": 4,
       "streak": 14
@@ -513,7 +513,7 @@
       "dollarVolume": 8028536315,
       "marketCap": 127333091280,
       "sector": "電機機械",
-      "theme": "重電/電力",
+      "theme": "重電與散熱",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -541,7 +541,7 @@
       "dollarVolume": 7358752699,
       "marketCap": 20991396000,
       "sector": "數位雲端",
-      "theme": "數位雲端",
+      "theme": "資安雲端",
       "isNew": false,
       "rankChange": -15,
       "streak": 8
@@ -553,9 +553,9 @@
       "price": 100,
       "changePercent": -6.103286384976526,
       "dollarVolume": 7150941536,
-      "marketCap": 58547948700,
+      "marketCap": 61462746200,
       "sector": "電子零組件業",
-      "theme": "玻璃纖維布",
+      "theme": "PCB",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -623,7 +623,7 @@
       "price": 1505,
       "changePercent": -3.5256410256410255,
       "dollarVolume": 6242207700,
-      "marketCap": 332734049235,
+      "marketCap": 333266066735,
       "sector": "半導體業",
       "theme": "記憶體",
       "isNew": false,
@@ -679,9 +679,9 @@
       "price": 529,
       "changePercent": -0.7504690431519699,
       "dollarVolume": 5713557831,
-      "marketCap": 252922160525,
+      "marketCap": 279372160525,
       "sector": "半導體業",
-      "theme": "矽晶圓",
+      "theme": "半導體材料",
       "isNew": false,
       "rankChange": -7,
       "streak": 2
@@ -695,20 +695,20 @@
       "dollarVolume": 5692500201,
       "marketCap": 419717547354,
       "sector": "其他電子業",
-      "theme": "設備廠",
+      "theme": "自動化設備",
       "isNew": true,
       "rankChange": null,
       "streak": 1
     }
   ],
   "asOf": "2026-12-18T13:30:00+08:00",
-  "generatedAt": "2026-12-18T14:41:29.236Z",
+  "generatedAt": "2026-12-18T15:13:24.628Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "AI伺服器",
-      "reason": "受惠全球各大雲端服務商持續擴大資本支出佈署AI算力，帶動相關組裝代工廠營運增溫。",
+      "reason": "受惠全球AI算力需求持續強勁，大型雲端服務商資本支出擴增，帶動相關組裝代工廠股價走揚。",
       "symbols": [
         "6669",
         "2382",
@@ -720,7 +720,7 @@
     },
     {
       "theme": "機器人",
-      "reason": "受惠全球工業自動化轉型與人形機器人題材發酵，激勵相關機械與自動化零組件廠股價強勢攻高。",
+      "reason": "工業自動化與人形機器人題材持續發酵，相關概念股獲得市場資金點火強勢攻高。",
       "symbols": [
         "2464",
         "2049",
@@ -730,8 +730,17 @@
       "avgChange": 8.714467152870403
     },
     {
+      "theme": "權值護國神山",
+      "reason": "先進製程領導地位穩固且營收表現亮眼，吸引外資及資金青睞支撐大盤走勢。",
+      "symbols": [
+        "2330"
+      ],
+      "count": 1,
+      "avgChange": 1.674641148325359
+    },
+    {
       "theme": "IC設計",
-      "reason": "在終端庫存逐步去化以及高階晶片需求帶動下，指標IC設計廠獲得買盤點火上攻。",
+      "reason": "受惠高階運算晶片及網通晶片需求回溫，指標IC設計廠股價展現抗跌與反彈力道。",
       "symbols": [
         "2454",
         "3105",
@@ -741,31 +750,22 @@
       "avgChange": 1.3691032442050854
     },
     {
-      "theme": "權值晶圓代工",
-      "reason": "受惠先進製程需求強勁及龍頭廠法說釋出正向展望，權值代工雙雄獲得資金青睞。",
-      "symbols": [
-        "2330"
-      ],
-      "count": 1,
-      "avgChange": 1.674641148325359
-    },
-    {
-      "theme": "網通",
-      "reason": "全球基礎建設與企業網通設備需求回溫，帶動網通廠營運擺脫谷底並吸引資金進駐。",
-      "symbols": [
-        "2345"
-      ],
-      "count": 1,
-      "avgChange": 0.546448087431694
-    },
-    {
       "theme": "散熱與電源",
-      "reason": "高階AI伺服器功耗大增推升液冷與高功率電源需求，相關供應鏈營運動能備受期待。",
+      "reason": "高功耗AI晶片對液冷與高效率電源需求急迫，相關供應鏈維持高關注度。",
       "symbols": [
         "2308"
       ],
       "count": 1,
       "avgChange": 1.4492753623188406
+    },
+    {
+      "theme": "工業電腦",
+      "reason": "邊緣AI與智慧工廠應用落地，帶動工業電腦大廠營運成長動能受期待。",
+      "symbols": [
+        "2395"
+      ],
+      "count": 1,
+      "avgChange": 9.91501416430595
     }
   ],
   "newEntrants": [
@@ -800,7 +800,7 @@
     {
       "symbol": "8996",
       "name": "高力",
-      "theme": "重電/電力",
+      "theme": "重電與散熱",
       "changePercent": 9.236947791164658,
       "reason": ""
     },
@@ -814,7 +814,7 @@
     {
       "symbol": "1815",
       "name": "富喬",
-      "theme": "玻璃纖維布",
+      "theme": "PCB",
       "changePercent": -6.103286384976526,
       "reason": ""
     },
@@ -849,7 +849,7 @@
     {
       "symbol": "2360",
       "name": "致茂",
-      "theme": "設備廠",
+      "theme": "自動化設備",
       "changePercent": -3.2352941176470593,
       "reason": ""
     }
