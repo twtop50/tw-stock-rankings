@@ -9,7 +9,7 @@
       "dollarVolume": 62875317915,
       "marketCap": 56921541109150,
       "sector": "半導體業",
-      "theme": "權值與半導體",
+      "theme": "權值半導體",
       "isNew": false,
       "rankChange": 0,
       "streak": 190
@@ -37,7 +37,7 @@
       "dollarVolume": 19286702940,
       "marketCap": 245461482336,
       "sector": "半導體業",
-      "theme": "半導體",
+      "theme": "半導體測試",
       "isNew": false,
       "rankChange": 0,
       "streak": 19
@@ -79,7 +79,7 @@
       "dollarVolume": 18196838794,
       "marketCap": 1594095139389,
       "sector": "塑膠工業",
-      "theme": "傳統塑化",
+      "theme": "塑膠化工",
       "isNew": false,
       "rankChange": -1,
       "streak": 96
@@ -107,7 +107,7 @@
       "dollarVolume": 15138896273,
       "marketCap": 44820698713,
       "sector": "其他電子業",
-      "theme": "其他電子",
+      "theme": "自動化設備",
       "isNew": false,
       "rankChange": 27,
       "streak": 2
@@ -121,7 +121,7 @@
       "dollarVolume": 14652441835,
       "marketCap": 2883273095190,
       "sector": "電子零組件業",
-      "theme": "AI伺服器與散熱",
+      "theme": "AI伺服器",
       "isNew": false,
       "rankChange": 7,
       "streak": 190
@@ -149,7 +149,7 @@
       "dollarVolume": 13630931844,
       "marketCap": 136646603803,
       "sector": "通信網路業",
-      "theme": "網通與低軌衛星",
+      "theme": "網通設備",
       "isNew": false,
       "rankChange": 4,
       "streak": 7
@@ -191,7 +191,7 @@
       "dollarVolume": 10831869600,
       "marketCap": 1032456930480,
       "sector": "通信網路業",
-      "theme": "網通與低軌衛星",
+      "theme": "網通設備",
       "isNew": false,
       "rankChange": 5,
       "streak": 19
@@ -233,7 +233,7 @@
       "dollarVolume": 9680831728,
       "marketCap": 2459472905164,
       "sector": "半導體業",
-      "theme": "CoWoS先進封裝",
+      "theme": "先進封裝",
       "isNew": false,
       "rankChange": -3,
       "streak": 50
@@ -317,7 +317,7 @@
       "dollarVolume": 8192492415,
       "marketCap": 768402572760,
       "sector": "電子零組件業",
-      "theme": "AI伺服器與散熱",
+      "theme": "散熱",
       "isNew": false,
       "rankChange": 1,
       "streak": 8
@@ -331,7 +331,7 @@
       "dollarVolume": 8106648375,
       "marketCap": 339505235685,
       "sector": "半導體業",
-      "theme": "CoWoS先進封裝",
+      "theme": "半導體測試",
       "isNew": false,
       "rankChange": 24,
       "streak": 6
@@ -343,7 +343,7 @@
       "price": 1580,
       "changePercent": 5.68561872909699,
       "dollarVolume": 7685177595,
-      "marketCap": 160953026320,
+      "marketCap": 146177297660,
       "sector": "通信網路業",
       "theme": "矽光子CPO",
       "isNew": false,
@@ -359,7 +359,7 @@
       "dollarVolume": 7560353581,
       "marketCap": 1116059865728,
       "sector": "半導體業",
-      "theme": "成熟製程",
+      "theme": "權值半導體",
       "isNew": false,
       "rankChange": 1,
       "streak": 171
@@ -499,7 +499,7 @@
       "dollarVolume": 5921782035,
       "marketCap": 980279338395,
       "sector": "電腦及週邊設備業",
-      "theme": "AI伺服器與散熱",
+      "theme": "散熱",
       "isNew": false,
       "rankChange": -8,
       "streak": 19
@@ -527,7 +527,7 @@
       "dollarVolume": 5479680670,
       "marketCap": 130610045835,
       "sector": "電機機械",
-      "theme": "重電與綠能",
+      "theme": "重電/電力",
       "isNew": false,
       "rankChange": -1,
       "streak": 2
@@ -553,9 +553,9 @@
       "price": 11885,
       "changePercent": -4.461414790996784,
       "dollarVolume": 5216995645,
-      "marketCap": 494213396405,
+      "marketCap": 449284911225,
       "sector": "半導體業",
-      "theme": "AI伺服器",
+      "theme": "IC設計",
       "isNew": false,
       "rankChange": -7,
       "streak": 15
@@ -569,7 +569,7 @@
       "dollarVolume": 5186586313,
       "marketCap": 157035283200,
       "sector": "玻璃陶瓷",
-      "theme": "玻璃陶瓷",
+      "theme": "傳產",
       "isNew": false,
       "rankChange": -24,
       "streak": 2
@@ -581,7 +581,7 @@
       "price": 329.5,
       "changePercent": 3.6163522012578615,
       "dollarVolume": 4988189857,
-      "marketCap": 117454696231,
+      "marketCap": 107332663816,
       "sector": "半導體業",
       "theme": "記憶體",
       "isNew": true,
@@ -595,9 +595,9 @@
       "price": 569,
       "changePercent": 7.561436672967864,
       "dollarVolume": 4903883266,
-      "marketCap": 300496709525,
+      "marketCap": 272046709525,
       "sector": "半導體業",
-      "theme": "CoWoS先進封裝",
+      "theme": "矽晶圓",
       "isNew": false,
       "rankChange": 6,
       "streak": 3
@@ -637,9 +637,9 @@
       "price": 914,
       "changePercent": 3.160270880361174,
       "dollarVolume": 4460468575,
-      "marketCap": 85606522342,
+      "marketCap": 85072229018,
       "sector": "其他電子業",
-      "theme": "AI伺服器與散熱",
+      "theme": "散熱",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -653,7 +653,7 @@
       "dollarVolume": 4101133485,
       "marketCap": 117104090000,
       "sector": "電機機械",
-      "theme": "機器人",
+      "theme": "自動化設備",
       "isNew": false,
       "rankChange": -3,
       "streak": 2
@@ -665,9 +665,9 @@
       "price": 1600,
       "changePercent": -2.4390243902439024,
       "dollarVolume": 3968450260,
-      "marketCap": 110200200000,
+      "marketCap": 110088200000,
       "sector": "通信網路業",
-      "theme": "網通與低軌衛星",
+      "theme": "網通設備",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -693,7 +693,7 @@
       "price": 1530,
       "changePercent": 1.6611295681063125,
       "dollarVolume": 3881220785,
-      "marketCap": 338802047910,
+      "marketCap": 338261192910,
       "sector": "半導體業",
       "theme": "記憶體",
       "isNew": false,
@@ -702,24 +702,24 @@
     }
   ],
   "asOf": "2026-12-21T13:30:00+08:00",
-  "generatedAt": "2026-12-21T17:04:08.302Z",
+  "generatedAt": "2026-12-21T17:34:00.749Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
-      "theme": "IC設計",
-      "reason": "受惠於高階運算與AI晶片需求強勁，IC設計族群集體大漲，市場資金高度聚焦。",
+      "theme": "IP矽智財",
+      "reason": "受惠於AI晶片設計需求暢旺與高殖利率題材，相關高價IC設計族群獲得資金強烈追捧。",
       "symbols": [
-        "2454",
-        "2379",
+        "3661",
+        "3443",
         "3529"
       ],
       "count": 3,
-      "avgChange": 8.4697769108232
+      "avgChange": 4.311068892896858
     },
     {
       "theme": "機器人",
-      "reason": "搭上全球自動化與AI人形機器人熱潮，相關概念股強勢攻高。",
+      "reason": "受惠於全球智慧製造及人形機器人長線趨勢，相關精密機械與自動化概念股買盤強勁。",
       "symbols": [
         "2049",
         "2359",
@@ -729,29 +729,8 @@
       "avgChange": 7.116060025542784
     },
     {
-      "theme": "CoWoS先進封裝",
-      "reason": "AI晶片產能供不應求，先進封裝與相關設備供應鏈獲得買盤大力推升。",
-      "symbols": [
-        "3711",
-        "6488"
-      ],
-      "count": 2,
-      "avgChange": 5.871973089335643
-    },
-    {
-      "theme": "AI伺服器",
-      "reason": "雲端大廠持續擴大AI資本支出，激勵伺服器代工與組裝廠股價走揚。",
-      "symbols": [
-        "6669",
-        "2317",
-        "2382"
-      ],
-      "count": 3,
-      "avgChange": 2.920277866634678
-    },
-    {
       "theme": "記憶體",
-      "reason": "產業庫存去化告段落且報價回溫，記憶體族群迎來買盤卡位。",
+      "reason": "報價止跌回升與AI終端裝置帶動換機潮，記憶體族群營運展望轉佳引發資金卡位。",
       "symbols": [
         "2408",
         "2344",
@@ -762,8 +741,30 @@
       "avgChange": 2.7202857780493637
     },
     {
+      "theme": "AI伺服器",
+      "reason": "全球各大雲端服務商持續擴大資本支出採購AI算力硬體，推升供應鏈營收與股價表現。",
+      "symbols": [
+        "2308",
+        "6669",
+        "2317",
+        "2382"
+      ],
+      "count": 4,
+      "avgChange": 3.6187798285474373
+    },
+    {
+      "theme": "權值半導體",
+      "reason": "受惠於先進製程需求強勁及外資資金回補，帶動整體半導體權值股同步走揚。",
+      "symbols": [
+        "2330",
+        "2303"
+      ],
+      "count": 2,
+      "avgChange": 3.1586867305061563
+    },
+    {
       "theme": "ABF載板",
-      "reason": "高階運算需求帶動載板規格升級，ABF族群表現強勢。",
+      "reason": "高階網通與AI晶片帶動高階載板需求復甦，庫存去化告段落吸引資金進駐。",
       "symbols": [
         "3037",
         "3189"
@@ -804,14 +805,14 @@
     {
       "symbol": "3324",
       "name": "雙鴻",
-      "theme": "AI伺服器與散熱",
+      "theme": "散熱",
       "changePercent": 3.160270880361174,
       "reason": ""
     },
     {
       "symbol": "3491",
       "name": "昇達科",
-      "theme": "網通與低軌衛星",
+      "theme": "網通設備",
       "changePercent": -2.4390243902439024,
       "reason": ""
     },
