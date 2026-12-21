@@ -9,7 +9,7 @@
       "dollarVolume": 62875317915,
       "marketCap": 56921541109150,
       "sector": "半導體業",
-      "theme": "權值與先進製程",
+      "theme": "權值晶圓代工",
       "isNew": false,
       "rankChange": 0,
       "streak": 190
@@ -37,7 +37,7 @@
       "dollarVolume": 19286702940,
       "marketCap": 245461482336,
       "sector": "半導體業",
-      "theme": "砷化鎵與網通",
+      "theme": "砷化鎵晶圓代工",
       "isNew": false,
       "rankChange": 0,
       "streak": 19
@@ -107,7 +107,7 @@
       "dollarVolume": 15138896273,
       "marketCap": 44820698713,
       "sector": "其他電子業",
-      "theme": "機器人與自動化",
+      "theme": "自動化設備",
       "isNew": false,
       "rankChange": 27,
       "streak": 2
@@ -149,7 +149,7 @@
       "dollarVolume": 13630931844,
       "marketCap": 136646603803,
       "sector": "通信網路業",
-      "theme": "網通與低軌衛星",
+      "theme": "網通設備",
       "isNew": false,
       "rankChange": 4,
       "streak": 7
@@ -163,7 +163,7 @@
       "dollarVolume": 13331130283,
       "marketCap": 1088079084171.7999,
       "sector": "金融保險",
-      "theme": "金融",
+      "theme": "金融保險",
       "isNew": false,
       "rankChange": -2,
       "streak": 5
@@ -191,7 +191,7 @@
       "dollarVolume": 10831869600,
       "marketCap": 1032456930480,
       "sector": "通信網路業",
-      "theme": "網通與低軌衛星",
+      "theme": "網通設備",
       "isNew": false,
       "rankChange": 5,
       "streak": 19
@@ -219,7 +219,7 @@
       "dollarVolume": 10270899045,
       "marketCap": 1334746149650,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "高速傳輸銅箔基板",
       "isNew": false,
       "rankChange": -4,
       "streak": 19
@@ -233,7 +233,7 @@
       "dollarVolume": 9680831728,
       "marketCap": 2459472905164,
       "sector": "半導體業",
-      "theme": "權值與先進封裝",
+      "theme": "先進封裝與測試",
       "isNew": false,
       "rankChange": -3,
       "streak": 50
@@ -261,7 +261,7 @@
       "dollarVolume": 9352641366,
       "marketCap": 135325531800,
       "sector": "電機機械",
-      "theme": "機器人與自動化",
+      "theme": "機器人與傳動元件",
       "isNew": false,
       "rankChange": 19,
       "streak": 2
@@ -331,7 +331,7 @@
       "dollarVolume": 8106648375,
       "marketCap": 339505235685,
       "sector": "半導體業",
-      "theme": "半導體測試設備",
+      "theme": "半導體測試介面",
       "isNew": false,
       "rankChange": 24,
       "streak": 6
@@ -359,7 +359,7 @@
       "dollarVolume": 7560353581,
       "marketCap": 1116059865728,
       "sector": "半導體業",
-      "theme": "晶圓代工",
+      "theme": "成熟製程晶圓代工",
       "isNew": false,
       "rankChange": 1,
       "streak": 171
@@ -373,7 +373,7 @@
       "dollarVolume": 7516963302,
       "marketCap": 3209270201316,
       "sector": "其他電子業",
-      "theme": "鴻海集團",
+      "theme": "代工服務",
       "isNew": false,
       "rankChange": -1,
       "streak": 60
@@ -387,7 +387,7 @@
       "dollarVolume": 7502335998,
       "marketCap": 506020850604,
       "sector": "金融保險",
-      "theme": "金融",
+      "theme": "金融保險",
       "isNew": false,
       "rankChange": 14,
       "streak": 2
@@ -485,7 +485,7 @@
       "dollarVolume": 6023349173,
       "marketCap": 657860326806.7001,
       "sector": "金融保險",
-      "theme": "金融",
+      "theme": "金融保險",
       "isNew": false,
       "rankChange": 12,
       "streak": 2
@@ -513,7 +513,7 @@
       "dollarVolume": 5561631046,
       "marketCap": 20576526240,
       "sector": "其他電子業",
-      "theme": "機器人與自動化",
+      "theme": "機器人",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -527,7 +527,7 @@
       "dollarVolume": 5479680670,
       "marketCap": 130610045835,
       "sector": "電機機械",
-      "theme": "綠能與散熱",
+      "theme": "散熱",
       "isNew": false,
       "rankChange": -1,
       "streak": 2
@@ -541,7 +541,7 @@
       "dollarVolume": 5389130960,
       "marketCap": 37258374728,
       "sector": "電機機械",
-      "theme": "機器人與自動化",
+      "theme": "機器人與傳動元件",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -555,7 +555,7 @@
       "dollarVolume": 5216995645,
       "marketCap": 494213396405,
       "sector": "半導體業",
-      "theme": "IP矽智財",
+      "theme": "高速傳輸晶片",
       "isNew": false,
       "rankChange": -7,
       "streak": 15
@@ -569,7 +569,7 @@
       "dollarVolume": 5186586313,
       "marketCap": 157035283200,
       "sector": "玻璃陶瓷",
-      "theme": "傳統建材",
+      "theme": "玻璃陶瓷",
       "isNew": false,
       "rankChange": -24,
       "streak": 2
@@ -597,7 +597,7 @@
       "dollarVolume": 4903883266,
       "marketCap": 300496709525,
       "sector": "半導體業",
-      "theme": "矽晶圓",
+      "theme": "半導體矽晶圓",
       "isNew": false,
       "rankChange": 6,
       "streak": 3
@@ -653,7 +653,7 @@
       "dollarVolume": 4101133485,
       "marketCap": 117104090000,
       "sector": "電機機械",
-      "theme": "機器人與自動化",
+      "theme": "自動化設備",
       "isNew": false,
       "rankChange": -3,
       "streak": 2
@@ -667,7 +667,7 @@
       "dollarVolume": 3968450260,
       "marketCap": 110200200000,
       "sector": "通信網路業",
-      "theme": "網通與低軌衛星",
+      "theme": "低軌衛星",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -681,7 +681,7 @@
       "dollarVolume": 3900247437,
       "marketCap": 24533933410.199997,
       "sector": "建材營造",
-      "theme": "建材營造",
+      "theme": "營建資產",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -702,13 +702,13 @@
     }
   ],
   "asOf": "2026-12-21T13:30:00+08:00",
-  "generatedAt": "2026-12-21T10:06:37.039Z",
+  "generatedAt": "2026-12-21T10:34:02.602Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "IP矽智財",
-      "reason": "受惠於AI晶片設計需求暢旺，矽智財與高價IC設計族群受到資金強烈追捧。",
+      "reason": "受惠於AI晶片設計需求暢旺與高殖利率題材，矽智財族群集體獲資金點火大漲。",
       "symbols": [
         "3661",
         "3443",
@@ -718,29 +718,18 @@
       "avgChange": 4.311068892896858
     },
     {
-      "theme": "機器人與自動化",
-      "reason": "搭上全球工業自動化與人形機器人題材，相關概念股強勢攻高。",
+      "theme": "機器人與傳動元件",
+      "reason": "受全球智慧製造與人形機器人題材持續發酵，相關機械及傳動元件廠獲買盤積極拉抬。",
       "symbols": [
         "2049",
-        "2359",
         "4576"
       ],
-      "count": 3,
-      "avgChange": 7.116060025542784
-    },
-    {
-      "theme": "AI伺服器",
-      "reason": "全球CSP大廠持續擴大資本支出佈署AI基礎建設，帶動伺服器供應鏈營運展望樂觀。",
-      "symbols": [
-        "6669",
-        "2382"
-      ],
       "count": 2,
-      "avgChange": 3.1444617437722417
+      "avgChange": 8.949952107279692
     },
     {
       "theme": "記憶體",
-      "reason": "記憶體報價反彈及庫存去化告一段落，市場看好產業景氣回溫。",
+      "reason": "記憶體報價止跌回升且庫存去化告段落，族群迎來強勁的轉機與補庫存買盤。",
       "symbols": [
         "2408",
         "2344",
@@ -751,18 +740,29 @@
       "avgChange": 2.7202857780493637
     },
     {
-      "theme": "權值與先進製程",
-      "reason": "權值股領軍上攻，台積電及先進封裝供應鏈扮演大盤撐盤要角。",
+      "theme": "IC設計",
+      "reason": "終端需求回溫加上AI邊緣運算晶片題材帶動，主流IC設計廠漲勢強勁。",
       "symbols": [
-        "2330",
-        "3711"
+        "2454",
+        "2379"
       ],
       "count": 2,
-      "avgChange": 3.738313576381123
+      "avgChange": 7.733483810038834
+    },
+    {
+      "theme": "AI伺服器",
+      "reason": "全球CSP大廠持續擴大AI資本支出，雲端伺服器供應鏈營運展望樂觀。",
+      "symbols": [
+        "2308",
+        "6669",
+        "2382"
+      ],
+      "count": 3,
+      "avgChange": 4.0010697339434
     },
     {
       "theme": "ABF載板",
-      "reason": "高階AI晶片帶動載板需求，市佔率與產值預期同步提升。",
+      "reason": "高階AI晶片推升載板需求，ABF載板族群營運谷底已過並吸引法人卡位。",
       "symbols": [
         "3037",
         "3189"
@@ -782,14 +782,14 @@
     {
       "symbol": "2359",
       "name": "所羅門",
-      "theme": "機器人與自動化",
+      "theme": "機器人",
       "changePercent": 3.4482758620689653,
       "reason": ""
     },
     {
       "symbol": "4576",
       "name": "大銀微系統",
-      "theme": "機器人與自動化",
+      "theme": "機器人與傳動元件",
       "changePercent": 7.986111111111111,
       "reason": ""
     },
@@ -810,14 +810,14 @@
     {
       "symbol": "3491",
       "name": "昇達科",
-      "theme": "網通與低軌衛星",
+      "theme": "低軌衛星",
       "changePercent": -2.4390243902439024,
       "reason": ""
     },
     {
       "symbol": "2535",
       "name": "達欣工",
-      "theme": "建材營造",
+      "theme": "營建資產",
       "changePercent": 5.2264808362369335,
       "reason": ""
     }
