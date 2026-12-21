@@ -9,7 +9,7 @@
       "dollarVolume": 115684916275,
       "marketCap": 55106275561250,
       "sector": "半導體業",
-      "theme": "權值與先進製程",
+      "theme": "權值半導體",
       "isNew": false,
       "rankChange": 0,
       "streak": 189
@@ -37,7 +37,7 @@
       "dollarVolume": 39142136285,
       "marketCap": 248429065024,
       "sector": "半導體業",
-      "theme": "PA與網通晶片",
+      "theme": "IC設計",
       "isNew": false,
       "rankChange": 11,
       "streak": 18
@@ -65,7 +65,7 @@
       "dollarVolume": 25314051360,
       "marketCap": 1562371853033,
       "sector": "塑膠工業",
-      "theme": "塑膠化工",
+      "theme": "塑化",
       "isNew": false,
       "rankChange": 5,
       "streak": 95
@@ -163,7 +163,7 @@
       "dollarVolume": 18200081830,
       "marketCap": 1354453810920,
       "sector": "電子零組件業",
-      "theme": "銅箔基板",
+      "theme": "PCB",
       "isNew": false,
       "rankChange": -5,
       "streak": 18
@@ -191,7 +191,7 @@
       "dollarVolume": 16921443241,
       "marketCap": 2360734941818,
       "sector": "半導體業",
-      "theme": "先進封測",
+      "theme": "CoWoS先進封裝",
       "isNew": false,
       "rankChange": 6,
       "streak": 49
@@ -233,7 +233,7 @@
       "dollarVolume": 13959942586,
       "marketCap": 157326089280,
       "sector": "玻璃陶瓷",
-      "theme": "傳統產業",
+      "theme": "玻璃陶瓷",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -331,7 +331,7 @@
       "dollarVolume": 11829311425,
       "marketCap": 798579302150,
       "sector": "電子零組件業",
-      "theme": "散熱與機殼",
+      "theme": "散熱與電源",
       "isNew": false,
       "rankChange": -7,
       "streak": 7
@@ -345,7 +345,7 @@
       "dollarVolume": 11767970915,
       "marketCap": 219543876378,
       "sector": "半導體業",
-      "theme": "先進封測",
+      "theme": "CoWoS先進封裝",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -371,9 +371,9 @@
       "price": 86,
       "changePercent": -0.11614401858304299,
       "dollarVolume": 11098762473,
-      "marketCap": 1080978761280,
+      "marketCap": 1083308673280,
       "sector": "半導體業",
-      "theme": "成熟製程晶圓代工",
+      "theme": "權值半導體",
       "isNew": false,
       "rankChange": -2,
       "streak": 170
@@ -387,7 +387,7 @@
       "dollarVolume": 10604921610,
       "marketCap": 988168910535,
       "sector": "電腦及週邊設備業",
-      "theme": "散熱與機殼",
+      "theme": "散熱與電源",
       "isNew": false,
       "rankChange": -7,
       "streak": 18
@@ -429,7 +429,7 @@
       "dollarVolume": 9020425209,
       "marketCap": 367303243063.7,
       "sector": "塑膠工業",
-      "theme": "塑膠化工",
+      "theme": "塑化",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -457,7 +457,7 @@
       "dollarVolume": 8694962350,
       "marketCap": 517291935320,
       "sector": "半導體業",
-      "theme": "高速傳輸晶片",
+      "theme": "IP矽智財",
       "isNew": false,
       "rankChange": 4,
       "streak": 14
@@ -485,7 +485,7 @@
       "dollarVolume": 8507496058,
       "marketCap": 45508484371,
       "sector": "其他電子業",
-      "theme": "機器人與自動化",
+      "theme": "機器人",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -497,7 +497,7 @@
       "price": 776,
       "changePercent": 9.91501416430595,
       "dollarVolume": 8140313217,
-      "marketCap": 674379702208,
+      "marketCap": 676735643640,
       "sector": "電腦及週邊設備業",
       "theme": "工業電腦",
       "isNew": false,
@@ -513,7 +513,7 @@
       "dollarVolume": 8028536315,
       "marketCap": 127333091280,
       "sector": "電機機械",
-      "theme": "散熱與重電",
+      "theme": "重電與散熱",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -527,7 +527,7 @@
       "dollarVolume": 7441922962,
       "marketCap": 123119699520,
       "sector": "電機機械",
-      "theme": "機器人與自動化",
+      "theme": "機器人",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -555,7 +555,7 @@
       "dollarVolume": 7150941536,
       "marketCap": 61462746200,
       "sector": "電子零組件業",
-      "theme": "玻纖布",
+      "theme": "PCB",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -611,7 +611,7 @@
       "dollarVolume": 6294180810,
       "marketCap": 117104090000,
       "sector": "電機機械",
-      "theme": "機器人與自動化",
+      "theme": "機器人",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -667,7 +667,7 @@
       "dollarVolume": 5985850485,
       "marketCap": 366940002205,
       "sector": "半導體業",
-      "theme": "測試介面",
+      "theme": "CoWoS先進封裝",
       "isNew": false,
       "rankChange": -17,
       "streak": 5
@@ -681,7 +681,7 @@
       "dollarVolume": 5713557831,
       "marketCap": 279372160525,
       "sector": "半導體業",
-      "theme": "矽晶圓",
+      "theme": "半導體材料",
       "isNew": false,
       "rankChange": -7,
       "streak": 2
@@ -702,13 +702,13 @@
     }
   ],
   "asOf": "2026-12-18T13:30:00+08:00",
-  "generatedAt": "2026-12-18T15:54:47.816Z",
+  "generatedAt": "2026-12-21T07:33:26.275Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "AI伺服器",
-      "reason": "受惠於全球雲端大廠持續擴大資本支出佈署AI基礎設施，帶動伺服器代工廠營運強勁成長。",
+      "reason": "受惠於全球雲端大廠持續擴大AI基礎設施資本支出，相關硬體組裝代工廠營運展望強勁，吸引買盤積極進駐。",
       "symbols": [
         "6669",
         "2382",
@@ -719,8 +719,8 @@
       "avgChange": 3.0630953847568816
     },
     {
-      "theme": "機器人與自動化",
-      "reason": "全球工業自動化需求回溫及人形機器人題材發酵，激勵相關概念股強勢攻高。",
+      "theme": "機器人",
+      "reason": "受全球工業自動化與人形機器人長線發展趨勢帶動，相關概念股備受市場資金矚目並強勢表態。",
       "symbols": [
         "2464",
         "2049",
@@ -730,8 +730,19 @@
       "avgChange": 8.714467152870403
     },
     {
-      "theme": "權值與先進製程",
-      "reason": "龍頭大廠法說會釋出正向展望，維持在先進製程與AI晶片代工的絕對領先優勢。",
+      "theme": "IC設計",
+      "reason": "受惠於終端消費性電子庫存去化告一段落及新一代晶片規格升級，帶動整體族群交投增溫。",
+      "symbols": [
+        "2454",
+        "3105",
+        "2379"
+      ],
+      "count": 3,
+      "avgChange": 1.3691032442050854
+    },
+    {
+      "theme": "權值半導體",
+      "reason": "龍頭企業法說會釋出正向展望，先進製程需求熱絡，帶動整體權值股獲得資金點火支撐大盤。",
       "symbols": [
         "2330"
       ],
@@ -740,7 +751,7 @@
     },
     {
       "theme": "散熱與電源",
-      "reason": "AI晶片功耗大幅提升，推升水冷散熱與高效電源管理需求成為市場資金追逐焦點。",
+      "reason": "AI晶片功耗大幅提升，市場對於高階液冷散熱及電源供應解決方案的需求急遽增長。",
       "symbols": [
         "2308"
       ],
@@ -748,18 +759,8 @@
       "avgChange": 1.4492753623188406
     },
     {
-      "theme": "IC設計",
-      "reason": "受惠於行動處理器及網通晶片出貨暢旺，帶動營收與獲利表現具想像空間。",
-      "symbols": [
-        "2454",
-        "2379"
-      ],
-      "count": 2,
-      "avgChange": 1.9681847808375428
-    },
-    {
       "theme": "數位雲端",
-      "reason": "企業數位轉型與資安防護需求持續攀升，挹注雲端與資安服務商穩定成長動能。",
+      "reason": "企業數位轉型與資安需求穩健成長，相關軟體與雲端服務供應商營運具備防禦性及成長性。",
       "symbols": [
         "7765"
       ],
@@ -771,49 +772,49 @@
     {
       "symbol": "1802",
       "name": "台玻",
-      "theme": "傳統產業",
+      "theme": "玻璃陶瓷",
       "changePercent": -7.679180887372014,
       "reason": ""
     },
     {
       "symbol": "2449",
       "name": "京元電子",
-      "theme": "先進封測",
+      "theme": "CoWoS先進封裝",
       "changePercent": -0.5813953488372093,
       "reason": ""
     },
     {
       "symbol": "1301",
       "name": "台塑",
-      "theme": "塑膠化工",
+      "theme": "塑化",
       "changePercent": 0.17361111111111113,
       "reason": ""
     },
     {
       "symbol": "2464",
       "name": "盟立",
-      "theme": "機器人與自動化",
+      "theme": "機器人",
       "changePercent": 9.97229916897507,
       "reason": ""
     },
     {
       "symbol": "8996",
       "name": "高力",
-      "theme": "散熱與重電",
+      "theme": "重電與散熱",
       "changePercent": 9.236947791164658,
       "reason": ""
     },
     {
       "symbol": "2049",
       "name": "上銀",
-      "theme": "機器人與自動化",
+      "theme": "機器人",
       "changePercent": 8.580343213728549,
       "reason": ""
     },
     {
       "symbol": "1815",
       "name": "富喬",
-      "theme": "玻纖布",
+      "theme": "PCB",
       "changePercent": -6.103286384976526,
       "reason": ""
     },
@@ -827,7 +828,7 @@
     {
       "symbol": "7750",
       "name": "新代",
-      "theme": "機器人與自動化",
+      "theme": "機器人",
       "changePercent": 7.590759075907591,
       "reason": ""
     },
