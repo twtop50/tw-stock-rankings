@@ -9,7 +9,7 @@
       "dollarVolume": 62875317915,
       "marketCap": 56921541109150,
       "sector": "半導體業",
-      "theme": "權王與晶圓代工",
+      "theme": "權值晶圓代工",
       "isNew": false,
       "rankChange": 0,
       "streak": 190
@@ -37,7 +37,7 @@
       "dollarVolume": 19286702940,
       "marketCap": 245461482336,
       "sector": "半導體業",
-      "theme": "半導體測試",
+      "theme": "IC設計",
       "isNew": false,
       "rankChange": 0,
       "streak": 19
@@ -79,7 +79,7 @@
       "dollarVolume": 18196838794,
       "marketCap": 1594095139389,
       "sector": "塑膠工業",
-      "theme": "塑膠化學",
+      "theme": "塑膠化工",
       "isNew": false,
       "rankChange": -1,
       "streak": 96
@@ -107,7 +107,7 @@
       "dollarVolume": 15138896273,
       "marketCap": 44820698713,
       "sector": "其他電子業",
-      "theme": "自動化設備",
+      "theme": "機器人概念股",
       "isNew": false,
       "rankChange": 27,
       "streak": 2
@@ -149,7 +149,7 @@
       "dollarVolume": 13630931844,
       "marketCap": 136646603803,
       "sector": "通信網路業",
-      "theme": "網通設備",
+      "theme": "網通族群",
       "isNew": false,
       "rankChange": 4,
       "streak": 7
@@ -163,7 +163,7 @@
       "dollarVolume": 13331130283,
       "marketCap": 1088079084171.7999,
       "sector": "金融保險",
-      "theme": "金融",
+      "theme": "金融股",
       "isNew": false,
       "rankChange": -2,
       "streak": 5
@@ -191,7 +191,7 @@
       "dollarVolume": 10831869600,
       "marketCap": 1032456930480,
       "sector": "通信網路業",
-      "theme": "網通設備",
+      "theme": "網通族群",
       "isNew": false,
       "rankChange": 5,
       "streak": 19
@@ -261,7 +261,7 @@
       "dollarVolume": 9352641366,
       "marketCap": 135325531800,
       "sector": "電機機械",
-      "theme": "機器人",
+      "theme": "機器人概念股",
       "isNew": false,
       "rankChange": 19,
       "streak": 2
@@ -331,7 +331,7 @@
       "dollarVolume": 8106648375,
       "marketCap": 339505235685,
       "sector": "半導體業",
-      "theme": "半導體測試",
+      "theme": "CoWoS先進封裝",
       "isNew": false,
       "rankChange": 24,
       "streak": 6
@@ -359,7 +359,7 @@
       "dollarVolume": 7560353581,
       "marketCap": 1116059865728,
       "sector": "半導體業",
-      "theme": "晶圓代工",
+      "theme": "權值晶圓代工",
       "isNew": false,
       "rankChange": 1,
       "streak": 171
@@ -387,7 +387,7 @@
       "dollarVolume": 7502335998,
       "marketCap": 506020850604,
       "sector": "金融保險",
-      "theme": "金融",
+      "theme": "金融股",
       "isNew": false,
       "rankChange": 14,
       "streak": 2
@@ -485,7 +485,7 @@
       "dollarVolume": 6023349173,
       "marketCap": 657860326806.7001,
       "sector": "金融保險",
-      "theme": "金融",
+      "theme": "金融股",
       "isNew": false,
       "rankChange": 12,
       "streak": 2
@@ -513,7 +513,7 @@
       "dollarVolume": 5561631046,
       "marketCap": 20576526240,
       "sector": "其他電子業",
-      "theme": "機器人",
+      "theme": "機器人概念股",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -527,7 +527,7 @@
       "dollarVolume": 5479680670,
       "marketCap": 130610045835,
       "sector": "電機機械",
-      "theme": "散熱",
+      "theme": "重電/電力",
       "isNew": false,
       "rankChange": -1,
       "streak": 2
@@ -541,7 +541,7 @@
       "dollarVolume": 5389130960,
       "marketCap": 37258374728,
       "sector": "電機機械",
-      "theme": "機器人",
+      "theme": "機器人概念股",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -555,7 +555,7 @@
       "dollarVolume": 5216995645,
       "marketCap": 494213396405,
       "sector": "半導體業",
-      "theme": "AI伺服器",
+      "theme": "IP矽智財",
       "isNew": false,
       "rankChange": -7,
       "streak": 15
@@ -569,7 +569,7 @@
       "dollarVolume": 5186586313,
       "marketCap": 157035283200,
       "sector": "玻璃陶瓷",
-      "theme": "玻璃陶瓷",
+      "theme": "傳統產業",
       "isNew": false,
       "rankChange": -24,
       "streak": 2
@@ -597,7 +597,7 @@
       "dollarVolume": 4903883266,
       "marketCap": 300496709525,
       "sector": "半導體業",
-      "theme": "矽晶圓",
+      "theme": "CoWoS先進封裝",
       "isNew": false,
       "rankChange": 6,
       "streak": 3
@@ -653,7 +653,7 @@
       "dollarVolume": 4101133485,
       "marketCap": 117104090000,
       "sector": "電機機械",
-      "theme": "自動化設備",
+      "theme": "機器人概念股",
       "isNew": false,
       "rankChange": -3,
       "streak": 2
@@ -702,13 +702,13 @@
     }
   ],
   "asOf": "2026-12-21T13:30:00+08:00",
-  "generatedAt": "2026-12-21T19:17:50.687Z",
+  "generatedAt": "2026-12-22T07:03:28.241Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "AI伺服器",
-      "reason": "受惠於全球AI算力需求持續強勁，雲端服務商資本支出擴大，帶動相關供應鏈營運與股價表現。",
+      "reason": "受惠全球雲端服務商持續擴大資本支出佈建AI基礎設施，帶動相關供應鏈營運展望強勁。",
       "symbols": [
         "2308",
         "6669",
@@ -719,8 +719,18 @@
       "avgChange": 3.6187798285474373
     },
     {
+      "theme": "IC設計",
+      "reason": "受惠消費性電子需求復甦與高階晶片需求強勁，買盤積極敲進具備技術優勢的IC設計龍頭。",
+      "symbols": [
+        "2454",
+        "2379"
+      ],
+      "count": 2,
+      "avgChange": 7.733483810038834
+    },
+    {
       "theme": "IP矽智財",
-      "reason": "先進製程與客製化晶片(ASIC)需求爆發，帶動矽智財業者授權與權利金營收高度成長想像空間。",
+      "reason": "先進製程晶片設計複雜度提高，IP業者授權金與權利金收入預期大幅成長，激勵股價走強。",
       "symbols": [
         "3661",
         "3443",
@@ -730,8 +740,8 @@
       "avgChange": 4.311068892896858
     },
     {
-      "theme": "機器人",
-      "reason": "人形機器人與工業自動化產業趨勢確立，全球大廠積極布局智慧製造引發市場資金熱烈追捧。",
+      "theme": "機器人概念股",
+      "reason": "全球工業自動化與人形機器人題材持續發酵，相關概念股獲得短線資金高度青睞。",
       "symbols": [
         "2049",
         "2359",
@@ -742,7 +752,7 @@
     },
     {
       "theme": "記憶體",
-      "reason": "產業庫存去化告一段落，加上報價回升與HBM高頻寬記憶體需求帶動，營運谷底翻揚。",
+      "reason": "記憶體報價止跌回升且庫存去化告段落，市場看好產業景氣循環谷底翻揚。",
       "symbols": [
         "2408",
         "2344",
@@ -753,24 +763,14 @@
       "avgChange": 2.7202857780493637
     },
     {
-      "theme": "ABF載板",
-      "reason": "高階AI晶片與網通晶片對於大尺寸、多層數載板需求殷切，產業重回成長軌道。",
+      "theme": "CoWoS先進封裝",
+      "reason": "AI晶片供不應求，台積電擴大先進封裝產能，帶動周邊設備與封測供應鏈熱度不減。",
       "symbols": [
-        "3037",
-        "3189"
+        "3711",
+        "6488"
       ],
       "count": 2,
-      "avgChange": 3.854890972198199
-    },
-    {
-      "theme": "IC設計",
-      "reason": "終端消費性電子需求回溫，新一代處理器與晶片發表帶動市場對業績復甦的樂觀預期。",
-      "symbols": [
-        "2454",
-        "2379"
-      ],
-      "count": 2,
-      "avgChange": 7.733483810038834
+      "avgChange": 5.871973089335643
     }
   ],
   "newEntrants": [
@@ -784,14 +784,14 @@
     {
       "symbol": "2359",
       "name": "所羅門",
-      "theme": "機器人",
+      "theme": "機器人概念股",
       "changePercent": 3.4482758620689653,
       "reason": ""
     },
     {
       "symbol": "4576",
       "name": "大銀微系統",
-      "theme": "機器人",
+      "theme": "機器人概念股",
       "changePercent": 7.986111111111111,
       "reason": ""
     },
