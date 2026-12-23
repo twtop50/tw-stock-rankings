@@ -37,7 +37,7 @@
       "dollarVolume": 22286377817,
       "marketCap": 219601118912,
       "sector": "半導體業",
-      "theme": "砷化鎵代工",
+      "theme": "砷化鎵",
       "isNew": false,
       "rankChange": -1,
       "streak": 21
@@ -51,7 +51,7 @@
       "dollarVolume": 19662670866,
       "marketCap": 139113148998,
       "sector": "通信網路業",
-      "theme": "網通設備",
+      "theme": "網通",
       "isNew": false,
       "rankChange": 1,
       "streak": 9
@@ -79,7 +79,7 @@
       "dollarVolume": 16209346556,
       "marketCap": 1455305761581.5,
       "sector": "塑膠工業",
-      "theme": "塑膠化工",
+      "theme": "塑化",
       "isNew": false,
       "rankChange": 4,
       "streak": 98
@@ -177,7 +177,7 @@
       "dollarVolume": 11825304451,
       "marketCap": 2571567895710,
       "sector": "電子零組件業",
-      "theme": "電子零組件",
+      "theme": "散熱與電源",
       "isNew": false,
       "rankChange": 5,
       "streak": 192
@@ -205,7 +205,7 @@
       "dollarVolume": 10867052250,
       "marketCap": 838871256015,
       "sector": "通信網路業",
-      "theme": "網通設備",
+      "theme": "網通",
       "isNew": false,
       "rankChange": 0,
       "streak": 21
@@ -233,7 +233,7 @@
       "dollarVolume": 10100670477,
       "marketCap": 27459675000,
       "sector": "數位雲端",
-      "theme": "資安服務",
+      "theme": "資安",
       "isNew": false,
       "rankChange": 7,
       "streak": 2
@@ -261,7 +261,7 @@
       "dollarVolume": 9934321826,
       "marketCap": 31042939284,
       "sector": "通信網路業",
-      "theme": "網通設備",
+      "theme": "網通",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -289,7 +289,7 @@
       "dollarVolume": 8149612249,
       "marketCap": 2228336309149.5,
       "sector": "半導體業",
-      "theme": "半導體封測",
+      "theme": "先進封裝",
       "isNew": false,
       "rankChange": 11,
       "streak": 52
@@ -303,7 +303,7 @@
       "dollarVolume": 7458410825,
       "marketCap": 134087258960,
       "sector": "電機機械",
-      "theme": "機器人",
+      "theme": "機器人與機械",
       "isNew": false,
       "rankChange": -8,
       "streak": 4
@@ -345,7 +345,7 @@
       "dollarVolume": 6730172245,
       "marketCap": 105034565625,
       "sector": "通信網路業",
-      "theme": "低軌衛星",
+      "theme": "網通",
       "isNew": false,
       "rankChange": 5,
       "streak": 3
@@ -359,7 +359,7 @@
       "dollarVolume": 6415653703,
       "marketCap": 3089626356091.5,
       "sector": "其他電子業",
-      "theme": "AI伺服器",
+      "theme": "代工大廠",
       "isNew": false,
       "rankChange": 11,
       "streak": 62
@@ -429,7 +429,7 @@
       "dollarVolume": 6089282434,
       "marketCap": 1034181884607.9999,
       "sector": "半導體業",
-      "theme": "權值半導體",
+      "theme": "晶圓代工",
       "isNew": false,
       "rankChange": -8,
       "streak": 173
@@ -527,7 +527,7 @@
       "dollarVolume": 5103842802,
       "marketCap": 22724286965,
       "sector": "通信網路業",
-      "theme": "網通設備",
+      "theme": "網通",
       "isNew": false,
       "rankChange": 0,
       "streak": 2
@@ -555,7 +555,7 @@
       "dollarVolume": 5060296225,
       "marketCap": 45833698768,
       "sector": "通信網路業",
-      "theme": "網通設備",
+      "theme": "網通",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -583,7 +583,7 @@
       "dollarVolume": 4785806122,
       "marketCap": 11879889120,
       "sector": "數位雲端",
-      "theme": "資安服務",
+      "theme": "資安",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -611,7 +611,7 @@
       "dollarVolume": 4754437719,
       "marketCap": 49831087559.5,
       "sector": "通信網路業",
-      "theme": "網通設備",
+      "theme": "網通",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -653,7 +653,7 @@
       "dollarVolume": 4451909731,
       "marketCap": 40350091936,
       "sector": "其他電子業",
-      "theme": "自動化設備",
+      "theme": "機器人與機械",
       "isNew": false,
       "rankChange": -21,
       "streak": 4
@@ -667,7 +667,7 @@
       "dollarVolume": 4397540890,
       "marketCap": 137013810380,
       "sector": "通信網路業",
-      "theme": "矽光子CPO",
+      "theme": "網通",
       "isNew": false,
       "rankChange": -17,
       "streak": 8
@@ -702,23 +702,13 @@
     }
   ],
   "asOf": "2026-12-23T13:30:00+08:00",
-  "generatedAt": "2026-12-23T15:57:36.162Z",
+  "generatedAt": "2026-12-23T16:17:06.987Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
-      "theme": "資安服務",
-      "reason": "受惠於數位轉型與資安法規趨勢，資安防護需求持續攀升吸引資金進駐。",
-      "symbols": [
-        "7765",
-        "6690"
-      ],
-      "count": 2,
-      "avgChange": 7.76742671009772
-    },
-    {
-      "theme": "網通設備",
-      "reason": "全球網通基礎建設升級與企業數位轉型需求推動相關個股表現分化但仍有強勢亮點。",
+      "theme": "網通",
+      "reason": "受惠於全球基礎建設升級與網通設備換機潮，部分個股在盤勢震盪中逆勢獲得買盤青睞。",
       "symbols": [
         "6285",
         "5388",
@@ -729,7 +719,7 @@
     },
     {
       "theme": "金融",
-      "reason": "金融股具備高殖民防禦特性及獲利穩健優勢，在盤勢波動時獲資金避險青睞。",
+      "reason": "金融類股具備高殖利率與防禦性特質，在市場震盪之際發揮資金避風港功能。",
       "symbols": [
         "2891",
         "2880",
@@ -739,8 +729,18 @@
       "avgChange": 1.0780461394811864
     },
     {
+      "theme": "資安",
+      "reason": "數位轉型與資安防護需求持續增長，相關個股業績成長題材受到市場關注。",
+      "symbols": [
+        "7765",
+        "6690"
+      ],
+      "count": 2,
+      "avgChange": 7.76742671009772
+    },
+    {
       "theme": "AI伺服器",
-      "reason": "受惠於全球AI算力軍備競賽與雲端大廠資本支出持續擴增。",
+      "reason": "AI長線需求確立，代工與硬體廠營運看俏，吸引法人資金逢低佈局。",
       "symbols": [
         "2382"
       ],
@@ -748,8 +748,17 @@
       "avgChange": 1.0471204188481675
     },
     {
+      "theme": "生技新藥",
+      "reason": "新藥研發成果與國際藥證進展受到市場期待，獨立於電子股走勢外發動。",
+      "symbols": [
+        "6446"
+      ],
+      "count": 1,
+      "avgChange": 9.056603773584905
+    },
+    {
       "theme": "IC設計",
-      "reason": "伴隨終端庫存去化與新一代處理器規格升級，指標廠維持高度市場關注。",
+      "reason": "部分特定晶片設計廠短線跌深反彈，獲得零星短線資金點火回補。",
       "symbols": [
         "2379"
       ],
@@ -768,7 +777,7 @@
     {
       "symbol": "5388",
       "name": "中磊",
-      "theme": "網通設備",
+      "theme": "網通",
       "changePercent": 9.44206008583691,
       "reason": ""
     },
@@ -789,7 +798,7 @@
     {
       "symbol": "3596",
       "name": "智易",
-      "theme": "網通設備",
+      "theme": "網通",
       "changePercent": 9.762532981530343,
       "reason": ""
     },
@@ -803,14 +812,14 @@
     {
       "symbol": "6690",
       "name": "安碁資訊",
-      "theme": "資安服務",
+      "theme": "資安",
       "changePercent": 5.6000000000000005,
       "reason": ""
     },
     {
       "symbol": "2455",
       "name": "全新",
-      "theme": "網通設備",
+      "theme": "網通",
       "changePercent": -9.966216216216216,
       "reason": ""
     }
