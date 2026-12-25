@@ -37,7 +37,7 @@
       "dollarVolume": 18285503725,
       "marketCap": 5641307533105,
       "sector": "半導體業",
-      "theme": "半導體",
+      "theme": "IC 設計",
       "isNew": false,
       "rankChange": -1,
       "streak": 193
@@ -65,7 +65,7 @@
       "dollarVolume": 17297167248,
       "marketCap": 1455305761581.5,
       "sector": "塑膠工業",
-      "theme": "傳統塑膠",
+      "theme": "塑膠化學",
       "isNew": false,
       "rankChange": 1,
       "streak": 99
@@ -107,7 +107,7 @@
       "dollarVolume": 12067482850,
       "marketCap": 137386567361.5,
       "sector": "通信網路業",
-      "theme": "低軌衛星",
+      "theme": "網通",
       "isNew": false,
       "rankChange": -4,
       "streak": 10
@@ -275,7 +275,7 @@
       "dollarVolume": 8593591205,
       "marketCap": 401275496450,
       "sector": "半導體業",
-      "theme": "半導體",
+      "theme": "IC 設計",
       "isNew": false,
       "rankChange": 26,
       "streak": 18
@@ -289,7 +289,7 @@
       "dollarVolume": 8156234467,
       "marketCap": 33325508349,
       "sector": "通信網路業",
-      "theme": "低軌衛星",
+      "theme": "網通",
       "isNew": false,
       "rankChange": -2,
       "streak": 2
@@ -359,7 +359,7 @@
       "dollarVolume": 7323571688,
       "marketCap": 917162761275,
       "sector": "電腦及週邊設備業",
-      "theme": "AI 伺服器",
+      "theme": "散熱",
       "isNew": false,
       "rankChange": 7,
       "streak": 22
@@ -373,7 +373,7 @@
       "dollarVolume": 7306314690,
       "marketCap": 892177456230,
       "sector": "通信網路業",
-      "theme": "低軌衛星",
+      "theme": "網通",
       "isNew": false,
       "rankChange": -12,
       "streak": 22
@@ -401,7 +401,7 @@
       "dollarVolume": 6100160739,
       "marketCap": 427875492030,
       "sector": "半導體業",
-      "theme": "半導體",
+      "theme": "IC 設計",
       "isNew": false,
       "rankChange": -11,
       "streak": 5
@@ -513,7 +513,7 @@
       "dollarVolume": 5050139060,
       "marketCap": 506189022390,
       "sector": "光電業",
-      "theme": "光電",
+      "theme": "光學鏡頭",
       "isNew": false,
       "rankChange": 2,
       "streak": 2
@@ -597,7 +597,7 @@
       "dollarVolume": 4437396698,
       "marketCap": 145403040000,
       "sector": "玻璃陶瓷",
-      "theme": "傳統玻璃",
+      "theme": "傳產",
       "isNew": false,
       "rankChange": 6,
       "streak": 5
@@ -681,7 +681,7 @@
       "dollarVolume": 3919663060,
       "marketCap": 113757136695,
       "sector": "電機機械",
-      "theme": "散熱",
+      "theme": "綠能儲能",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -702,38 +702,15 @@
     }
   ],
   "asOf": "2026-12-24T13:30:00+08:00",
-  "generatedAt": "2026-12-25T16:13:47.329Z",
+  "generatedAt": "2026-12-25T16:45:03.177Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
-      "theme": "AI 伺服器",
-      "reason": "受惠全球雲端服務商持續擴大資本支出佈局AI基礎設施，相關硬體供應鏈強勢吸金。",
-      "symbols": [
-        "6669",
-        "3017",
-        "2317",
-        "2382"
-      ],
-      "count": 4,
-      "avgChange": 5.773565672246006
-    },
-    {
-      "theme": "散熱",
-      "reason": "高階AI晶片功耗大增帶動水冷與散熱需求強勁，族群整體獲資金積極點火。",
-      "symbols": [
-        "2308",
-        "3653",
-        "8996",
-        "3324"
-      ],
-      "count": 4,
-      "avgChange": 6.5675078533681415
-    },
-    {
       "theme": "PCB",
-      "reason": "高階伺服器與交換器對多層板與高速材料需求暢旺，推動相關零組件廠營運與股價走高。",
+      "reason": "受惠於AI伺服器與高速傳輸需求強勁，高階印刷電路板供應鏈近期營收與資金動能表現亮眼。",
       "symbols": [
+        "3037",
         "2383",
         "2313",
         "6213",
@@ -742,22 +719,35 @@
         "3715",
         "4958"
       ],
-      "count": 7,
-      "avgChange": 3.7123380603244156
+      "count": 8,
+      "avgChange": 3.9296867802274726
     },
     {
-      "theme": "電子通路",
-      "reason": "受惠電子產業庫存去化完成及AI晶片代理商機，通路雙雄業績與股價同步強彈。",
+      "theme": "散熱",
+      "reason": "AI晶片發熱量大幅提升，液冷與高階散熱解決方案成為市場資金追逐的核心焦點。",
       "symbols": [
-        "3036",
-        "3702"
+        "2308",
+        "3017",
+        "3653",
+        "3324"
       ],
-      "count": 2,
-      "avgChange": 8.28095238095238
+      "count": 4,
+      "avgChange": 7.287662819469308
     },
     {
-      "theme": "低軌衛星",
-      "reason": "全球衛星網路基礎建設加速鋪建，網通及相關零組件供應商迎來實質訂單成長題材。",
+      "theme": "AI 伺服器",
+      "reason": "全球CSP大廠持續擴大AI基礎設施資本支出，推升伺服器代工與相關供應鏈的強勢表現。",
+      "symbols": [
+        "6669",
+        "2317",
+        "2382"
+      ],
+      "count": 3,
+      "avgChange": 4.388394891599874
+    },
+    {
+      "theme": "網通",
+      "reason": "網通基礎設施升級與企業級路由器需求回溫，帶動相關網通大廠股價獲得資金青睞。",
       "symbols": [
         "5388",
         "2345"
@@ -766,14 +756,24 @@
       "avgChange": 6.8537281133189065
     },
     {
-      "theme": "CoWoS 先進封裝",
-      "reason": "AI晶片產能供不應求，晶圓代工與封測龍頭持續擴充先進封裝產能激勵供應鏈買氣。",
+      "theme": "ABF 載板",
+      "reason": "高階運算晶片與AI處理器對載板的面積及層數要求增加，推動ABF載板族群強勢走高。",
       "symbols": [
-        "2330",
-        "3711"
+        "8046",
+        "3189"
       ],
       "count": 2,
-      "avgChange": 2.4898258755599123
+      "avgChange": 2.052344653808973
+    },
+    {
+      "theme": "金融",
+      "reason": "金控族群受惠於基本面穩健與高殖利率題材，吸引防禦型買盤與法人資金持續進駐。",
+      "symbols": [
+        "2891",
+        "2880"
+      ],
+      "count": 2,
+      "avgChange": 2.7794812043907524
     }
   ],
   "newEntrants": [
@@ -815,7 +815,7 @@
     {
       "symbol": "8996",
       "name": "高力",
-      "theme": "散熱",
+      "theme": "綠能儲能",
       "changePercent": 7.048458149779736,
       "reason": ""
     },
