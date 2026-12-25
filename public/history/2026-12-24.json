@@ -37,7 +37,7 @@
       "dollarVolume": 18285503725,
       "marketCap": 5641307533105,
       "sector": "半導體業",
-      "theme": "半導體",
+      "theme": "IC設計",
       "isNew": false,
       "rankChange": -1,
       "streak": 193
@@ -65,7 +65,7 @@
       "dollarVolume": 17297167248,
       "marketCap": 1455305761581.5,
       "sector": "塑膠工業",
-      "theme": "塑膠化學",
+      "theme": "塑膠化工",
       "isNew": false,
       "rankChange": 1,
       "streak": 99
@@ -107,7 +107,7 @@
       "dollarVolume": 12067482850,
       "marketCap": 137386567361.5,
       "sector": "通信網路業",
-      "theme": "通信網路",
+      "theme": "網通",
       "isNew": false,
       "rankChange": -4,
       "streak": 10
@@ -177,7 +177,7 @@
       "dollarVolume": 10142680715,
       "marketCap": 27988528000,
       "sector": "數位雲端",
-      "theme": "資安服務",
+      "theme": "資訊服務",
       "isNew": false,
       "rankChange": 4,
       "streak": 3
@@ -273,9 +273,9 @@
       "price": 9650,
       "changePercent": -9.133709981167607,
       "dollarVolume": 8593591205,
-      "marketCap": 401275496450,
+      "marketCap": 364795910250,
       "sector": "半導體業",
-      "theme": "IP矽智財",
+      "theme": "IC設計",
       "isNew": false,
       "rankChange": 26,
       "streak": 18
@@ -289,7 +289,7 @@
       "dollarVolume": 8156234467,
       "marketCap": 33325508349,
       "sector": "通信網路業",
-      "theme": "通信網路",
+      "theme": "網通",
       "isNew": false,
       "rankChange": -2,
       "streak": 2
@@ -373,7 +373,7 @@
       "dollarVolume": 7306314690,
       "marketCap": 892177456230,
       "sector": "通信網路業",
-      "theme": "通信網路",
+      "theme": "網通",
       "isNew": false,
       "rankChange": -12,
       "streak": 22
@@ -385,7 +385,7 @@
       "price": 1285,
       "changePercent": -4.4609665427509295,
       "dollarVolume": 6695236610,
-      "marketCap": 130901670140,
+      "marketCap": 118884700945,
       "sector": "通信網路業",
       "theme": "矽光子CPO",
       "isNew": false,
@@ -401,7 +401,7 @@
       "dollarVolume": 6100160739,
       "marketCap": 427875492030,
       "sector": "半導體業",
-      "theme": "半導體",
+      "theme": "IC設計",
       "isNew": false,
       "rankChange": -11,
       "streak": 5
@@ -413,7 +413,7 @@
       "price": 520,
       "changePercent": 2.161100196463654,
       "dollarVolume": 5963925911,
-      "marketCap": 155719248360,
+      "marketCap": 150162811240,
       "sector": "電子零組件業",
       "theme": "PCB",
       "isNew": true,
@@ -555,7 +555,7 @@
       "dollarVolume": 4790031152,
       "marketCap": 1036701207104,
       "sector": "半導體業",
-      "theme": "權王與晶圓代工",
+      "theme": "晶圓代工",
       "isNew": false,
       "rankChange": -9,
       "streak": 174
@@ -581,7 +581,7 @@
       "price": 86.9,
       "changePercent": -1.9187358916478554,
       "dollarVolume": 4769247800,
-      "marketCap": 53411126447.8,
+      "marketCap": 50878167420.3,
       "sector": "電子零組件業",
       "theme": "PCB",
       "isNew": true,
@@ -637,7 +637,7 @@
       "price": 338,
       "changePercent": 0,
       "dollarVolume": 4070713720,
-      "marketCap": 120484635284,
+      "marketCap": 110101488224,
       "sector": "半導體業",
       "theme": "記憶體",
       "isNew": false,
@@ -667,7 +667,7 @@
       "dollarVolume": 3934446725,
       "marketCap": 289534768095,
       "sector": "半導體業",
-      "theme": "半導體",
+      "theme": "CoWoS先進封裝",
       "isNew": false,
       "rankChange": 2,
       "streak": 9
@@ -681,7 +681,7 @@
       "dollarVolume": 3919663060,
       "marketCap": 113757136695,
       "sector": "電機機械",
-      "theme": "散熱與電源",
+      "theme": "綠能儲能",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -693,7 +693,7 @@
       "price": 795,
       "changePercent": 4.743083003952568,
       "dollarVolume": 3891086060,
-      "marketCap": 74460815385,
+      "marketCap": 73996085415,
       "sector": "其他電子業",
       "theme": "散熱與電源",
       "isNew": true,
@@ -702,26 +702,25 @@
     }
   ],
   "asOf": "2026-12-24T13:30:00+08:00",
-  "generatedAt": "2026-12-25T07:03:18.729Z",
+  "generatedAt": "2026-12-25T07:33:51.371Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "散熱與電源",
-      "reason": "受惠於AI伺服器高功耗需求帶動，水冷散熱與電源管理模組廠強勢吸金大漲。",
+      "reason": "受惠於AI伺服器高功耗帶動水冷與散熱需求強勁，相關概念股強勢攻高。",
       "symbols": [
         "2308",
         "3017",
         "3653",
-        "8996",
         "3324"
       ],
-      "count": 5,
-      "avgChange": 7.239821885531393
+      "count": 4,
+      "avgChange": 7.287662819469308
     },
     {
       "theme": "PCB",
-      "reason": "高階伺服器與網通板拉貨動能強勁，多檔印刷電路板供應鏈股價同步走高。",
+      "reason": "高階伺服器與載板需求升溫，帶動相關印刷電路板供應鏈獲資金點火大漲。",
       "symbols": [
         "2383",
         "2313",
@@ -736,7 +735,7 @@
     },
     {
       "theme": "AI伺服器",
-      "reason": "全球CSP大廠持續擴大資本支出佈建AI基礎設施，代工與伺服器指標廠表現強勢。",
+      "reason": "全球AI基礎建設持續擴張，代工大廠與指標股營運展望樂觀吸引買盤進駐。",
       "symbols": [
         "6669",
         "2317",
@@ -747,7 +746,7 @@
     },
     {
       "theme": "電子通路",
-      "reason": "受惠於電子零組件庫存去化完成及AI應用擴散，通路商營運回溫引發買盤追捧。",
+      "reason": "大廠受惠於科技產業庫存調整完成與營收回溫，股價帶量強勢表態。",
       "symbols": [
         "3036",
         "3702"
@@ -756,8 +755,18 @@
       "avgChange": 8.28095238095238
     },
     {
+      "theme": "網通",
+      "reason": "網通基礎建設升級與企業級路由器需求回溫，帶動族群指標股走高。",
+      "symbols": [
+        "5388",
+        "2345"
+      ],
+      "count": 2,
+      "avgChange": 6.8537281133189065
+    },
+    {
       "theme": "ABF載板",
-      "reason": "高階AI晶片帶動ABF載板需求復甦，載板三雄與相關個股獲得資金青睞。",
+      "reason": "載板三雄受惠於高階運算晶片需求回升，推動股價同步向上擴大漲幅。",
       "symbols": [
         "3037",
         "8046",
@@ -765,16 +774,6 @@
       ],
       "count": 3,
       "avgChange": 3.1852723757222727
-    },
-    {
-      "theme": "通信網路",
-      "reason": "網通基礎建設升級與企業級路由器需求回溫，帶動網通族群部分個股強彈。",
-      "symbols": [
-        "5388",
-        "2345"
-      ],
-      "count": 2,
-      "avgChange": 6.8537281133189065
     }
   ],
   "newEntrants": [
@@ -816,7 +815,7 @@
     {
       "symbol": "8996",
       "name": "高力",
-      "theme": "散熱與電源",
+      "theme": "綠能儲能",
       "changePercent": 7.048458149779736,
       "reason": ""
     },
