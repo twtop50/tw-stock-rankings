@@ -23,7 +23,7 @@
       "dollarVolume": 20527933847,
       "marketCap": 227655986208,
       "sector": "半導體業",
-      "theme": "網通與光通訊",
+      "theme": "CoWoS 先進封裝",
       "isNew": false,
       "rankChange": 1,
       "streak": 22
@@ -107,7 +107,7 @@
       "dollarVolume": 12067482850,
       "marketCap": 137386567361.5,
       "sector": "通信網路業",
-      "theme": "網通與光通訊",
+      "theme": "網通",
       "isNew": false,
       "rankChange": -4,
       "streak": 10
@@ -275,7 +275,7 @@
       "dollarVolume": 8593591205,
       "marketCap": 401275496450,
       "sector": "半導體業",
-      "theme": "IC 設計",
+      "theme": "IP 矽智財",
       "isNew": false,
       "rankChange": 26,
       "streak": 18
@@ -289,7 +289,7 @@
       "dollarVolume": 8156234467,
       "marketCap": 33325508349,
       "sector": "通信網路業",
-      "theme": "網通與光通訊",
+      "theme": "網通",
       "isNew": false,
       "rankChange": -2,
       "streak": 2
@@ -359,7 +359,7 @@
       "dollarVolume": 7323571688,
       "marketCap": 917162761275,
       "sector": "電腦及週邊設備業",
-      "theme": "AI 伺服器",
+      "theme": "散熱",
       "isNew": false,
       "rankChange": 7,
       "streak": 22
@@ -373,7 +373,7 @@
       "dollarVolume": 7306314690,
       "marketCap": 892177456230,
       "sector": "通信網路業",
-      "theme": "網通與光通訊",
+      "theme": "網通",
       "isNew": false,
       "rankChange": -12,
       "streak": 22
@@ -583,7 +583,7 @@
       "dollarVolume": 4769247800,
       "marketCap": 53411126447.8,
       "sector": "電子零組件業",
-      "theme": "玻纖布",
+      "theme": "PCB",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -667,7 +667,7 @@
       "dollarVolume": 3934446725,
       "marketCap": 289534768095,
       "sector": "半導體業",
-      "theme": "半導體設備",
+      "theme": "CoWoS 先進封裝",
       "isNew": false,
       "rankChange": 2,
       "streak": 9
@@ -681,7 +681,7 @@
       "dollarVolume": 3919663060,
       "marketCap": 113757136695,
       "sector": "電機機械",
-      "theme": "重電/電力",
+      "theme": "綠能儲能",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -702,38 +702,28 @@
     }
   ],
   "asOf": "2026-12-24T13:30:00+08:00",
-  "generatedAt": "2026-12-25T10:03:29.336Z",
+  "generatedAt": "2026-12-25T10:34:24.262Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
-      "theme": "AI 伺服器",
-      "reason": "受惠於全球雲端巨頭持續擴大 AI 資料中心資本支出，帶動伺服器代工與零組件需求強勁。",
-      "symbols": [
-        "6669",
-        "3017",
-        "2317",
-        "2382"
-      ],
-      "count": 4,
-      "avgChange": 5.773565672246006
-    },
-    {
       "theme": "散熱",
-      "reason": "高功耗 AI 晶片推升水冷與高階散熱規格升級需求，市場資金積極卡位散熱供應鏈。",
+      "reason": "受惠於 AI 伺服器高功耗帶動水冷與散熱需求強勁，相關供應鏈股價強勢噴發。",
       "symbols": [
         "2308",
+        "3017",
         "3653",
         "3324"
       ],
-      "count": 3,
-      "avgChange": 6.407191087897608
+      "count": 4,
+      "avgChange": 7.287662819469308
     },
     {
       "theme": "PCB",
-      "reason": "AI 伺服器與高速交換器帶動高層數板及 HDI 需求大增，激勵相關載板與印刷電路板族群走揚。",
+      "reason": "高階伺服器與交換機用板需求暢旺，帶動印刷電路板族群整體買盤積極。",
       "symbols": [
         "2383",
+        "3037",
         "2313",
         "6213",
         "6274",
@@ -741,12 +731,23 @@
         "3715",
         "4958"
       ],
-      "count": 7,
-      "avgChange": 3.7123380603244156
+      "count": 8,
+      "avgChange": 3.9296867802274726
+    },
+    {
+      "theme": "AI 伺服器",
+      "reason": "全球雲端服務商持續擴大資本支出採購 AI 算力設備，龍頭代工廠營運前景看好。",
+      "symbols": [
+        "6669",
+        "2317",
+        "2382"
+      ],
+      "count": 3,
+      "avgChange": 4.388394891599874
     },
     {
       "theme": "電子通路",
-      "reason": "受惠於電子產業庫存調整告一段落與 AI 相關晶片代理出貨暢旺，推升通路商營運展望。",
+      "reason": "受惠於電子產業庫存調整完成與營收回溫，通路大廠獲得資金青睞大漲。",
       "symbols": [
         "3036",
         "3702"
@@ -755,25 +756,25 @@
       "avgChange": 8.28095238095238
     },
     {
-      "theme": "網通與光通訊",
-      "reason": "資料中心網路架構升級至 400G/800G，帶動網通設備與高速傳輸需求增溫。",
-      "symbols": [
-        "3105",
-        "5388",
-        "2345"
-      ],
-      "count": 3,
-      "avgChange": 5.79180329819716
-    },
-    {
       "theme": "CoWoS 先進封裝",
-      "reason": "AI 晶片需求持續爆發，晶圓代工龍頭與封測大廠積極擴產先進封裝產能。",
+      "reason": "台積電擴產效應外溢，先進封裝與設備供應鏈營運成長動能強勁。",
       "symbols": [
         "2330",
+        "3105",
         "3711"
       ],
+      "count": 3,
+      "avgChange": 2.8825351396911643
+    },
+    {
+      "theme": "金融",
+      "reason": "基本面獲利穩健且具備高殖利率題材，吸引防禦型資金持續進駐。",
+      "symbols": [
+        "2891",
+        "2880"
+      ],
       "count": 2,
-      "avgChange": 2.4898258755599123
+      "avgChange": 2.7794812043907524
     }
   ],
   "newEntrants": [
@@ -794,7 +795,7 @@
     {
       "symbol": "1815",
       "name": "富喬",
-      "theme": "玻纖布",
+      "theme": "PCB",
       "changePercent": -1.9187358916478554,
       "reason": ""
     },
@@ -815,7 +816,7 @@
     {
       "symbol": "8996",
       "name": "高力",
-      "theme": "重電/電力",
+      "theme": "綠能儲能",
       "changePercent": 7.048458149779736,
       "reason": ""
     },
