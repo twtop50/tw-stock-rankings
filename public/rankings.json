@@ -9,7 +9,7 @@
       "dollarVolume": 40952143831,
       "marketCap": 54976613736400,
       "sector": "半導體業",
-      "theme": "晶圓代工",
+      "theme": "權王穩盤",
       "isNew": false,
       "rankChange": 0,
       "streak": 194
@@ -37,7 +37,7 @@
       "dollarVolume": 14824383744,
       "marketCap": 44247543998,
       "sector": "其他電子業",
-      "theme": "機器人",
+      "theme": "AI機器人",
       "isNew": false,
       "rankChange": 20,
       "streak": 6
@@ -51,7 +51,7 @@
       "dollarVolume": 13454935399,
       "marketCap": 222568701600,
       "sector": "半導體業",
-      "theme": "功率元件",
+      "theme": "網通高頻",
       "isNew": false,
       "rankChange": -2,
       "streak": 23
@@ -177,7 +177,7 @@
       "dollarVolume": 9210432955,
       "marketCap": 26157883000,
       "sector": "數位雲端",
-      "theme": "資訊安全",
+      "theme": "資安",
       "isNew": false,
       "rankChange": 0,
       "streak": 4
@@ -191,7 +191,7 @@
       "dollarVolume": 8891532913,
       "marketCap": 1431513296814.5,
       "sector": "塑膠工業",
-      "theme": "塑膠化工",
+      "theme": "塑膠",
       "isNew": false,
       "rankChange": -9,
       "streak": 100
@@ -233,7 +233,7 @@
       "dollarVolume": 7459057664,
       "marketCap": 34238535975,
       "sector": "通信網路業",
-      "theme": "通信網路",
+      "theme": "網通高頻",
       "isNew": false,
       "rankChange": 4,
       "streak": 3
@@ -247,7 +247,7 @@
       "dollarVolume": 7080404891,
       "marketCap": 2235068443014,
       "sector": "半導體業",
-      "theme": "封測",
+      "theme": "CoWoS先進封裝",
       "isNew": false,
       "rankChange": 7,
       "streak": 54
@@ -261,7 +261,7 @@
       "dollarVolume": 6937540080,
       "marketCap": 917427761595,
       "sector": "通信網路業",
-      "theme": "通信網路",
+      "theme": "網通高頻",
       "isNew": false,
       "rankChange": 8,
       "streak": 23
@@ -275,7 +275,7 @@
       "dollarVolume": 6801527023,
       "marketCap": 129246968218,
       "sector": "通信網路業",
-      "theme": "通信網路",
+      "theme": "網通高頻",
       "isNew": false,
       "rankChange": -12,
       "streak": 11
@@ -359,7 +359,7 @@
       "dollarVolume": 6108327181,
       "marketCap": 136033116280,
       "sector": "電機機械",
-      "theme": "電機機械",
+      "theme": "工具機",
       "isNew": false,
       "rankChange": -8,
       "streak": 6
@@ -373,7 +373,7 @@
       "dollarVolume": 6072253975,
       "marketCap": 21005203870,
       "sector": "其他電子業",
-      "theme": "機器人",
+      "theme": "AI機器人",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -527,7 +527,7 @@
       "dollarVolume": 4571750550,
       "marketCap": 399404263565,
       "sector": "半導體業",
-      "theme": "IC設計",
+      "theme": "高速傳輸",
       "isNew": false,
       "rankChange": -18,
       "streak": 19
@@ -555,7 +555,7 @@
       "dollarVolume": 4442611501,
       "marketCap": 144385218720,
       "sector": "玻璃陶瓷",
-      "theme": "傳統產業",
+      "theme": "玻璃",
       "isNew": false,
       "rankChange": 3,
       "streak": 6
@@ -625,7 +625,7 @@
       "dollarVolume": 3581597040,
       "marketCap": 14266275470,
       "sector": "通信網路業",
-      "theme": "通信網路",
+      "theme": "網通高頻",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -639,7 +639,7 @@
       "dollarVolume": 3475064780,
       "marketCap": 23310720177,
       "sector": "通信網路業",
-      "theme": "通信網路",
+      "theme": "網通高頻",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -702,13 +702,13 @@
     }
   ],
   "asOf": "2026-12-28T13:30:00+08:00",
-  "generatedAt": "2026-12-28T19:44:12.469Z",
+  "generatedAt": "2026-12-28T20:14:54.255Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "散熱",
-      "reason": "AI伺服器功耗大增推升水冷與散熱模組需求強勁，吸引資金積極卡位。",
+      "reason": "受惠於AI伺服器高功耗帶動水冷與散熱模組需求強勁，相關個股獲資金積極點火。",
       "symbols": [
         "3017",
         "3653",
@@ -718,8 +718,8 @@
       "avgChange": 4.978305850015268
     },
     {
-      "theme": "通信網路",
-      "reason": "網通基礎建設升級與企業數位轉型需求延續，帶動相關個股強勢表現。",
+      "theme": "網通高頻",
+      "reason": "全球基礎設施升級與網通庫存去化告一段落，推動相關網通設備廠股價表現強勢。",
       "symbols": [
         "5388",
         "2345",
@@ -732,7 +732,7 @@
     },
     {
       "theme": "IC設計",
-      "reason": "庫存調整告一段落後，特定高階晶片需求回溫，帶動族群強勢反彈。",
+      "reason": "消費性電子需求回溫及新產品發表，帶動IC設計族群買盤湧現。",
       "symbols": [
         "2379"
       ],
@@ -740,35 +740,34 @@
       "avgChange": 7.228915662650602
     },
     {
-      "theme": "電子通路",
-      "reason": "受惠於AI晶片出貨暢旺及營收表現穩健，通路商獲利前景受法人看好。",
+      "theme": "AI機器人",
+      "reason": "智慧製造與人形機器人長線題材發酵，吸引市場短線資金高度關注。",
       "symbols": [
-        "3036",
-        "3702"
+        "2464",
+        "2359"
       ],
       "count": 2,
-      "avgChange": 2.531242077176607
-    },
-    {
-      "theme": "AI伺服器",
-      "reason": "全球CSP大廠持續擴大資本支出佈署AI算力，相關供應鏈維持高關注度。",
-      "symbols": [
-        "2308",
-        "2301",
-        "2376"
-      ],
-      "count": 3,
-      "avgChange": 1.713550142702352
+      "avgChange": 1.398551985041527
     },
     {
       "theme": "記憶體",
-      "reason": "產業供需結構改善及報價回穩，激勵買盤回補記憶體與模組廠。",
+      "reason": "記憶體價格止跌回升且HBM等高階應用需求帶動產業景氣復甦。",
       "symbols": [
         "8299",
         "2451"
       ],
       "count": 2,
       "avgChange": 1.3262696382900985
+    },
+    {
+      "theme": "電子通路",
+      "reason": "營收表現穩健及轉型效益顯現，帶動通路商股價獲得資金青睞。",
+      "symbols": [
+        "3036",
+        "3702"
+      ],
+      "count": 2,
+      "avgChange": 2.531242077176607
     }
   ],
   "newEntrants": [
@@ -782,7 +781,7 @@
     {
       "symbol": "2359",
       "name": "所羅門",
-      "theme": "機器人",
+      "theme": "AI機器人",
       "changePercent": 0.4098360655737705,
       "reason": ""
     },
@@ -803,14 +802,14 @@
     {
       "symbol": "6416",
       "name": "瑞祺電通",
-      "theme": "通信網路",
+      "theme": "網通高頻",
       "changePercent": 9.887005649717514,
       "reason": ""
     },
     {
       "symbol": "6245",
       "name": "立端",
-      "theme": "通信網路",
+      "theme": "網通高頻",
       "changePercent": 6.7114093959731544,
       "reason": ""
     },
