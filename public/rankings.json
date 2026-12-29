@@ -9,7 +9,7 @@
       "dollarVolume": 38658130412,
       "marketCap": 55495261035800,
       "sector": "半導體業",
-      "theme": "權王與半導體",
+      "theme": "權王與台積電概念",
       "isNew": false,
       "rankChange": 0,
       "streak": 195
@@ -23,7 +23,7 @@
       "dollarVolume": 20382947660,
       "marketCap": 5898095358225,
       "sector": "半導體業",
-      "theme": "IC設計",
+      "theme": "IC 設計",
       "isNew": false,
       "rankChange": 0,
       "streak": 195
@@ -37,7 +37,7 @@
       "dollarVolume": 17587948941,
       "marketCap": 244613601568,
       "sector": "半導體業",
-      "theme": "ABF載板",
+      "theme": "CoWoS 先進封裝",
       "isNew": false,
       "rankChange": 1,
       "streak": 24
@@ -65,7 +65,7 @@
       "dollarVolume": 10919373841,
       "marketCap": 206281412640,
       "sector": "半導體業",
-      "theme": "ABF載板",
+      "theme": "ABF 載板",
       "isNew": false,
       "rankChange": 23,
       "streak": 11
@@ -79,7 +79,7 @@
       "dollarVolume": 10603367960,
       "marketCap": 46081639086,
       "sector": "其他電子業",
-      "theme": "機器人與自動化",
+      "theme": "機器人",
       "isNew": false,
       "rankChange": -3,
       "streak": 7
@@ -107,7 +107,7 @@
       "dollarVolume": 10161398979,
       "marketCap": 999474915328,
       "sector": "電子零組件業",
-      "theme": "ABF載板",
+      "theme": "ABF 載板",
       "isNew": false,
       "rankChange": -2,
       "streak": 24
@@ -121,7 +121,7 @@
       "dollarVolume": 10013744820,
       "marketCap": 2857297661900,
       "sector": "電子零組件業",
-      "theme": "AI伺服器",
+      "theme": "AI 伺服器",
       "isNew": false,
       "rankChange": 2,
       "streak": 195
@@ -149,7 +149,7 @@
       "dollarVolume": 9642957958,
       "marketCap": 28761467000,
       "sector": "數位雲端",
-      "theme": "數位雲端",
+      "theme": "資安",
       "isNew": false,
       "rankChange": 2,
       "streak": 5
@@ -163,7 +163,7 @@
       "dollarVolume": 9632999370,
       "marketCap": 887828910375,
       "sector": "半導體業",
-      "theme": "IP矽智財",
+      "theme": "IP 矽智財",
       "isNew": false,
       "rankChange": -5,
       "streak": 24
@@ -191,7 +191,7 @@
       "dollarVolume": 9553738760,
       "marketCap": 333109254720,
       "sector": "半導體業",
-      "theme": "IP矽智財",
+      "theme": "IP 矽智財",
       "isNew": false,
       "rankChange": -9,
       "streak": 24
@@ -219,7 +219,7 @@
       "dollarVolume": 8514758655,
       "marketCap": 395269055895,
       "sector": "半導體業",
-      "theme": "IC設計",
+      "theme": "IC 設計",
       "isNew": false,
       "rankChange": 8,
       "streak": 2
@@ -233,7 +233,7 @@
       "dollarVolume": 8298707665,
       "marketCap": 469116503310,
       "sector": "半導體業",
-      "theme": "IC設計",
+      "theme": "IC 設計",
       "isNew": false,
       "rankChange": -9,
       "streak": 7
@@ -247,7 +247,7 @@
       "dollarVolume": 8298623625,
       "marketCap": 990141303570,
       "sector": "電腦及週邊設備業",
-      "theme": "AI伺服器",
+      "theme": "散熱",
       "isNew": false,
       "rankChange": -8,
       "streak": 24
@@ -261,7 +261,7 @@
       "dollarVolume": 8239201430,
       "marketCap": 297625670620,
       "sector": "半導體業",
-      "theme": "IP矽智財",
+      "theme": "IP 矽智財",
       "isNew": false,
       "rankChange": -4,
       "streak": 6
@@ -289,7 +289,7 @@
       "dollarVolume": 7922360000,
       "marketCap": 811827622370,
       "sector": "電子零組件業",
-      "theme": "散熱",
+      "theme": "CoWoS 先進封裝",
       "isNew": false,
       "rankChange": -9,
       "streak": 13
@@ -303,7 +303,7 @@
       "dollarVolume": 7635041775,
       "marketCap": 141597915560,
       "sector": "通信網路業",
-      "theme": "矽光子CPO",
+      "theme": "矽光子 CPO",
       "isNew": false,
       "rankChange": 14,
       "streak": 11
@@ -359,7 +359,7 @@
       "dollarVolume": 6682830043,
       "marketCap": 140809311520,
       "sector": "電機機械",
-      "theme": "機器人與自動化",
+      "theme": "機器人",
       "isNew": false,
       "rankChange": 0,
       "streak": 7
@@ -373,7 +373,7 @@
       "dollarVolume": 6376592141,
       "marketCap": 3223345947813,
       "sector": "其他電子業",
-      "theme": "AI伺服器",
+      "theme": "AI 伺服器",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -387,7 +387,7 @@
       "dollarVolume": 6111909872,
       "marketCap": 322113495269.5,
       "sector": "電子零組件業",
-      "theme": "ABF載板",
+      "theme": "ABF 載板",
       "isNew": false,
       "rankChange": 9,
       "streak": 4
@@ -415,7 +415,7 @@
       "dollarVolume": 5158638023,
       "marketCap": 2333806406360,
       "sector": "半導體業",
-      "theme": "CoWoS先進封裝",
+      "theme": "CoWoS 先進封裝",
       "isNew": false,
       "rankChange": -12,
       "streak": 55
@@ -429,7 +429,7 @@
       "dollarVolume": 5097407606,
       "marketCap": 151219161600,
       "sector": "玻璃陶瓷",
-      "theme": "資產股",
+      "theme": "玻璃陶瓷",
       "isNew": false,
       "rankChange": 9,
       "streak": 7
@@ -485,7 +485,7 @@
       "dollarVolume": 4623405616,
       "marketCap": 1068192738304,
       "sector": "半導體業",
-      "theme": "權王與半導體",
+      "theme": "晶圓代工",
       "isNew": false,
       "rankChange": 0,
       "streak": 176
@@ -513,7 +513,7 @@
       "dollarVolume": 4441449271,
       "marketCap": 523504785490,
       "sector": "電腦及週邊設備業",
-      "theme": "AI伺服器",
+      "theme": "AI 伺服器",
       "isNew": false,
       "rankChange": 11,
       "streak": 2
@@ -569,7 +569,7 @@
       "dollarVolume": 3887748550,
       "marketCap": 415621615235,
       "sector": "半導體業",
-      "theme": "IC設計",
+      "theme": "IP 矽智財",
       "isNew": false,
       "rankChange": -3,
       "streak": 20
@@ -583,7 +583,7 @@
       "dollarVolume": 3825663695,
       "marketCap": 957801818360,
       "sector": "電腦及週邊設備業",
-      "theme": "AI伺服器",
+      "theme": "AI 伺服器",
       "isNew": false,
       "rankChange": -3,
       "streak": 10
@@ -625,7 +625,7 @@
       "dollarVolume": 3547665395,
       "marketCap": 36120257172,
       "sector": "電機機械",
-      "theme": "機器人與自動化",
+      "theme": "機器人",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -639,7 +639,7 @@
       "dollarVolume": 3462791955,
       "marketCap": 306681497170,
       "sector": "半導體業",
-      "theme": "CoWoS先進封裝",
+      "theme": "CoWoS 先進封裝",
       "isNew": false,
       "rankChange": 3,
       "streak": 11
@@ -653,7 +653,7 @@
       "dollarVolume": 3344779477,
       "marketCap": 730804728570,
       "sector": "電腦及週邊設備業",
-      "theme": "AI伺服器",
+      "theme": "AI 伺服器",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -681,7 +681,7 @@
       "dollarVolume": 3305115330,
       "marketCap": 240663690525,
       "sector": "其他電子業",
-      "theme": "AI伺服器",
+      "theme": "AI 伺服器",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -702,25 +702,60 @@
     }
   ],
   "asOf": "2026-12-29T13:30:00+08:00",
-  "generatedAt": "2026-12-29T15:56:55.039Z",
+  "generatedAt": "2026-12-29T16:13:21.397Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
-      "theme": "ABF載板",
-      "reason": "受惠於AI晶片與高效能運算需求強勁，ABF載板三雄與相關個股全面大漲並有多檔亮燈漲停。",
+      "theme": "ABF 載板",
+      "reason": "受惠於高效能運算與 AI 晶片強勁需求，載板廠三雄及相關供應鏈集體大漲展現強勢動能。",
       "symbols": [
-        "3105",
         "3189",
         "3037",
         "8046"
       ],
+      "count": 3,
+      "avgChange": 9.946827685390033
+    },
+    {
+      "theme": "CoWoS 先進封裝",
+      "reason": "AI 晶片產能供不應求，帶動 CoWoS 設備、測試及封測相關概念股獲買盤積極拉抬。",
+      "symbols": [
+        "3105",
+        "3653",
+        "3711",
+        "6223"
+      ],
       "count": 4,
-      "avgChange": 9.936311240233001
+      "avgChange": 7.034742813186766
+    },
+    {
+      "theme": "散熱",
+      "reason": "AI 伺服器功耗顯著提升，水冷與高階散熱需求持續吸引法人與短線資金聚焦。",
+      "symbols": [
+        "3017",
+        "3324"
+      ],
+      "count": 2,
+      "avgChange": 6.540041067761807
+    },
+    {
+      "theme": "AI 伺服器",
+      "reason": "全球雲端服務商資本支出擴大，AI 伺服器與相關代工廠出貨展望樂觀。",
+      "symbols": [
+        "2308",
+        "2317",
+        "2301",
+        "6669",
+        "2395",
+        "3665"
+      ],
+      "count": 6,
+      "avgChange": 4.7932836916395045
     },
     {
       "theme": "PCB",
-      "reason": "AI伺服器與高速傳輸帶動高階多層板及銅箔基板需求爆發，族群整體買盤強烈。",
+      "reason": "高階伺服器與網通板需求增溫，帶動相關印刷電路板及銅箔基板廠股價強勢攻高。",
       "symbols": [
         "6213",
         "2383",
@@ -734,50 +769,16 @@
       "avgChange": 6.451484279719456
     },
     {
-      "theme": "AI伺服器",
-      "reason": "全球AI資本支出持續擴張，相關品牌與代工廠出貨放量，激勵股價延續多頭走勢。",
+      "theme": "IP 矽智財",
+      "reason": "先進製程晶片設計複雜度增加，推升 IC 設計服務與矽智財廠的權利金及委託設計營收想像空間。",
       "symbols": [
-        "2308",
-        "3017",
-        "2317",
-        "2301",
-        "6669",
-        "2395",
-        "3665"
+        "3443",
+        "3661",
+        "3529",
+        "5274"
       ],
-      "count": 7,
-      "avgChange": 4.548540612194377
-    },
-    {
-      "theme": "散熱",
-      "reason": "AI晶片功耗顯著提升，水冷與高階氣冷散熱需求急迫，推動相關概念股強勢攻高。",
-      "symbols": [
-        "3653",
-        "3324"
-      ],
-      "count": 2,
-      "avgChange": 8.857421875
-    },
-    {
-      "theme": "機器人與自動化",
-      "reason": "全球智慧製造與人形機器人題材持續發酵，相關機械與零組件供應鏈獲資金點火。",
-      "symbols": [
-        "2464",
-        "2049",
-        "4576"
-      ],
-      "count": 3,
-      "avgChange": 4.236131948188141
-    },
-    {
-      "theme": "CoWoS先進封裝",
-      "reason": "台積電及AI供應鏈產值擴大，先進封裝與測試設備需求暢旺，買盤積極進駐。",
-      "symbols": [
-        "3711",
-        "6223"
-      ],
-      "count": 2,
-      "avgChange": 5.25968279899258
+      "count": 4,
+      "avgChange": 4.8457500845630355
     }
   ],
   "newEntrants": [
@@ -791,7 +792,7 @@
     {
       "symbol": "2317",
       "name": "鴻海",
-      "theme": "AI伺服器",
+      "theme": "AI 伺服器",
       "changePercent": 2.690582959641256,
       "reason": ""
     },
@@ -819,21 +820,21 @@
     {
       "symbol": "4576",
       "name": "大銀微系統",
-      "theme": "機器人與自動化",
+      "theme": "機器人",
       "changePercent": 5.052264808362369,
       "reason": ""
     },
     {
       "symbol": "2395",
       "name": "研華",
-      "theme": "AI伺服器",
+      "theme": "AI 伺服器",
       "changePercent": 3.970223325062035,
       "reason": ""
     },
     {
       "symbol": "3665",
       "name": "貿聯-KY",
-      "theme": "AI伺服器",
+      "theme": "AI 伺服器",
       "changePercent": 6.637168141592921,
       "reason": ""
     }
