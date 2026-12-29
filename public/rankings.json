@@ -6,10 +6,10 @@
       "name": "台積電",
       "price": 2140,
       "changePercent": 0.9433962264150944,
-      "dollarVolume": 35837575940,
+      "dollarVolume": 38658130412,
       "marketCap": 55495261035800,
       "sector": "半導體業",
-      "theme": "權值及半導體",
+      "theme": "權王與半導體",
       "isNew": false,
       "rankChange": 0,
       "streak": 195
@@ -51,7 +51,7 @@
       "dollarVolume": 12107933996,
       "marketCap": 1506856101910,
       "sector": "塑膠工業",
-      "theme": "塑化產業",
+      "theme": "塑膠化工",
       "isNew": false,
       "rankChange": 10,
       "streak": 101
@@ -90,7 +90,7 @@
       "name": "聯茂",
       "price": 425,
       "changePercent": 3.6585365853658534,
-      "dollarVolume": 10367429204,
+      "dollarVolume": 10382599204,
       "marketCap": 154537317650,
       "sector": "電子零組件業",
       "theme": "PCB",
@@ -135,7 +135,7 @@
       "dollarVolume": 9761351825,
       "marketCap": 1241582660010,
       "sector": "電子零組件業",
-      "theme": "高速傳輸與PCB",
+      "theme": "PCB",
       "isNew": false,
       "rankChange": -1,
       "streak": 24
@@ -149,10 +149,24 @@
       "dollarVolume": 9642957958,
       "marketCap": 28761467000,
       "sector": "數位雲端",
-      "theme": "資安與數位雲端",
+      "theme": "數位雲端",
       "isNew": false,
       "rankChange": 2,
       "streak": 5
+    },
+    {
+      "symbol": "3443",
+      "market": "twse",
+      "name": "創意",
+      "price": 6625,
+      "changePercent": 9.95850622406639,
+      "dollarVolume": 9632999370,
+      "marketCap": 887828910375,
+      "sector": "半導體業",
+      "theme": "IP矽智財",
+      "isNew": false,
+      "rankChange": -5,
+      "streak": 24
     },
     {
       "symbol": "2313",
@@ -165,7 +179,7 @@
       "sector": "電子零組件業",
       "theme": "PCB",
       "isNew": false,
-      "rankChange": 19,
+      "rankChange": 18,
       "streak": 12
     },
     {
@@ -179,21 +193,21 @@
       "sector": "半導體業",
       "theme": "IP矽智財",
       "isNew": false,
-      "rankChange": -8,
+      "rankChange": -9,
       "streak": 24
     },
     {
-      "symbol": "3443",
+      "symbol": "2408",
       "market": "twse",
-      "name": "創意",
-      "price": 6625,
-      "changePercent": 9.95850622406639,
-      "dollarVolume": 9355724370,
-      "marketCap": 887828910375,
+      "name": "南亞科",
+      "price": 287.5,
+      "changePercent": 6.481481481481481,
+      "dollarVolume": 8559614765,
+      "marketCap": 991934194525,
       "sector": "半導體業",
-      "theme": "IP矽智財",
+      "theme": "記憶體",
       "isNew": false,
-      "rankChange": -7,
+      "rankChange": 8,
       "streak": 24
     },
     {
@@ -205,24 +219,10 @@
       "dollarVolume": 8514758655,
       "marketCap": 395269055895,
       "sector": "半導體業",
-      "theme": "記憶體",
+      "theme": "IC設計",
       "isNew": false,
-      "rankChange": 9,
+      "rankChange": 8,
       "streak": 2
-    },
-    {
-      "symbol": "2408",
-      "market": "twse",
-      "name": "南亞科",
-      "price": 287.5,
-      "changePercent": 6.481481481481481,
-      "dollarVolume": 8438654765,
-      "marketCap": 991934194525,
-      "sector": "半導體業",
-      "theme": "記憶體",
-      "isNew": false,
-      "rankChange": 7,
-      "streak": 24
     },
     {
       "symbol": "2379",
@@ -247,7 +247,7 @@
       "dollarVolume": 8298623625,
       "marketCap": 990141303570,
       "sector": "電腦及週邊設備業",
-      "theme": "散熱",
+      "theme": "AI伺服器",
       "isNew": false,
       "rankChange": -8,
       "streak": 24
@@ -272,7 +272,7 @@
       "name": "臻鼎-KY",
       "price": 270.5,
       "changePercent": 4.642166344294004,
-      "dollarVolume": 8103688904,
+      "dollarVolume": 8119942904,
       "marketCap": 307155473123.5,
       "sector": "電子零組件業",
       "theme": "PCB",
@@ -300,7 +300,7 @@
       "name": "聯亞",
       "price": 1390,
       "changePercent": 5.303030303030303,
-      "dollarVolume": 7600721775,
+      "dollarVolume": 7635041775,
       "marketCap": 141597915560,
       "sector": "通信網路業",
       "theme": "矽光子CPO",
@@ -328,7 +328,7 @@
       "name": "智邦",
       "price": 1710,
       "changePercent": 4.587155963302752,
-      "dollarVolume": 6966262405,
+      "dollarVolume": 7041472405,
       "marketCap": 959511603870,
       "sector": "通信網路業",
       "theme": "網通",
@@ -429,7 +429,7 @@
       "dollarVolume": 5097407606,
       "marketCap": 151219161600,
       "sector": "玻璃陶瓷",
-      "theme": "玻璃陶瓷",
+      "theme": "資產股",
       "isNew": false,
       "rankChange": 9,
       "streak": 7
@@ -449,6 +449,20 @@
       "streak": 1
     },
     {
+      "symbol": "2344",
+      "market": "twse",
+      "name": "華邦電",
+      "price": 101.5,
+      "changePercent": 5.181347150259067,
+      "dollarVolume": 4824309664,
+      "marketCap": 479129816403,
+      "sector": "半導體業",
+      "theme": "記憶體",
+      "isNew": false,
+      "rankChange": 8,
+      "streak": 24
+    },
+    {
       "symbol": "2368",
       "market": "twse",
       "name": "金像電",
@@ -459,21 +473,7 @@
       "sector": "電子零組件業",
       "theme": "PCB",
       "isNew": false,
-      "rankChange": 0,
-      "streak": 24
-    },
-    {
-      "symbol": "2344",
-      "market": "twse",
-      "name": "華邦電",
-      "price": 101.5,
-      "changePercent": 5.181347150259067,
-      "dollarVolume": 4755794664,
-      "marketCap": 479129816403,
-      "sector": "半導體業",
-      "theme": "記憶體",
-      "isNew": false,
-      "rankChange": 7,
+      "rankChange": -1,
       "streak": 24
     },
     {
@@ -485,7 +485,7 @@
       "dollarVolume": 4623405616,
       "marketCap": 1068192738304,
       "sector": "半導體業",
-      "theme": "權值及半導體",
+      "theme": "權王與半導體",
       "isNew": false,
       "rankChange": 0,
       "streak": 176
@@ -541,7 +541,7 @@
       "dollarVolume": 4163635793,
       "marketCap": 166200351615,
       "sector": "電子零組件業",
-      "theme": "高速傳輸與PCB",
+      "theme": "PCB",
       "isNew": false,
       "rankChange": 3,
       "streak": 3
@@ -566,13 +566,27 @@
       "name": "信驊",
       "price": 9995,
       "changePercent": 4.060385216033316,
-      "dollarVolume": 3839723550,
+      "dollarVolume": 3887748550,
       "marketCap": 415621615235,
       "sector": "半導體業",
       "theme": "IC設計",
       "isNew": false,
       "rankChange": -3,
       "streak": 20
+    },
+    {
+      "symbol": "6669",
+      "market": "twse",
+      "name": "緯穎",
+      "price": 1640,
+      "changePercent": 3.4700315457413247,
+      "dollarVolume": 3825663695,
+      "marketCap": 957801818360,
+      "sector": "電腦及週邊設備業",
+      "theme": "AI伺服器",
+      "isNew": false,
+      "rankChange": -3,
+      "streak": 10
     },
     {
       "symbol": "3026",
@@ -587,20 +601,6 @@
       "isNew": true,
       "rankChange": null,
       "streak": 1
-    },
-    {
-      "symbol": "6669",
-      "market": "twse",
-      "name": "緯穎",
-      "price": 1640,
-      "changePercent": 3.4700315457413247,
-      "dollarVolume": 3746413695,
-      "marketCap": 957801818360,
-      "sector": "電腦及週邊設備業",
-      "theme": "AI伺服器",
-      "isNew": false,
-      "rankChange": -4,
-      "streak": 10
     },
     {
       "symbol": "1815",
@@ -645,6 +645,20 @@
       "streak": 11
     },
     {
+      "symbol": "2395",
+      "market": "twse",
+      "name": "研華",
+      "price": 838,
+      "changePercent": 3.970223325062035,
+      "dollarVolume": 3344779477,
+      "marketCap": 730804728570,
+      "sector": "電腦及週邊設備業",
+      "theme": "AI伺服器",
+      "isNew": true,
+      "rankChange": null,
+      "streak": 1
+    },
+    {
       "symbol": "2891",
       "market": "twse",
       "name": "中信金",
@@ -655,22 +669,8 @@
       "sector": "金融保險",
       "theme": "金融",
       "isNew": false,
-      "rankChange": -31,
+      "rankChange": -32,
       "streak": 10
-    },
-    {
-      "symbol": "2395",
-      "market": "twse",
-      "name": "研華",
-      "price": 838,
-      "changePercent": 3.970223325062035,
-      "dollarVolume": 3312539477,
-      "marketCap": 730804728570,
-      "sector": "電腦及週邊設備業",
-      "theme": "AI伺服器",
-      "isNew": true,
-      "rankChange": null,
-      "streak": 1
     },
     {
       "symbol": "3665",
@@ -681,7 +681,7 @@
       "dollarVolume": 3305115330,
       "marketCap": 240663690525,
       "sector": "其他電子業",
-      "theme": "線束與車用",
+      "theme": "AI伺服器",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -702,13 +702,13 @@
     }
   ],
   "asOf": "2026-12-29T13:30:00+08:00",
-  "generatedAt": "2026-12-29T08:07:31.152Z",
+  "generatedAt": "2026-12-29T15:56:55.039Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "ABF載板",
-      "reason": "受惠於高效能運算與AI晶片需求強勁，載板廠訂單能見度高，資金高度集區爆發。",
+      "reason": "受惠於AI晶片與高效能運算需求強勁，ABF載板三雄與相關個股全面大漲並有多檔亮燈漲停。",
       "symbols": [
         "3105",
         "3189",
@@ -719,56 +719,59 @@
       "avgChange": 9.936311240233001
     },
     {
-      "theme": "散熱",
-      "reason": "因應AI伺服器功耗大增，水冷及高階散熱需求推升相關族群強勢攻高。",
-      "symbols": [
-        "3017",
-        "3653",
-        "3324"
-      ],
-      "count": 3,
-      "avgChange": 6.931641961841205
-    },
-    {
       "theme": "PCB",
-      "reason": "高階伺服器與交換器用板規格升級，帶動多檔PCB指標股同步大漲。",
+      "reason": "AI伺服器與高速傳輸帶動高階多層板及銅箔基板需求爆發，族群整體買盤強烈。",
       "symbols": [
         "6213",
+        "2383",
         "2313",
         "4958",
         "2368",
+        "6274",
         "1815"
       ],
-      "count": 5,
-      "avgChange": 5.551722730430059
+      "count": 7,
+      "avgChange": 6.451484279719456
     },
     {
       "theme": "AI伺服器",
-      "reason": "全球CSP大廠持續擴大AI資本支出，代工與 ODM 廠營運展望備受市場期待。",
+      "reason": "全球AI資本支出持續擴張，相關品牌與代工廠出貨放量，激勵股價延續多頭走勢。",
       "symbols": [
         "2308",
+        "3017",
         "2317",
         "2301",
         "6669",
-        "2395"
+        "2395",
+        "3665"
       ],
-      "count": 5,
-      "avgChange": 4.42450680164882
+      "count": 7,
+      "avgChange": 4.548540612194377
     },
     {
-      "theme": "記憶體",
-      "reason": "產業庫存去化告一段落，報價回穩帶動記憶體與相關供應鏈買氣回溫。",
+      "theme": "散熱",
+      "reason": "AI晶片功耗顯著提升，水冷與高階氣冷散熱需求急迫，推動相關概念股強勢攻高。",
       "symbols": [
-        "8299",
-        "2408",
-        "2344"
+        "3653",
+        "3324"
+      ],
+      "count": 2,
+      "avgChange": 8.857421875
+    },
+    {
+      "theme": "機器人與自動化",
+      "reason": "全球智慧製造與人形機器人題材持續發酵，相關機械與零組件供應鏈獲資金點火。",
+      "symbols": [
+        "2464",
+        "2049",
+        "4576"
       ],
       "count": 3,
-      "avgChange": 6.614882271186243
+      "avgChange": 4.236131948188141
     },
     {
       "theme": "CoWoS先進封裝",
-      "reason": "AI晶片產能供不應求，先進封裝與測試設備廠直接受惠於擴產浪潮。",
+      "reason": "台積電及AI供應鏈產值擴大，先進封裝與測試設備需求暢旺，買盤積極進駐。",
       "symbols": [
         "3711",
         "6223"
@@ -830,7 +833,7 @@
     {
       "symbol": "3665",
       "name": "貿聯-KY",
-      "theme": "線束與車用",
+      "theme": "AI伺服器",
       "changePercent": 6.637168141592921,
       "reason": ""
     }
