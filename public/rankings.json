@@ -9,7 +9,7 @@
       "dollarVolume": 38658130412,
       "marketCap": 55495261035800,
       "sector": "半導體業",
-      "theme": "權王與台積電概念",
+      "theme": "CoWoS 先進封裝",
       "isNew": false,
       "rankChange": 0,
       "streak": 195
@@ -23,7 +23,7 @@
       "dollarVolume": 20382947660,
       "marketCap": 5898095358225,
       "sector": "半導體業",
-      "theme": "IC 設計",
+      "theme": "AI 晶片",
       "isNew": false,
       "rankChange": 0,
       "streak": 195
@@ -149,7 +149,7 @@
       "dollarVolume": 9642957958,
       "marketCap": 28761467000,
       "sector": "數位雲端",
-      "theme": "資安",
+      "theme": "資安服務",
       "isNew": false,
       "rankChange": 2,
       "streak": 5
@@ -219,7 +219,7 @@
       "dollarVolume": 8514758655,
       "marketCap": 395269055895,
       "sector": "半導體業",
-      "theme": "IC 設計",
+      "theme": "記憶體",
       "isNew": false,
       "rankChange": 8,
       "streak": 2
@@ -289,7 +289,7 @@
       "dollarVolume": 7922360000,
       "marketCap": 811827622370,
       "sector": "電子零組件業",
-      "theme": "CoWoS 先進封裝",
+      "theme": "散熱",
       "isNew": false,
       "rankChange": -9,
       "streak": 13
@@ -569,7 +569,7 @@
       "dollarVolume": 3887748550,
       "marketCap": 415621615235,
       "sector": "半導體業",
-      "theme": "IP 矽智財",
+      "theme": "IC 設計",
       "isNew": false,
       "rankChange": -3,
       "streak": 20
@@ -702,60 +702,13 @@
     }
   ],
   "asOf": "2026-12-29T13:30:00+08:00",
-  "generatedAt": "2026-12-29T16:13:21.397Z",
+  "generatedAt": "2026-12-29T16:43:34.481Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
-      "theme": "ABF 載板",
-      "reason": "受惠於高效能運算與 AI 晶片強勁需求，載板廠三雄及相關供應鏈集體大漲展現強勢動能。",
-      "symbols": [
-        "3189",
-        "3037",
-        "8046"
-      ],
-      "count": 3,
-      "avgChange": 9.946827685390033
-    },
-    {
-      "theme": "CoWoS 先進封裝",
-      "reason": "AI 晶片產能供不應求，帶動 CoWoS 設備、測試及封測相關概念股獲買盤積極拉抬。",
-      "symbols": [
-        "3105",
-        "3653",
-        "3711",
-        "6223"
-      ],
-      "count": 4,
-      "avgChange": 7.034742813186766
-    },
-    {
-      "theme": "散熱",
-      "reason": "AI 伺服器功耗顯著提升，水冷與高階散熱需求持續吸引法人與短線資金聚焦。",
-      "symbols": [
-        "3017",
-        "3324"
-      ],
-      "count": 2,
-      "avgChange": 6.540041067761807
-    },
-    {
-      "theme": "AI 伺服器",
-      "reason": "全球雲端服務商資本支出擴大，AI 伺服器與相關代工廠出貨展望樂觀。",
-      "symbols": [
-        "2308",
-        "2317",
-        "2301",
-        "6669",
-        "2395",
-        "3665"
-      ],
-      "count": 6,
-      "avgChange": 4.7932836916395045
-    },
-    {
       "theme": "PCB",
-      "reason": "高階伺服器與網通板需求增溫，帶動相關印刷電路板及銅箔基板廠股價強勢攻高。",
+      "reason": "受惠於AI伺服器與高速傳輸需求大增，高階PCB與銅箔基板廠營運強勁帶動族群大漲。",
       "symbols": [
         "6213",
         "2383",
@@ -769,16 +722,63 @@
       "avgChange": 6.451484279719456
     },
     {
-      "theme": "IP 矽智財",
-      "reason": "先進製程晶片設計複雜度增加，推升 IC 設計服務與矽智財廠的權利金及委託設計營收想像空間。",
+      "theme": "CoWoS 先進封裝",
+      "reason": "半導體產能供不應求，先進封裝與測試需求強勁，相關供應鏈股價表現亮眼。",
       "symbols": [
-        "3443",
-        "3661",
-        "3529",
-        "5274"
+        "2330",
+        "3105",
+        "3711",
+        "6223"
       ],
       "count": 4,
-      "avgChange": 4.8457500845630355
+      "avgChange": 5.3418809322905405
+    },
+    {
+      "theme": "散熱",
+      "reason": "AI晶片功耗持續提升，液冷與高階散熱解決方案成為市場追逐焦點。",
+      "symbols": [
+        "3017",
+        "3653",
+        "3324"
+      ],
+      "count": 3,
+      "avgChange": 6.931641961841205
+    },
+    {
+      "theme": "ABF 載板",
+      "reason": "高階運算晶片與網通晶片需求回溫，載板三雄交投熱絡且股價強勢攻高。",
+      "symbols": [
+        "3189",
+        "3037",
+        "8046"
+      ],
+      "count": 3,
+      "avgChange": 9.946827685390033
+    },
+    {
+      "theme": "AI 伺服器",
+      "reason": "全球CSP大廠持續擴大資本支出佈局AI基礎設施，帶動伺服器代工與組裝廠買氣。",
+      "symbols": [
+        "2308",
+        "2317",
+        "2301",
+        "6669",
+        "2395",
+        "3665"
+      ],
+      "count": 6,
+      "avgChange": 4.7932836916395045
+    },
+    {
+      "theme": "機器人",
+      "reason": "自動化與人形機器人產業題材發酵，相關精密機械與電子零組件廠獲得資金青睞。",
+      "symbols": [
+        "2464",
+        "2049",
+        "4576"
+      ],
+      "count": 3,
+      "avgChange": 4.236131948188141
     }
   ],
   "newEntrants": [
