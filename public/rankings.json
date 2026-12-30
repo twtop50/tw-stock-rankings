@@ -9,7 +9,7 @@
       "dollarVolume": 38658130412,
       "marketCap": 55495261035800,
       "sector": "半導體業",
-      "theme": "權王與半導體",
+      "theme": "權王與台積電供應鏈",
       "isNew": false,
       "rankChange": 0,
       "streak": 195
@@ -37,7 +37,7 @@
       "dollarVolume": 17587948941,
       "marketCap": 244613601568,
       "sector": "半導體業",
-      "theme": "先進封裝與半導體",
+      "theme": "CoWoS先進封裝",
       "isNew": false,
       "rankChange": 1,
       "streak": 24
@@ -121,7 +121,7 @@
       "dollarVolume": 10013744820,
       "marketCap": 2857297661900,
       "sector": "電子零組件業",
-      "theme": "AI伺服器與電源",
+      "theme": "AI伺服器",
       "isNew": false,
       "rankChange": 2,
       "streak": 195
@@ -135,7 +135,7 @@
       "dollarVolume": 9761351825,
       "marketCap": 1241582660010,
       "sector": "電子零組件業",
-      "theme": "高速傳輸與PCB",
+      "theme": "PCB",
       "isNew": false,
       "rankChange": -1,
       "streak": 24
@@ -149,7 +149,7 @@
       "dollarVolume": 9642957958,
       "marketCap": 28761467000,
       "sector": "數位雲端",
-      "theme": "數位雲端與資安",
+      "theme": "資安",
       "isNew": false,
       "rankChange": 2,
       "streak": 5
@@ -289,7 +289,7 @@
       "dollarVolume": 7922360000,
       "marketCap": 811827622370,
       "sector": "電子零組件業",
-      "theme": "先進封裝與半導體",
+      "theme": "CoWoS先進封裝",
       "isNew": false,
       "rankChange": -9,
       "streak": 13
@@ -373,7 +373,7 @@
       "dollarVolume": 6376592141,
       "marketCap": 3223345947813,
       "sector": "其他電子業",
-      "theme": "AI伺服器與電源",
+      "theme": "AI伺服器",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -415,7 +415,7 @@
       "dollarVolume": 5158638023,
       "marketCap": 2333806406360,
       "sector": "半導體業",
-      "theme": "先進封裝與半導體",
+      "theme": "權王與台積電供應鏈",
       "isNew": false,
       "rankChange": -12,
       "streak": 55
@@ -429,7 +429,7 @@
       "dollarVolume": 5097407606,
       "marketCap": 151219161600,
       "sector": "玻璃陶瓷",
-      "theme": "玻璃陶瓷",
+      "theme": "資產營建",
       "isNew": false,
       "rankChange": 9,
       "streak": 7
@@ -485,7 +485,7 @@
       "dollarVolume": 4623405616,
       "marketCap": 1068192738304,
       "sector": "半導體業",
-      "theme": "權王與半導體",
+      "theme": "權王與台積電供應鏈",
       "isNew": false,
       "rankChange": 0,
       "streak": 176
@@ -513,7 +513,7 @@
       "dollarVolume": 4441449271,
       "marketCap": 523504785490,
       "sector": "電腦及週邊設備業",
-      "theme": "AI伺服器與電源",
+      "theme": "AI伺服器",
       "isNew": false,
       "rankChange": 11,
       "streak": 2
@@ -541,7 +541,7 @@
       "dollarVolume": 4163635793,
       "marketCap": 166200351615,
       "sector": "電子零組件業",
-      "theme": "高速傳輸與PCB",
+      "theme": "PCB",
       "isNew": false,
       "rankChange": 3,
       "streak": 3
@@ -569,7 +569,7 @@
       "dollarVolume": 3887748550,
       "marketCap": 415621615235,
       "sector": "半導體業",
-      "theme": "先進封裝與半導體",
+      "theme": "IC設計",
       "isNew": false,
       "rankChange": -3,
       "streak": 20
@@ -583,7 +583,7 @@
       "dollarVolume": 3825663695,
       "marketCap": 957801818360,
       "sector": "電腦及週邊設備業",
-      "theme": "AI伺服器與電源",
+      "theme": "AI伺服器",
       "isNew": false,
       "rankChange": -3,
       "streak": 10
@@ -639,7 +639,7 @@
       "dollarVolume": 3462791955,
       "marketCap": 306681497170,
       "sector": "半導體業",
-      "theme": "先進封裝與半導體",
+      "theme": "CoWoS先進封裝",
       "isNew": false,
       "rankChange": 3,
       "streak": 11
@@ -653,7 +653,7 @@
       "dollarVolume": 3344779477,
       "marketCap": 730804728570,
       "sector": "電腦及週邊設備業",
-      "theme": "AI伺服器與電源",
+      "theme": "AI伺服器",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -681,7 +681,7 @@
       "dollarVolume": 3305115330,
       "marketCap": 240663690525,
       "sector": "其他電子業",
-      "theme": "線束與車用",
+      "theme": "AI伺服器",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -702,13 +702,28 @@
     }
   ],
   "asOf": "2026-12-29T13:30:00+08:00",
-  "generatedAt": "2026-12-29T17:28:49.746Z",
+  "generatedAt": "2026-12-30T07:03:36.089Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
+      "theme": "PCB",
+      "reason": "受惠於AI伺服器與高階網通板需求強勁，多檔高價PCB與銅箔基板廠大漲亮燈。",
+      "symbols": [
+        "6213",
+        "2383",
+        "2313",
+        "4958",
+        "2368",
+        "6274",
+        "1815"
+      ],
+      "count": 7,
+      "avgChange": 6.451484279719456
+    },
+    {
       "theme": "ABF載板",
-      "reason": "受惠於AI晶片對高階載板需求強勁，載板三雄與相關個股全面大漲並有多檔亮燈漲停。",
+      "reason": "高效能運算(HPC)與AI晶片帶動載板需求，ABF三雄集體飆漲。",
       "symbols": [
         "3189",
         "3037",
@@ -718,8 +733,33 @@
       "avgChange": 9.946827685390033
     },
     {
+      "theme": "CoWoS先進封裝",
+      "reason": "台積電擴大先進封裝產能，設備及測試廠營運看俏，族群買氣熱絡。",
+      "symbols": [
+        "3105",
+        "3653",
+        "6223"
+      ],
+      "count": 3,
+      "avgChange": 7.907100190005381
+    },
+    {
+      "theme": "AI伺服器",
+      "reason": "全球各大雲端服務商持續擴大AI資本支出，代工與相關零組件廠獲資金點火。",
+      "symbols": [
+        "2308",
+        "2317",
+        "2301",
+        "6669",
+        "2395",
+        "3665"
+      ],
+      "count": 6,
+      "avgChange": 4.7932836916395045
+    },
+    {
       "theme": "散熱",
-      "reason": "AI伺服器功耗大增推升水冷與高階散熱模組需求，相關指標股強勢攻頂。",
+      "reason": "高階AI晶片功耗大增，水冷及高階散熱解決方案成為市場主流追逐焦點。",
       "symbols": [
         "3017",
         "3324"
@@ -728,35 +768,8 @@
       "avgChange": 6.540041067761807
     },
     {
-      "theme": "先進封裝與半導體",
-      "reason": "受台積電CoWoS產能擴充利多帶動，設備及封測相關供應鏈買氣熱絡。",
-      "symbols": [
-        "3105",
-        "3653",
-        "3711",
-        "5274",
-        "6223"
-      ],
-      "count": 5,
-      "avgChange": 6.439871293756076
-    },
-    {
-      "theme": "PCB",
-      "reason": "高階伺服器與網通板需求持續暢旺，帶動多檔印刷電路板及玻纖布個股強勢走高。",
-      "symbols": [
-        "6213",
-        "2313",
-        "4958",
-        "2368",
-        "6274",
-        "1815"
-      ],
-      "count": 6,
-      "avgChange": 6.061530194471234
-    },
-    {
       "theme": "記憶體",
-      "reason": "產業庫存調整告一段落且報價反彈，吸引資金積極敲進記憶體族群。",
+      "reason": "產業庫存去化告段落且報價回穩，帶動記憶體與相關族群強勢反彈。",
       "symbols": [
         "2408",
         "8299",
@@ -764,19 +777,6 @@
       ],
       "count": 3,
       "avgChange": 6.614882271186243
-    },
-    {
-      "theme": "AI伺服器與電源",
-      "reason": "全球各大雲端服務商持續擴大資本支出布建AI基礎設施，帶動電源與伺服器代工廠股價上揚。",
-      "symbols": [
-        "2308",
-        "2317",
-        "2301",
-        "6669",
-        "2395"
-      ],
-      "count": 5,
-      "avgChange": 4.42450680164882
     }
   ],
   "newEntrants": [
@@ -790,7 +790,7 @@
     {
       "symbol": "2317",
       "name": "鴻海",
-      "theme": "AI伺服器與電源",
+      "theme": "AI伺服器",
       "changePercent": 2.690582959641256,
       "reason": ""
     },
@@ -825,14 +825,14 @@
     {
       "symbol": "2395",
       "name": "研華",
-      "theme": "AI伺服器與電源",
+      "theme": "AI伺服器",
       "changePercent": 3.970223325062035,
       "reason": ""
     },
     {
       "symbol": "3665",
       "name": "貿聯-KY",
-      "theme": "線束與車用",
+      "theme": "AI伺服器",
       "changePercent": 6.637168141592921,
       "reason": ""
     }
