@@ -9,7 +9,7 @@
       "dollarVolume": 36676243106,
       "marketCap": 56402893809750,
       "sector": "半導體業",
-      "theme": "權王與台積電鏈",
+      "theme": "權王晶圓代工",
       "isNew": false,
       "rankChange": 0,
       "streak": 196
@@ -37,7 +37,7 @@
       "dollarVolume": 15528854634,
       "marketCap": 239950257344,
       "sector": "半導體業",
-      "theme": "光通訊與矽光子",
+      "theme": "砷化鎵光通訊",
       "isNew": false,
       "rankChange": 0,
       "streak": 25
@@ -79,7 +79,7 @@
       "dollarVolume": 10717610029,
       "marketCap": 46654793801,
       "sector": "其他電子業",
-      "theme": "機器人與自動化",
+      "theme": "自動化設備",
       "isNew": false,
       "rankChange": 0,
       "streak": 8
@@ -107,7 +107,7 @@
       "dollarVolume": 9959432502,
       "marketCap": 133933404088.5,
       "sector": "通信網路業",
-      "theme": "網通",
+      "theme": "網通設備",
       "isNew": false,
       "rankChange": 21,
       "streak": 13
@@ -205,7 +205,7 @@
       "dollarVolume": 7805120295,
       "marketCap": 2831322228610,
       "sector": "電子零組件業",
-      "theme": "AI 伺服器",
+      "theme": "散熱與電源",
       "isNew": false,
       "rankChange": -6,
       "streak": 196
@@ -247,7 +247,7 @@
       "dollarVolume": 7353629480,
       "marketCap": 1223666604310,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "高速高頻銅箔基板",
       "isNew": false,
       "rankChange": -8,
       "streak": 25
@@ -261,7 +261,7 @@
       "dollarVolume": 6633374715,
       "marketCap": 45026621325,
       "sector": "通信網路業",
-      "theme": "光通訊與矽光子",
+      "theme": "矽光子 CPO",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -289,7 +289,7 @@
       "dollarVolume": 6025688160,
       "marketCap": 24263674146.5,
       "sector": "通信網路業",
-      "theme": "網通",
+      "theme": "網通設備",
       "isNew": false,
       "rankChange": 17,
       "streak": 3
@@ -303,7 +303,7 @@
       "dollarVolume": 5507701521,
       "marketCap": 16173335430,
       "sector": "通信網路業",
-      "theme": "網通",
+      "theme": "網通設備",
       "isNew": false,
       "rankChange": 18,
       "streak": 3
@@ -317,7 +317,7 @@
       "dollarVolume": 5276747405,
       "marketCap": 819923818060,
       "sector": "電子零組件業",
-      "theme": "散熱",
+      "theme": "散熱與電源",
       "isNew": false,
       "rankChange": -2,
       "streak": 14
@@ -331,7 +331,7 @@
       "dollarVolume": 5222896150,
       "marketCap": 962527801080,
       "sector": "電腦及週邊設備業",
-      "theme": "散熱",
+      "theme": "散熱與電源",
       "isNew": false,
       "rankChange": -6,
       "streak": 25
@@ -359,7 +359,7 @@
       "dollarVolume": 5004131980,
       "marketCap": 142616605600,
       "sector": "通信網路業",
-      "theme": "光通訊與矽光子",
+      "theme": "砷化鎵光通訊",
       "isNew": false,
       "rankChange": -4,
       "streak": 12
@@ -401,7 +401,7 @@
       "dollarVolume": 4294539261,
       "marketCap": 24428164236,
       "sector": "通信網路業",
-      "theme": "網通",
+      "theme": "網通設備",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -415,7 +415,7 @@
       "dollarVolume": 4197086311,
       "marketCap": 157082638176,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "高速高頻銅箔基板",
       "isNew": false,
       "rankChange": -23,
       "streak": 9
@@ -457,7 +457,7 @@
       "dollarVolume": 3991269860,
       "marketCap": 595606700000,
       "sector": "電子零組件業",
-      "theme": "AI 伺服器",
+      "theme": "伺服器滑軌",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -513,7 +513,7 @@
       "dollarVolume": 3731338450,
       "marketCap": 956706014385,
       "sector": "通信網路業",
-      "theme": "網通",
+      "theme": "網通設備",
       "isNew": false,
       "rankChange": -13,
       "streak": 25
@@ -527,7 +527,7 @@
       "dollarVolume": 3709094881,
       "marketCap": 3174080835073.5,
       "sector": "其他電子業",
-      "theme": "AI 伺服器",
+      "theme": "AI 伺服器代工",
       "isNew": false,
       "rankChange": -11,
       "streak": 2
@@ -541,7 +541,7 @@
       "dollarVolume": 3669554505,
       "marketCap": 118438500345,
       "sector": "電機機械",
-      "theme": "重電/電力",
+      "theme": "散熱與電源",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -597,7 +597,7 @@
       "dollarVolume": 3448017592,
       "marketCap": 81535101792,
       "sector": "通信網路業",
-      "theme": "光通訊與矽光子",
+      "theme": "矽光子 CPO",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -611,7 +611,7 @@
       "dollarVolume": 3424821213,
       "marketCap": 76240382042,
       "sector": "其他電子業",
-      "theme": "散熱",
+      "theme": "散熱與電源",
       "isNew": false,
       "rankChange": -12,
       "streak": 2
@@ -639,7 +639,7 @@
       "dollarVolume": 3207995762,
       "marketCap": 165601431429,
       "sector": "電子零組件業",
-      "theme": "PCB",
+      "theme": "高速高頻銅箔基板",
       "isNew": false,
       "rankChange": -7,
       "streak": 4
@@ -667,7 +667,7 @@
       "dollarVolume": 3085748079,
       "marketCap": 150928355520,
       "sector": "玻璃陶瓷",
-      "theme": "傳統產業",
+      "theme": "玻璃陶瓷",
       "isNew": false,
       "rankChange": -17,
       "streak": 8
@@ -681,7 +681,7 @@
       "dollarVolume": 3012282312,
       "marketCap": 136563804640,
       "sector": "電機機械",
-      "theme": "電機機械",
+      "theme": "精密機械",
       "isNew": false,
       "rankChange": -23,
       "streak": 8
@@ -702,26 +702,25 @@
     }
   ],
   "asOf": "2026-12-30T13:30:00+08:00",
-  "generatedAt": "2026-12-30T16:48:50.149Z",
+  "generatedAt": "2026-12-30T17:14:11.193Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
-      "theme": "光通訊與矽光子",
-      "reason": "受惠於資料中心與高速傳輸需求強勁，相關光通訊及 CPO 概念股近期獲資金點火大漲。",
+      "theme": "網通設備",
+      "reason": "受惠於全球基礎建設與企業端對高速傳輸升級的需求，相關族群個股獲得買盤點火表現強勁。",
       "symbols": [
+        "6285",
         "4979",
         "6416",
-        "3704",
-        "3081",
-        "6442"
+        "3704"
       ],
-      "count": 5,
-      "avgChange": 3.7072546840908998
+      "count": 4,
+      "avgChange": 5.042294159034819
     },
     {
       "theme": "IP 矽智財",
-      "reason": "受惠 AI 晶片自主化趨勢及高毛利題材，IP 族群維持高人氣表現。",
+      "reason": "受惠於人工智慧 ASIC 與先進製程晶片設計需求持續成長，帶動相關智財權服務業者股價走揚。",
       "symbols": [
         "3443",
         "3661"
@@ -730,27 +729,8 @@
       "avgChange": 2.5789100163962506
     },
     {
-      "theme": "網通",
-      "reason": "全球基礎建設升級與網通庫存去化告一段落，買盤陸續回補網通指標股。",
-      "symbols": [
-        "6285",
-        "6245"
-      ],
-      "count": 2,
-      "avgChange": 1.2264150943396228
-    },
-    {
-      "theme": "航運",
-      "reason": "運價指數波動與地緣政治干擾海運航線，航運族群吸引短線資金目光。",
-      "symbols": [
-        "2603"
-      ],
-      "count": 1,
-      "avgChange": 3.256704980842912
-    },
-    {
-      "theme": "權王與台積電鏈",
-      "reason": "晶圓代工龍頭維持強勢，帶動整體半導體權值與相關供應鏈人氣回溫。",
+      "theme": "權王晶圓代工",
+      "reason": "身居半導體龍頭，受惠先進製程強勁需求與外資資金青睞，股價表現穩健並帶動大盤氣勢。",
       "symbols": [
         "2330"
       ],
@@ -758,13 +738,33 @@
       "avgChange": 1.6355140186915886
     },
     {
-      "theme": "金融",
-      "reason": "金融股獲利表現穩健且具高殖民防禦特性，吸引資金進行配置。",
+      "theme": "IC 設計",
+      "reason": "在庫存去化與新一代處理器推出帶動下，指標性 IC 設計廠營運展望獲得市場正面看待。",
       "symbols": [
-        "2891"
+        "2454",
+        "2379"
+      ],
+      "count": 2,
+      "avgChange": 0.9968602825745683
+    },
+    {
+      "theme": "ABF 載板",
+      "reason": "隨著高階運算晶片與 AI 伺服器出貨放量，載板需求具備長線成長題材獲得資金點火。",
+      "symbols": [
+        "3037",
+        "3189"
+      ],
+      "count": 2,
+      "avgChange": 2.402303051690529
+    },
+    {
+      "theme": "航運",
+      "reason": "受惠於運價指數波動及全球供應鏈航線調整，吸引短線資金轉進具有高殖利率與題材的航運股。",
+      "symbols": [
+        "2603"
       ],
       "count": 1,
-      "avgChange": 1.5679442508710801
+      "avgChange": 3.256704980842912
     }
   ],
   "newEntrants": [
@@ -778,7 +778,7 @@
     {
       "symbol": "4979",
       "name": "華星光",
-      "theme": "光通訊與矽光子",
+      "theme": "矽光子 CPO",
       "changePercent": 6.960950764006792,
       "reason": ""
     },
@@ -792,14 +792,14 @@
     {
       "symbol": "3704",
       "name": "合勤控",
-      "theme": "網通",
+      "theme": "網通設備",
       "changePercent": 5,
       "reason": ""
     },
     {
       "symbol": "2059",
       "name": "川湖",
-      "theme": "AI 伺服器",
+      "theme": "伺服器滑軌",
       "changePercent": -3.1758326878388843,
       "reason": ""
     },
@@ -820,7 +820,7 @@
     {
       "symbol": "8996",
       "name": "高力",
-      "theme": "重電/電力",
+      "theme": "散熱與電源",
       "changePercent": 1.6064257028112447,
       "reason": ""
     },
@@ -841,7 +841,7 @@
     {
       "symbol": "6442",
       "name": "光聖",
-      "theme": "光通訊與矽光子",
+      "theme": "矽光子 CPO",
       "changePercent": 0.10050251256281408,
       "reason": ""
     },
