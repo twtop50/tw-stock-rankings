@@ -9,7 +9,7 @@
       "dollarVolume": 39154626065,
       "marketCap": 55754584685500,
       "sector": "半導體業",
-      "theme": "權值代工",
+      "theme": "權值晶圓代工",
       "isNew": false,
       "rankChange": 0,
       "streak": 197
@@ -37,7 +37,7 @@
       "dollarVolume": 16013804268,
       "marketCap": 1439444118403.5,
       "sector": "塑膠工業",
-      "theme": "塑膠化學",
+      "theme": "傳統塑化",
       "isNew": false,
       "rankChange": 8,
       "streak": 103
@@ -51,7 +51,7 @@
       "dollarVolume": 15579485070,
       "marketCap": 408555410715,
       "sector": "半導體業",
-      "theme": "記憶體",
+      "theme": "記憶體與儲存",
       "isNew": false,
       "rankChange": 13,
       "streak": 4
@@ -79,7 +79,7 @@
       "dollarVolume": 14239396294,
       "marketCap": 238254495808,
       "sector": "半導體業",
-      "theme": "網通射頻",
+      "theme": "三五族砷化鎵",
       "isNew": false,
       "rankChange": -3,
       "streak": 26
@@ -107,7 +107,7 @@
       "dollarVolume": 12738692804,
       "marketCap": 47571841345,
       "sector": "其他電子業",
-      "theme": "機器人自動化",
+      "theme": "機器人概念",
       "isNew": false,
       "rankChange": -2,
       "streak": 9
@@ -121,7 +121,7 @@
       "dollarVolume": 12530986224,
       "marketCap": 142073003232,
       "sector": "通信網路業",
-      "theme": "網通射頻",
+      "theme": "網通設備",
       "isNew": false,
       "rankChange": -1,
       "streak": 14
@@ -149,7 +149,7 @@
       "dollarVolume": 10769730025,
       "marketCap": 1052096056875,
       "sector": "通信網路業",
-      "theme": "網通射頻",
+      "theme": "高速網通",
       "isNew": false,
       "rankChange": 26,
       "streak": 26
@@ -163,7 +163,7 @@
       "dollarVolume": 8010617176,
       "marketCap": 140278623160,
       "sector": "電機機械",
-      "theme": "機器人自動化",
+      "theme": "機器人概念",
       "isNew": false,
       "rankChange": 37,
       "streak": 9
@@ -247,7 +247,7 @@
       "dollarVolume": 6716128403,
       "marketCap": 940181106115,
       "sector": "半導體業",
-      "theme": "記憶體",
+      "theme": "記憶體與儲存",
       "isNew": false,
       "rankChange": -2,
       "streak": 26
@@ -261,7 +261,7 @@
       "dollarVolume": 6664749820,
       "marketCap": 1207542154180,
       "sector": "電子零組件業",
-      "theme": "PCB 相關",
+      "theme": "PCB",
       "isNew": false,
       "rankChange": -1,
       "streak": 26
@@ -359,7 +359,7 @@
       "dollarVolume": 5528426446,
       "marketCap": 328438287668,
       "sector": "電子零組件業",
-      "theme": "PCB 相關",
+      "theme": "PCB",
       "isNew": false,
       "rankChange": 2,
       "streak": 26
@@ -401,7 +401,7 @@
       "dollarVolume": 5056235955,
       "marketCap": 1045518835840,
       "sector": "半導體業",
-      "theme": "權值代工",
+      "theme": "成熟製程",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -415,7 +415,7 @@
       "dollarVolume": 4947610146,
       "marketCap": 38037086740,
       "sector": "電機機械",
-      "theme": "機器人自動化",
+      "theme": "機器人概念",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -429,7 +429,7 @@
       "dollarVolume": 4875751329,
       "marketCap": 225789167787,
       "sector": "電子零組件業",
-      "theme": "PCB 相關",
+      "theme": "PCB",
       "isNew": false,
       "rankChange": -11,
       "streak": 14
@@ -443,7 +443,7 @@
       "dollarVolume": 4851014977,
       "marketCap": 16650100420,
       "sector": "通信網路業",
-      "theme": "網通射頻",
+      "theme": "網通設備",
       "isNew": false,
       "rankChange": -10,
       "streak": 4
@@ -471,7 +471,7 @@
       "dollarVolume": 4774830062,
       "marketCap": 153082848778,
       "sector": "電子零組件業",
-      "theme": "PCB 相關",
+      "theme": "PCB",
       "isNew": false,
       "rankChange": -4,
       "streak": 10
@@ -513,7 +513,7 @@
       "dollarVolume": 4306980528,
       "marketCap": 24336978298,
       "sector": "通信網路業",
-      "theme": "網通射頻",
+      "theme": "網通設備",
       "isNew": false,
       "rankChange": -16,
       "streak": 4
@@ -527,7 +527,7 @@
       "dollarVolume": 4072888977,
       "marketCap": 462608098596,
       "sector": "半導體業",
-      "theme": "記憶體",
+      "theme": "記憶體與儲存",
       "isNew": false,
       "rankChange": -4,
       "streak": 26
@@ -555,7 +555,7 @@
       "dollarVolume": 4003383929,
       "marketCap": 133270054575,
       "sector": "半導體業",
-      "theme": "記憶體",
+      "theme": "記憶體與儲存",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -569,7 +569,7 @@
       "dollarVolume": 3934707529,
       "marketCap": 155244402116,
       "sector": "其他電子業",
-      "theme": "廠務工程",
+      "theme": "機電工程",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -597,7 +597,7 @@
       "dollarVolume": 3893024527,
       "marketCap": 150055937280,
       "sector": "玻璃陶瓷",
-      "theme": "玻璃陶瓷",
+      "theme": "傳統建材",
       "isNew": false,
       "rankChange": 5,
       "streak": 9
@@ -639,7 +639,7 @@
       "dollarVolume": 3614177372,
       "marketCap": 23804996781,
       "sector": "通信網路業",
-      "theme": "網通射頻",
+      "theme": "網通設備",
       "isNew": false,
       "rankChange": -17,
       "streak": 2
@@ -695,45 +695,31 @@
       "dollarVolume": 3360678345,
       "marketCap": 46364561877,
       "sector": "電子零組件業",
-      "theme": "PCB 相關",
+      "theme": "PCB",
       "isNew": true,
       "rankChange": null,
       "streak": 1
     }
   ],
   "asOf": "2026-12-31T13:30:00+08:00",
-  "generatedAt": "2026-12-31T15:37:48.275Z",
+  "generatedAt": "2026-12-31T16:00:02.684Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
-      "theme": "網通射頻",
-      "reason": "受惠於全球基礎建設升級與網通庫存去化告一段落，帶動相關個股強勢表態。",
+      "theme": "網通設備",
+      "reason": "受惠於全球基礎建設與企業端數位轉型升級，網通廠營運回溫帶動股價表現強勢。",
       "symbols": [
         "6285",
-        "2345",
-        "3163",
         "6416",
         "6245"
       ],
-      "count": 5,
-      "avgChange": 4.576626081766997
+      "count": 3,
+      "avgChange": 3.109102891637461
     },
     {
-      "theme": "IC 設計",
-      "reason": "終端需求回溫與高階晶片設計需求持續，推動 IC 設計族群獲得資金青睞。",
-      "symbols": [
-        "8299",
-        "2454",
-        "2379",
-        "3014"
-      ],
-      "count": 4,
-      "avgChange": 3.516965074089767
-    },
-    {
-      "theme": "機器人自動化",
-      "reason": "全球工業自動化與人形機器人題材持續發酵，激勵相關概念股走揚。",
+      "theme": "機器人概念",
+      "reason": "自動化與智慧製造趨勢推動，相關機器人與精密機械零組件供應鏈吸引資金卡位。",
       "symbols": [
         "2464",
         "2049",
@@ -743,8 +729,19 @@
       "avgChange": 3.157095922447587
     },
     {
+      "theme": "IC 設計",
+      "reason": "消費性電子需求逐步復甦加上高階晶片設計需求持續，推升多檔 IC 設計族群齊揚。",
+      "symbols": [
+        "2454",
+        "2379",
+        "3014"
+      ],
+      "count": 3,
+      "avgChange": 3.950597938121536
+    },
+    {
       "theme": "資訊服務",
-      "reason": "企業數位轉型及資安需求強勁，推升資訊服務類股營運動能與股價表現。",
+      "reason": "企業對雲端運算、資安與軟體整合需求強勁，相關資訊服務商營收表現穩健受資金青睞。",
       "symbols": [
         "3029",
         "2480"
@@ -753,23 +750,23 @@
       "avgChange": 7.520762304397238
     },
     {
-      "theme": "記憶體",
-      "reason": "記憶體報價止跌回升及 AI 帶動高頻寬記憶體需求，吸引資金進駐。",
+      "theme": "記憶體與儲存",
+      "reason": "記憶體市況在產能調控與 AI 資料中心帶動下報價反彈，吸引短線資金積極敲進。",
       "symbols": [
+        "8299",
         "2451"
       ],
-      "count": 1,
-      "avgChange": 2.6578073089700998
+      "count": 2,
+      "avgChange": 2.4369368954822797
     },
     {
-      "theme": "矽晶圓",
-      "reason": "半導體產業庫存調整結束，法人看好晶圓需求復甦帶動相關材料廠。",
+      "theme": "矽光子 CPO",
+      "reason": "次世代 AI 傳輸技術矽光子及共同封裝 óptica 受市場高度期待，長線題材熱度不減。",
       "symbols": [
-        "6488",
-        "6182"
+        "3163"
       ],
-      "count": 2,
-      "avgChange": 3.5337896336906462
+      "count": 1,
+      "avgChange": 3.585147247119078
     }
   ],
   "newEntrants": [
@@ -797,14 +794,14 @@
     {
       "symbol": "2303",
       "name": "聯電",
-      "theme": "權值代工",
+      "theme": "成熟製程",
       "changePercent": -1.1904761904761905,
       "reason": ""
     },
     {
       "symbol": "4576",
       "name": "大銀微系統",
-      "theme": "機器人自動化",
+      "theme": "機器人概念",
       "changePercent": 4.785478547854786,
       "reason": ""
     },
@@ -825,14 +822,14 @@
     {
       "symbol": "2451",
       "name": "創見",
-      "theme": "記憶體",
+      "theme": "記憶體與儲存",
       "changePercent": 2.6578073089700998,
       "reason": ""
     },
     {
       "symbol": "6139",
       "name": "亞翔",
-      "theme": "廠務工程",
+      "theme": "機電工程",
       "changePercent": 6.290322580645161,
       "reason": ""
     },
@@ -846,7 +843,7 @@
     {
       "symbol": "3715",
       "name": "定穎投控",
-      "theme": "PCB 相關",
+      "theme": "PCB",
       "changePercent": 3.8095238095238098,
       "reason": ""
     }
