@@ -9,7 +9,7 @@
       "dollarVolume": 39154626065,
       "marketCap": 55754584685500,
       "sector": "半導體業",
-      "theme": "權值/先進封裝",
+      "theme": "晶圓代工",
       "isNew": false,
       "rankChange": 0,
       "streak": 197
@@ -37,7 +37,7 @@
       "dollarVolume": 16013804268,
       "marketCap": 1439444118403.5,
       "sector": "塑膠工業",
-      "theme": "塑膠化學",
+      "theme": "塑化",
       "isNew": false,
       "rankChange": 8,
       "streak": 103
@@ -51,7 +51,7 @@
       "dollarVolume": 15579485070,
       "marketCap": 408555410715,
       "sector": "半導體業",
-      "theme": "半導體",
+      "theme": "記憶體",
       "isNew": false,
       "rankChange": 13,
       "streak": 4
@@ -79,7 +79,7 @@
       "dollarVolume": 14239396294,
       "marketCap": 238254495808,
       "sector": "半導體業",
-      "theme": "半導體",
+      "theme": "功率半導體",
       "isNew": false,
       "rankChange": -3,
       "streak": 26
@@ -191,7 +191,7 @@
       "dollarVolume": 7656404855,
       "marketCap": 2896260811835,
       "sector": "電子零組件業",
-      "theme": "散熱與電源",
+      "theme": "AI伺服器",
       "isNew": false,
       "rankChange": 1,
       "streak": 197
@@ -401,7 +401,7 @@
       "dollarVolume": 5056235955,
       "marketCap": 1045518835840,
       "sector": "半導體業",
-      "theme": "半導體",
+      "theme": "晶圓代工",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -457,7 +457,7 @@
       "dollarVolume": 4846010905,
       "marketCap": 803731426680,
       "sector": "電子零組件業",
-      "theme": "散熱與電源",
+      "theme": "散熱",
       "isNew": false,
       "rankChange": -10,
       "streak": 15
@@ -597,7 +597,7 @@
       "dollarVolume": 3893024527,
       "marketCap": 150055937280,
       "sector": "玻璃陶瓷",
-      "theme": "傳產",
+      "theme": "玻璃陶瓷",
       "isNew": false,
       "rankChange": 5,
       "streak": 9
@@ -681,7 +681,7 @@
       "dollarVolume": 3367699743,
       "marketCap": 2293413603173,
       "sector": "半導體業",
-      "theme": "權值/先進封裝",
+      "theme": "封測",
       "isNew": false,
       "rankChange": -18,
       "streak": 57
@@ -702,13 +702,13 @@
     }
   ],
   "asOf": "2026-12-31T13:30:00+08:00",
-  "generatedAt": "2027-01-01T09:03:16.323Z",
+  "generatedAt": "2027-01-01T09:33:33.455Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "網通",
-      "reason": "受惠於全球網通基礎建設升級與AI資料中心高速傳輸需求，相關個股強勢表態。",
+      "reason": "受惠於全球網路基礎設施升級與光纖需求增溫，多檔網通指標股表現強勢。",
       "symbols": [
         "6285",
         "2345",
@@ -720,7 +720,7 @@
     },
     {
       "theme": "機器人",
-      "reason": "受惠於自動化設備與人形機器人產業長期發展趨勢，資金持續湧入機器人概念股。",
+      "reason": "自動化與智慧製造趨勢延續，機器人及精密機械概念股獲得資金點火。",
       "symbols": [
         "2464",
         "2049",
@@ -730,8 +730,28 @@
       "avgChange": 3.157095922447587
     },
     {
+      "theme": "IP矽智財",
+      "reason": "AI晶片設計需求暢旺，矽智財族群持續受到法人與資金青睞。",
+      "symbols": [
+        "3661",
+        "3529"
+      ],
+      "count": 2,
+      "avgChange": 1.2649343657060816
+    },
+    {
+      "theme": "資訊服務",
+      "reason": "企業數位轉型與資安需求維持高檔，相關軟體服務商營收表現穩健。",
+      "symbols": [
+        "3029",
+        "2480"
+      ],
+      "count": 2,
+      "avgChange": 7.520762304397238
+    },
+    {
       "theme": "IC設計",
-      "reason": "高效能運算與終端晶片需求復甦，帶動IC設計族群獲得資金青睞。",
+      "reason": "特定消費性電子與網通晶片庫存去化告一段落，帶動部分個股反彈。",
       "symbols": [
         "2454",
         "2379",
@@ -741,33 +761,14 @@
       "avgChange": 3.950597938121536
     },
     {
-      "theme": "資訊服務",
-      "reason": "企業數位轉型與資安需求持續成長，資訊服務業者營運受市場看好。",
-      "symbols": [
-        "3029",
-        "2480"
-      ],
-      "count": 2,
-      "avgChange": 7.520762304397238
-    },
-    {
       "theme": "矽晶圓",
-      "reason": "半導體庫存調整告一段落，矽晶圓族群反彈反映未來需求回溫。",
+      "reason": "半導體產業庫存調整接近尾聲，市場預期晶圓需求逐漸回溫。",
       "symbols": [
         "6488",
         "6182"
       ],
       "count": 2,
       "avgChange": 3.5337896336906462
-    },
-    {
-      "theme": "矽光子CPO",
-      "reason": "次世代高速傳輸技術矽光子備受市場期待，相關概念股常隨題材發動。",
-      "symbols": [
-        "3163"
-      ],
-      "count": 1,
-      "avgChange": 3.585147247119078
     }
   ],
   "newEntrants": [
@@ -795,7 +796,7 @@
     {
       "symbol": "2303",
       "name": "聯電",
-      "theme": "半導體",
+      "theme": "晶圓代工",
       "changePercent": -1.1904761904761905,
       "reason": ""
     },
