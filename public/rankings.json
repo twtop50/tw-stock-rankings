@@ -9,7 +9,7 @@
       "dollarVolume": 39154626065,
       "marketCap": 55754584685500,
       "sector": "半導體業",
-      "theme": "權王與晶圓代工",
+      "theme": "權值代工",
       "isNew": false,
       "rankChange": 0,
       "streak": 197
@@ -37,7 +37,7 @@
       "dollarVolume": 16013804268,
       "marketCap": 1439444118403.5,
       "sector": "塑膠工業",
-      "theme": "塑膠化工",
+      "theme": "塑膠化學",
       "isNew": false,
       "rankChange": 8,
       "streak": 103
@@ -51,7 +51,7 @@
       "dollarVolume": 15579485070,
       "marketCap": 408555410715,
       "sector": "半導體業",
-      "theme": "IC 設計",
+      "theme": "記憶體",
       "isNew": false,
       "rankChange": 13,
       "streak": 4
@@ -79,7 +79,7 @@
       "dollarVolume": 14239396294,
       "marketCap": 238254495808,
       "sector": "半導體業",
-      "theme": "砷化鎵與化合物半導體",
+      "theme": "砷化鎵",
       "isNew": false,
       "rankChange": -3,
       "streak": 26
@@ -107,7 +107,7 @@
       "dollarVolume": 12738692804,
       "marketCap": 47571841345,
       "sector": "其他電子業",
-      "theme": "機器人與自動化",
+      "theme": "機器人",
       "isNew": false,
       "rankChange": -2,
       "streak": 9
@@ -121,7 +121,7 @@
       "dollarVolume": 12530986224,
       "marketCap": 142073003232,
       "sector": "通信網路業",
-      "theme": "網通與光通訊",
+      "theme": "網通",
       "isNew": false,
       "rankChange": -1,
       "streak": 14
@@ -149,7 +149,7 @@
       "dollarVolume": 10769730025,
       "marketCap": 1052096056875,
       "sector": "通信網路業",
-      "theme": "網通與光通訊",
+      "theme": "矽光子 CPO",
       "isNew": false,
       "rankChange": 26,
       "streak": 26
@@ -163,7 +163,7 @@
       "dollarVolume": 8010617176,
       "marketCap": 140278623160,
       "sector": "電機機械",
-      "theme": "機器人與自動化",
+      "theme": "機器人",
       "isNew": false,
       "rankChange": 37,
       "streak": 9
@@ -191,7 +191,7 @@
       "dollarVolume": 7656404855,
       "marketCap": 2896260811835,
       "sector": "電子零組件業",
-      "theme": "AI 伺服器與電源",
+      "theme": "AI 伺服器",
       "isNew": false,
       "rankChange": 1,
       "streak": 197
@@ -219,7 +219,7 @@
       "dollarVolume": 7278059758,
       "marketCap": 32399011128,
       "sector": "資訊服務業",
-      "theme": "資訊服務與軟體",
+      "theme": "資訊服務",
       "isNew": false,
       "rankChange": 9,
       "streak": 2
@@ -261,7 +261,7 @@
       "dollarVolume": 6664749820,
       "marketCap": 1207542154180,
       "sector": "電子零組件業",
-      "theme": "PCB 相關",
+      "theme": "PCB",
       "isNew": false,
       "rankChange": -1,
       "streak": 26
@@ -331,7 +331,7 @@
       "dollarVolume": 5855964571,
       "marketCap": 38340682165,
       "sector": "通信網路業",
-      "theme": "網通與光通訊",
+      "theme": "矽光子 CPO",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -359,7 +359,7 @@
       "dollarVolume": 5528426446,
       "marketCap": 328438287668,
       "sector": "電子零組件業",
-      "theme": "PCB 相關",
+      "theme": "PCB",
       "isNew": false,
       "rankChange": 2,
       "streak": 26
@@ -387,7 +387,7 @@
       "dollarVolume": 5209455496,
       "marketCap": 43597204775,
       "sector": "通信網路業",
-      "theme": "網通與光通訊",
+      "theme": "矽光子 CPO",
       "isNew": false,
       "rankChange": -9,
       "streak": 2
@@ -401,7 +401,7 @@
       "dollarVolume": 5056235955,
       "marketCap": 1045518835840,
       "sector": "半導體業",
-      "theme": "權王與晶圓代工",
+      "theme": "晶圓代工",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -415,7 +415,7 @@
       "dollarVolume": 4947610146,
       "marketCap": 38037086740,
       "sector": "電機機械",
-      "theme": "機器人與自動化",
+      "theme": "機器人",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -429,7 +429,7 @@
       "dollarVolume": 4875751329,
       "marketCap": 225789167787,
       "sector": "電子零組件業",
-      "theme": "PCB 相關",
+      "theme": "PCB",
       "isNew": false,
       "rankChange": -11,
       "streak": 14
@@ -443,7 +443,7 @@
       "dollarVolume": 4851014977,
       "marketCap": 16650100420,
       "sector": "通信網路業",
-      "theme": "網通與光通訊",
+      "theme": "網通",
       "isNew": false,
       "rankChange": -10,
       "streak": 4
@@ -471,7 +471,7 @@
       "dollarVolume": 4774830062,
       "marketCap": 153082848778,
       "sector": "電子零組件業",
-      "theme": "PCB 相關",
+      "theme": "PCB",
       "isNew": false,
       "rankChange": -4,
       "streak": 10
@@ -513,7 +513,7 @@
       "dollarVolume": 4306980528,
       "marketCap": 24336978298,
       "sector": "通信網路業",
-      "theme": "網通與光通訊",
+      "theme": "網通",
       "isNew": false,
       "rankChange": -16,
       "streak": 4
@@ -541,7 +541,7 @@
       "dollarVolume": 4037233098,
       "marketCap": 27175054350.5,
       "sector": "資訊服務業",
-      "theme": "資訊服務與軟體",
+      "theme": "資訊服務",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -569,7 +569,7 @@
       "dollarVolume": 3934707529,
       "marketCap": 155244402116,
       "sector": "其他電子業",
-      "theme": "設備與廠務工程",
+      "theme": "廠務工程",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -611,7 +611,7 @@
       "dollarVolume": 3787257630,
       "marketCap": 3160005088576.5,
       "sector": "其他電子業",
-      "theme": "AI 伺服器與電源",
+      "theme": "AI 伺服器",
       "isNew": false,
       "rankChange": -6,
       "streak": 3
@@ -625,7 +625,7 @@
       "dollarVolume": 3690336445,
       "marketCap": 139560535480,
       "sector": "通信網路業",
-      "theme": "網通與光通訊",
+      "theme": "矽光子 CPO",
       "isNew": false,
       "rankChange": -19,
       "streak": 13
@@ -639,7 +639,7 @@
       "dollarVolume": 3614177372,
       "marketCap": 23804996781,
       "sector": "通信網路業",
-      "theme": "網通與光通訊",
+      "theme": "網通",
       "isNew": false,
       "rankChange": -17,
       "streak": 2
@@ -681,7 +681,7 @@
       "dollarVolume": 3367699743,
       "marketCap": 2293413603173,
       "sector": "半導體業",
-      "theme": "封測",
+      "theme": "CoWoS 先進封裝",
       "isNew": false,
       "rankChange": -18,
       "streak": 57
@@ -695,45 +695,32 @@
       "dollarVolume": 3360678345,
       "marketCap": 46364561877,
       "sector": "電子零組件業",
-      "theme": "PCB 相關",
+      "theme": "PCB",
       "isNew": true,
       "rankChange": null,
       "streak": 1
     }
   ],
   "asOf": "2026-12-31T13:30:00+08:00",
-  "generatedAt": "2027-01-01T17:05:48.080Z",
+  "generatedAt": "2027-01-01T17:39:37.938Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
-      "theme": "網通與光通訊",
-      "reason": "受惠於全球網路基礎設施升級、雲端資料中心擴建以及矽光子題材持續發酵，帶動族群強勢表態。",
+      "theme": "網通",
+      "reason": "受惠於全球網路基礎設施升級與光纖寬頻需求增溫，相關個股表現強勢。",
       "symbols": [
         "6285",
         "2345",
-        "3163",
         "6416",
         "6245"
       ],
-      "count": 5,
-      "avgChange": 4.576626081766997
-    },
-    {
-      "theme": "IC 設計",
-      "reason": "高階運算晶片需求回溫，加上特定個股財報優於預期或具備特殊題材，吸引買盤進駐。",
-      "symbols": [
-        "8299",
-        "2454",
-        "2379",
-        "3014"
-      ],
       "count": 4,
-      "avgChange": 3.516965074089767
+      "avgChange": 4.824495790428976
     },
     {
-      "theme": "機器人與自動化",
-      "reason": "受全球工業自動化與人形機器人長線趨勢帶動，相關機械與零組件供應鏈備受市場矚目。",
+      "theme": "機器人",
+      "reason": "自動化與人形機器人產業鏈長期趨勢受市場資金追捧，帶動相關概念股走強。",
       "symbols": [
         "2464",
         "2049",
@@ -743,28 +730,38 @@
       "avgChange": 3.157095922447587
     },
     {
-      "theme": "資訊服務與軟體",
-      "reason": "企業數位轉型與資安需求強勁，推升相關系統整合與軟體服務商營運成長想像空間。",
+      "theme": "矽光子 CPO",
+      "reason": "高速傳輸與 AI 資料中心對於光通訊技術的需求迫切，吸引資金積極卡位。",
       "symbols": [
-        "3029",
-        "2480"
+        "3163"
       ],
-      "count": 2,
-      "avgChange": 7.520762304397238
+      "count": 1,
+      "avgChange": 3.585147247119078
     },
     {
-      "theme": "矽晶圓",
-      "reason": "半導體庫存調整告一段落，市場預期高階半導體需求回升帶動上游材料報價與出貨展望。",
+      "theme": "IC 設計",
+      "reason": "庫存調整告一段落後，部分利基型與高階晶片設計廠迎來買盤點火。",
       "symbols": [
-        "6488",
-        "6182"
+        "2454",
+        "2379",
+        "3014"
+      ],
+      "count": 3,
+      "avgChange": 3.950597938121536
+    },
+    {
+      "theme": "記憶體",
+      "reason": "產業供需結構改善與報價回穩，激發買盤對記憶體族群的低接意願。",
+      "symbols": [
+        "8299",
+        "2451"
       ],
       "count": 2,
-      "avgChange": 3.5337896336906462
+      "avgChange": 2.4369368954822797
     },
     {
       "theme": "IP 矽智財",
-      "reason": "AI 晶片自研風潮延續，IC 設計服務與矽智財廠受惠於先進製程委外設計需求增長。",
+      "reason": "AI 晶片開案需求持續暢旺，帶動高毛利的矽智財族群獲得資金青睞。",
       "symbols": [
         "3661",
         "3529"
@@ -777,7 +774,7 @@
     {
       "symbol": "3163",
       "name": "波若威",
-      "theme": "網通與光通訊",
+      "theme": "矽光子 CPO",
       "changePercent": 3.585147247119078,
       "reason": ""
     },
@@ -798,14 +795,14 @@
     {
       "symbol": "2303",
       "name": "聯電",
-      "theme": "權王與晶圓代工",
+      "theme": "晶圓代工",
       "changePercent": -1.1904761904761905,
       "reason": ""
     },
     {
       "symbol": "4576",
       "name": "大銀微系統",
-      "theme": "機器人與自動化",
+      "theme": "機器人",
       "changePercent": 4.785478547854786,
       "reason": ""
     },
@@ -819,7 +816,7 @@
     {
       "symbol": "2480",
       "name": "敦陽科",
-      "theme": "資訊服務與軟體",
+      "theme": "資訊服務",
       "changePercent": 9.89247311827957,
       "reason": ""
     },
@@ -833,7 +830,7 @@
     {
       "symbol": "6139",
       "name": "亞翔",
-      "theme": "設備與廠務工程",
+      "theme": "廠務工程",
       "changePercent": 6.290322580645161,
       "reason": ""
     },
@@ -847,7 +844,7 @@
     {
       "symbol": "3715",
       "name": "定穎投控",
-      "theme": "PCB 相關",
+      "theme": "PCB",
       "changePercent": 3.8095238095238098,
       "reason": ""
     }
