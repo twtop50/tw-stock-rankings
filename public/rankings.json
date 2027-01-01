@@ -9,7 +9,7 @@
       "dollarVolume": 39154626065,
       "marketCap": 55754584685500,
       "sector": "半導體業",
-      "theme": "權值/先進製程",
+      "theme": "權值/先進封裝",
       "isNew": false,
       "rankChange": 0,
       "streak": 197
@@ -107,7 +107,7 @@
       "dollarVolume": 12738692804,
       "marketCap": 47571841345,
       "sector": "其他電子業",
-      "theme": "機器人/自動化",
+      "theme": "機器人",
       "isNew": false,
       "rankChange": -2,
       "streak": 9
@@ -163,7 +163,7 @@
       "dollarVolume": 8010617176,
       "marketCap": 140278623160,
       "sector": "電機機械",
-      "theme": "機器人/自動化",
+      "theme": "機器人",
       "isNew": false,
       "rankChange": 37,
       "streak": 9
@@ -191,7 +191,7 @@
       "dollarVolume": 7656404855,
       "marketCap": 2896260811835,
       "sector": "電子零組件業",
-      "theme": "AI伺服器/電源",
+      "theme": "散熱與電源",
       "isNew": false,
       "rankChange": 1,
       "streak": 197
@@ -415,7 +415,7 @@
       "dollarVolume": 4947610146,
       "marketCap": 38037086740,
       "sector": "電機機械",
-      "theme": "機器人/自動化",
+      "theme": "機器人",
       "isNew": true,
       "rankChange": null,
       "streak": 1
@@ -457,7 +457,7 @@
       "dollarVolume": 4846010905,
       "marketCap": 803731426680,
       "sector": "電子零組件業",
-      "theme": "散熱",
+      "theme": "散熱與電源",
       "isNew": false,
       "rankChange": -10,
       "streak": 15
@@ -597,7 +597,7 @@
       "dollarVolume": 3893024527,
       "marketCap": 150055937280,
       "sector": "玻璃陶瓷",
-      "theme": "玻璃陶瓷",
+      "theme": "傳產",
       "isNew": false,
       "rankChange": 5,
       "streak": 9
@@ -611,7 +611,7 @@
       "dollarVolume": 3787257630,
       "marketCap": 3160005088576.5,
       "sector": "其他電子業",
-      "theme": "AI伺服器/鴻海集團",
+      "theme": "AI伺服器",
       "isNew": false,
       "rankChange": -6,
       "streak": 3
@@ -681,7 +681,7 @@
       "dollarVolume": 3367699743,
       "marketCap": 2293413603173,
       "sector": "半導體業",
-      "theme": "封測",
+      "theme": "權值/先進封裝",
       "isNew": false,
       "rankChange": -18,
       "streak": 57
@@ -702,13 +702,13 @@
     }
   ],
   "asOf": "2026-12-31T13:30:00+08:00",
-  "generatedAt": "2027-01-01T08:03:03.221Z",
+  "generatedAt": "2027-01-01T09:03:16.323Z",
   "source": "twse",
   "aiSource": "gemini",
   "themeSummary": [
     {
       "theme": "網通",
-      "reason": "受惠於全球網路基礎建設升級與AI資料中心高速傳輸需求，相關網通個股表現強勢。",
+      "reason": "受惠於全球網通基礎建設升級與AI資料中心高速傳輸需求，相關個股強勢表態。",
       "symbols": [
         "6285",
         "2345",
@@ -719,8 +719,8 @@
       "avgChange": 4.824495790428976
     },
     {
-      "theme": "機器人/自動化",
-      "reason": "受惠於全球工廠自動化與人形機器人長線題材發酵，機械及零組件族群獲得資金點火。",
+      "theme": "機器人",
+      "reason": "受惠於自動化設備與人形機器人產業長期發展趨勢，資金持續湧入機器人概念股。",
       "symbols": [
         "2464",
         "2049",
@@ -731,7 +731,7 @@
     },
     {
       "theme": "IC設計",
-      "reason": "終端庫存調整告一段落，加上高階晶片需求回溫，帶動IC設計族群盤中反彈上攻。",
+      "reason": "高效能運算與終端晶片需求復甦，帶動IC設計族群獲得資金青睞。",
       "symbols": [
         "2454",
         "2379",
@@ -742,7 +742,7 @@
     },
     {
       "theme": "資訊服務",
-      "reason": "企業數位轉型與資安需求維持高檔，推升軟體與系統整合商營運及股價表現。",
+      "reason": "企業數位轉型與資安需求持續成長，資訊服務業者營運受市場看好。",
       "symbols": [
         "3029",
         "2480"
@@ -752,7 +752,7 @@
     },
     {
       "theme": "矽晶圓",
-      "reason": "半導體材料庫存去化順利，市場預期晶圓代工產用率回升帶動矽晶圓需求。",
+      "reason": "半導體庫存調整告一段落，矽晶圓族群反彈反映未來需求回溫。",
       "symbols": [
         "6488",
         "6182"
@@ -761,13 +761,13 @@
       "avgChange": 3.5337896336906462
     },
     {
-      "theme": "AI伺服器/電源",
-      "reason": "AI伺服器出貨放量，電源與相關硬體供應商受惠於高瓦數與高效率轉型商機。",
+      "theme": "矽光子CPO",
+      "reason": "次世代高速傳輸技術矽光子備受市場期待，相關概念股常隨題材發動。",
       "symbols": [
-        "2308"
+        "3163"
       ],
       "count": 1,
-      "avgChange": 2.293577981651376
+      "avgChange": 3.585147247119078
     }
   ],
   "newEntrants": [
@@ -802,7 +802,7 @@
     {
       "symbol": "4576",
       "name": "大銀微系統",
-      "theme": "機器人/自動化",
+      "theme": "機器人",
       "changePercent": 4.785478547854786,
       "reason": ""
     },
